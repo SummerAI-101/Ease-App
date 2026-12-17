@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Rounded solid head -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M12,3.25A4.25,4.25 0,1 1,12 11.75A4.25,4.25 0,1 1,12 3.25Z" />
+    <!-- Rounded solid shoulders / body -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M12,13.25C7.82,13.25 4.25,15.65 4.25,18.75C4.25,19.99 5.26,21 6.5,21H17.5C18.74,21 19.75,19.99 19.75,18.75C19.75,15.65 16.18,13.25 12,13.25Z" />
+</vector>

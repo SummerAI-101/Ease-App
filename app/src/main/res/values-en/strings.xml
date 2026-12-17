@@ -1,0 +1,817 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  English. 只翻译**界面文案**。
+
+  ⚠️ 刻意**不翻**的东西（见项目约定）：
+  - 内置食物库 / 运动项目 / 餐次名（早/午/晚/加餐）—— 那是数据，英文版下仍是中文
+  - 「问问小易」的中文解析关键词 —— 翻了中文用户就没法记账
+  - AI 提示词 —— 翻了会改变 AI 行为
+  - 用户自己输入的内容（笔记、食物名、我的话语）—— 原样保留，见语言设置页的说明
+-->
+<resources>
+    <string name="app_opening">Opening Ease…</string>
+    <string name="tool_life_collection">Life memories</string>
+    <string name="tool_important_days">Anniversaries &amp; countdowns</string>
+    <string name="tool_life_calendar">Life calendar</string>
+    <string name="life_widget_name">Life shortcuts</string>
+    <string name="life_widget_description">Shortcuts to dates, food, exercise, agenda and AI</string>
+    <string name="day_widget_description">Countdowns and elapsed time with custom backgrounds and privacy controls</string>
+    <string name="life_shortcut_food">Food records</string>
+    <string name="life_shortcut_exercise">Exercise records</string>
+    <string name="life_shortcut_agenda">Today’s agenda</string>
+    <string name="life_shortcut_ai">AI assistant</string>
+    <string name="set_bg_texture_sub">Subtle paper texture for paper color themes</string>
+    <string name="tool_study">Study &amp; focus</string>
+    <string name="study_slogan">Learn a little, every day</string>
+    <string name="notif_channel_study">Study reminders</string>
+    <string name="notif_channel_study_desc">Study time and plan end reminders</string>
+    <string name="app_name">Ease</string>
+
+    <!-- ==================== Membership / purchase / redemption ==================== -->
+
+
+
+    <!-- Status card -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Plans -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- How to buy -->
+
+
+
+
+
+
+
+
+
+
+    <!-- Redeem -->
+
+
+
+
+
+
+
+
+    <!-- Paywall (trial ended) -->
+    <string name="paywall_title">Your free trial has ended</string>
+    <string name="paywall_sub">All your data is still here — unlock and it\'s available again right away.</string>
+    <string name="paywall_export_title">Export my data</string>
+    <string name="paywall_export_body">Nothing is lost or changed while locked. You can export a backup file at any time — export and import are always free.</string>
+    <string name="paywall_export_action">Export backup</string>
+    <string name="paywall_export_ok">Exported</string>
+    <string name="paywall_export_fail">Export failed, please try again</string>
+    <string name="paywall_legal">Privacy Policy &amp; Terms</string>
+    <string name="paywall_switch_account">Switch account or sign out</string>
+    <string name="paywall_logout_title">Sign out</string>
+    <string name="paywall_logout_body">Your data on this device will not be deleted. Signing in with another account uses that account\'s membership.</string>
+    <string name="paywall_logout_action">Sign out</string>
+    <string name="paywall_logged_out">Signed out</string>
+
+    <!-- Home trial banner -->
+    <string name="trial_remaining">%1$d days left in your trial</string>
+    <string name="trial_unlock_now">Unlock now</string>
+
+    <!-- Settings membership row -->
+
+
+
+
+
+
+
+    <!-- Shared feedback / dialog buttons -->
+    <string name="toast_saved">Saved</string>
+    <string name="toast_recorded">Recorded</string>
+    <string name="toast_added">Added</string>
+    <string name="toast_done">Done</string>
+    <string name="toast_deleted">Deleted</string>
+    <string name="action_undo">Undo</string>
+    <string name="dialog_tip">Notice</string>
+    <string name="action_got_it">Got it</string>
+    <string name="action_confirm">OK</string>
+
+    <string name="err_request_failed">Request failed, please try again</string>
+    <string name="err_network">Network problem — check your connection and try again</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- ==================== Settings ==================== -->
+    <string name="set_title">Settings</string>
+
+    <string name="card_appearance">Appearance</string>
+    <string name="set_appearance">Theme &amp; display</string>
+    <string name="settings_home_content">Home content</string>
+    <string name="set_nutrition_sources">Nutrition data sources</string>
+    <string name="nutrition_third_party">About third-party data</string>
+    <string name="nutrition_boohee_source">Boohee Science (Boohee Health)</string>
+    <string name="nutrition_boohee_description">When enabled, photo recognition and food search check the Boohee Health database first. Searches send the food name or barcode. Nutrition details, including dietary fiber, sodium, and calcium, are looked up by food ID. Create an API key and check your quota in the ai.boohee.com console. Food search uses the local database after you reach your daily quota.</string>
+    <string name="nutrition_usda_description">The US Department of Agriculture provides this public food composition database (CC0). It covers common ingredients and branded foods, with entries mainly in English. When enabled, the app sends the food name to USDA if earlier sources find no match. Chinese dish names can return similar foods. Check the ingredients and preparation before logging. A free API key is available at api.data.gov. The default limit is 1,000 requests per hour per IP address.</string>
+    <string name="nutrition_source_privacy">Nutrition lookups send the food information needed for the query and the corresponding API key. Keys are stored encrypted on this device. Turn off a source to stop automatic lookups.</string>
+    <string name="set_ai_and_scan">AI &amp; photo recognition</string>
+    <string name="card_common">Frequently used</string>
+    <string name="set_water_goal">Daily water goal</string>
+    <string name="set_agenda_reminder">Today\'s agenda reminder</string>
+    <string name="set_allow_background">Allow background running</string>
+    <string name="set_allow_background_sub">Set Ease\'s battery policy to "Unrestricted", otherwise the system will kill background reminders</string>
+    <string name="set_allow_exact_alarm">Allow exact reminders</string>
+    <string name="set_allow_exact_alarm_sub">Without this permission, reminders may be a few minutes late</string>
+    <string name="card_data">Data</string>
+    <string name="set_cloud_sync">Cloud sync</string>
+
+    <string name="set_data_manage">Data management</string>
+    <string name="card_ai">AI &amp; recognition</string>
+    <string name="set_ai">AI settings</string>
+    <string name="card_privacy">Privacy &amp; private records</string>
+    <string name="card_help">Help &amp; about</string>
+    <string name="set_guide">User guide</string>
+    <string name="set_about">About Ease</string>
+    <string name="no_notif_title">Notifications are blocked</string>
+    <string name="notification_request_title">Get your reminders</string>
+    <string name="notification_request_body">Allow notifications so Ease can deliver agenda, study, and eating-window reminders at the times you set.</string>
+    <string name="notification_request_allow">Enable notifications</string>
+    <string name="notification_request_settings">Open notification settings</string>
+    <string name="notification_request_later">Maybe later</string>
+    <string name="no_notif_body">The system isn\'t letting Ease send notifications, so reminders can\'t be turned on. Open "System settings → Apps → Ease → Notifications" and enable it, then come back to this switch.</string>
+
+    <!-- Appearance mode -->
+    <string name="theme_mode_system">Follow system</string>
+    <string name="theme_mode_light">Light</string>
+    <string name="theme_mode_dark">Dark</string>
+
+    <!-- About Ease -->
+    <string name="about_tagline">A tracking tool built for personal health management</string>
+    <string name="about_point_local">Local by default</string>
+    <string name="about_point_no_ads">No ads</string>
+
+    <string name="about_network_note">Optional online services use third-party providers.</string>
+    <string name="about_disclaimer">Calorie and activity figures are estimates, for reference only, and are not medical advice.</string>
+    <string name="about_icon_ai">App icon generated by AI</string>
+    <string name="legal_privacy">Privacy Policy</string>
+    <string name="action_close">Close</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Tool names -->
+    <string name="tool_body">Body data</string>
+    <string name="tool_water">Water</string>
+    <string name="tool_sleep">Sleep</string>
+    <string name="tool_sticker_calendar">Food calendar</string>
+
+    <!-- ==================== Food calendar (merged with the old meal diary) ==================== -->
+    <string name="foodcal_export">Export</string>
+    <string name="foodcal_export_image">Export as image</string>
+    <string name="foodcal_export_pdf">Export as PDF</string>
+    <string name="foodcal_export_csv">Export as spreadsheet</string>
+    <string name="foodcal_export_done">Exported</string>
+    <string name="foodcal_export_failed">Export failed, please try again</string>
+    <string name="foodcal_export_title">Ease food record</string>
+    <string name="foodcal_year_month">%2$s %1$d</string>
+    <string name="foodcal_empty_day">Nothing logged on this day</string>
+    <string name="foodcal_more_stickers">+%1$d</string>
+    <string name="foodcal_day_records">%1$d entries</string>
+    <string name="a11y_foodcal_day">%1$s, %2$d food entries</string>
+    <string name="a11y_foodcal_export">Export this month\'s food records</string>
+    <string name="foodcal_summary_meals">%1$d meals · %2$d days logged · %3$s kcal/day</string>
+    <string name="a11y_foodcal_prev_month">Previous month</string>
+    <string name="a11y_foodcal_next_month">Next month</string>
+
+    <!-- ==================== Share card ==================== -->
+    <string name="share_card_title">Share card</string>
+    <string name="share_card_save">Save to gallery</string>
+    <string name="share_card_saved">Saved to gallery</string>
+    <string name="share_card_failed">Something went wrong, please try again</string>
+    <string name="share_card_footer">Ease every day</string>
+    <string name="share_card_export_size">PNG · %1$d × %2$d</string>
+    <string name="share_notes_count">%1$d notes this month</string>
+    <string name="share_notes_more">…and %1$d more</string>
+
+    <!-- ⚠️ 2026-10-11: the "offer a share card after a screenshot" feature was removed
+         along with its settings toggle. Share cards themselves are unaffected. -->
+    <string name="tool_stool">Bowel log</string>
+    <string name="tool_blood_sugar">Blood sugar</string>
+    <string name="tool_blood_pressure">Blood pressure</string>
+    <string name="tool_medical_exam">Exam archive</string>
+    <string name="tool_foodbook">Saved foods</string>
+    <string name="tool_collage">Food sharing</string>
+    <string name="tool_notes">Personal notes</string>
+    <string name="tool_recipes">Recipes</string>
+    <string name="tool_plan">Weight-loss plan</string>
+    <string name="tool_expenses">Income &amp; expenses</string>
+    <string name="expense_month_total">%1$s expenditure</string>
+    <string name="tool_reports">Record totals</string>
+    <string name="tool_weekly_report">Weekly &amp; monthly reports</string>
+    <string name="tool_chat">Xiaoyi assistant</string>
+    <string name="tool_period">Period</string>
+
+    <string name="tool_agenda">Schedule &amp; tasks</string>
+    <string name="tool_medicine">Medication tracker</string>
+    <string name="tool_intimacy">Sex life</string>
+    <string name="intimacy_stats_empty">No sex life records for this period</string>
+    <string name="water_stats_empty">No water records for this period</string>
+    <string name="tool_profile_edit">Edit profile</string>
+    <string name="tool_badges">Badges</string>
+    <string name="tool_settings">Settings</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_diet">Diet</string>
+    <string name="diet_table_today">Today’s meals</string>
+    <string name="diet_table_day">Meals for this day</string>
+    <string name="diet_logged_counts">Foods %1$d · Meals %2$d</string>
+    <string name="diet_calorie_goal">Goal %1$s kcal</string>
+    <string name="diet_calorie_remaining">%1$s kcal remaining</string>
+    <string name="diet_calorie_over">%1$s kcal over goal</string>
+    <string name="diet_carbs">Carbs</string>
+    <string name="diet_protein">Protein</string>
+    <string name="diet_fat">Fat</string>
+    <string name="diet_macro_progress">" / %1$s g    %2$s%%"</string>
+    <string name="diet_nutrition_goals_unavailable">Complete your profile to see goals</string>
+    <string name="nav_exercise">Exercise</string>
+    <string name="nav_profile">Profile</string>
+    <string name="tab_record">Records</string>
+    <string name="tab_stats">Stats</string>
+    <string name="tab_plan">Plan</string>
+    <string name="shortcut_section_record">Records</string>
+    <string name="shortcut_section_plan_stats">Plan &amp; stats</string>
+
+    <!-- Appearance & theme -->
+    <string name="set_appearance_mode">Appearance mode</string>
+    <string name="set_appearance_mode_sub">In dark mode every card follows automatically.</string>
+    <string name="set_theme_section">Colour theme</string>
+    <string name="set_language">Language</string>
+    <string name="set_language_sub">Takes effect immediately. Anything you wrote yourself (notes, food names) is never translated.</string>
+    <string name="set_dark_note">Dark mode always uses the dark style</string>
+    <string name="set_glass_blur">Real-time glass blur</string>
+    <string name="set_glass_blur_on">Blurs what\'s behind each card for a stronger glass look; turn it off if your phone stutters.</string>
+    <string name="set_glass_blur_off">Default: glass is simulated with translucency only — lighter on battery and smoother.</string>
+
+    <!-- AI settings -->
+    <string name="set_ai_service">AI service</string>
+    <string name="set_ai_service_row">Provider · API Key · Model</string>
+    <string name="set_ai_service_sub">Xiaoyi and AI suggestions use this model. You can choose a separate image-capable model on the photo recognition screen.</string>
+    <string name="set_ai_switches">Switches</string>
+    <string name="set_ai_advice">AI suggestions</string>
+    <string name="set_photo_scan">Photo recognition</string>
+    <string name="set_ai_switches_sub">"AI suggestions" sends your aggregated intake for the day to your AI provider to write a short note; "Photo recognition" sends the photo you pick. Nothing is sent once you turn them off.</string>
+    <string name="set_ai_recog">Recognition &amp; wording</string>
+    <string name="set_scan_feedback">Recognition feedback</string>
+    <string name="set_custom_lines">My phrases</string>
+    <string name="set_ai_recog_sub">"Recognition feedback" shows which foods get misread most; "My phrases" holds your own lines, which also serve as a style sample for the AI.</string>
+    <string name="set_period_state">Cycle status</string>
+    <string name="set_period_in_ai">Let AI feedback consider cycle status</string>
+    <string name="set_period_in_ai_on">AI comments on the cycle page use the recorded flow, cramps, symptoms and mood for the day, excluding the date.</string>
+    <string name="set_period_in_ai_off">The cycle page uses built-in comments when this setting is off.</string>
+
+    <!-- Data management -->
+    <string name="set_backup_section">Backup &amp; restore</string>
+    <string name="set_export">Export backup</string>
+    <string name="set_backup_file">Ease_backup_%1$s.zip</string>
+    <string name="set_import">Import &amp; restore</string>
+    <string name="set_backup_sub">A backup is a local file (images included) saved wherever you choose — it is never uploaded anywhere. Importing overwrites the data already on this device.</string>
+    <string name="set_danger">Danger zone</string>
+    <string name="set_reset">Reset all data</string>
+    <string name="set_reset_sub">Erases every record and your profile on this device. This cannot be undone.</string>
+    <string name="set_import_title">Import backup</string>
+    <string name="set_import_body">Importing clears all current data and replaces it with the contents of the backup file. Continue?</string>
+    <string name="set_import_confirm">Import &amp; overwrite</string>
+    <string name="set_reset_body">This erases every record and your profile on this device. It cannot be undone. Continue?</string>
+    <string name="set_reset_confirm">Erase everything</string>
+    <string name="toast_exported">Backup exported</string>
+    <string name="err_export_failed">Export failed, please try again</string>
+    <string name="toast_reset_done">All data reset</string>
+
+    <!-- Background & home banner -->
+    <string name="set_global_bg">Global background</string>
+    <string name="set_global_bg_sub">Sits behind the whole app; cards carrying text stay opaque, so readability is never affected.</string>
+    <string name="set_bg_texture">Texture</string>
+    <string name="set_pick_image">Choose from gallery</string>
+    <string name="set_change_image">Change background</string>
+    <string name="set_bg_preview">Background preview</string>
+    <string name="set_bg_opacity">Background opacity</string>
+    <string name="set_bg_overlay">Dark overlay</string>
+    <string name="set_bg_scale">Display mode</string>
+    <string name="set_bg_crop">Fill &amp; crop</string>
+    <string name="set_bg_inside">Fit whole image</string>
+    <string name="set_bg_reset">Reset to default</string>
+    <string name="toast_bg_reset">Reset to the default background</string>
+    <string name="toast_bg_set">Background set</string>
+    <string name="err_bg_save">Could not save the background image, please try again</string>
+
+    <!-- ==================== Home ==================== -->
+    <string name="home_plan_today">Today\'s menu: %1$s · day %2$d</string>
+    <string name="home_badge_unlocked">%1$d-day streak — badge unlocked: "%2$s"!
+Keep going, tomorrow will be better.</string>
+    <string name="home_accept">Nice</string>
+    <string name="home_weekly_review">Last week</string>
+    <string name="home_ignore">Dismiss</string>
+    <string name="home_review_catchup">So close — you can make it up this week</string>
+    <string name="home_review_workout">Exercise %1$d days (goal %2$d)</string>
+    <string name="home_review_food">Food logged %1$d days (goal %2$d)</string>
+    <string name="home_reminder">Today\'s reminders</string>
+    <string name="home_setup_title">Complete your profile</string>
+    <string name="home_setup_sub">Enter your height and weight and we\'ll work out your BMR, daily calorie target and expected timeline</string>
+    <string name="home_setup_action">Fill it in</string>
+    <string name="home_intake_today">Today\'s intake</string>
+    <string name="home_intake_day">Intake</string>
+    <string name="home_meal_detail">Meals</string>
+    <string name="home_no_record">Nothing logged yet — add one on the Diet page</string>
+    <string name="home_target">Target %1$s kcal</string>
+    <string name="home_eaten">Eaten</string>
+    <string name="home_bmr">BMR</string>
+    <string name="home_surplus">Calorie surplus</string>
+    <string name="home_deficit">Calorie deficit</string>
+    <string name="home_over">Over by</string>
+    <string name="home_remaining">Remaining</string>
+    <string name="home_plan_entry_title">Your plan</string>
+    <string name="home_plan_entry_sub">Intake · Exercise · Check-ins</string>
+    <string name="home_plan_entry_action">View today\'s plan</string>
+    <string name="home_assess_diet">Diet %1$d%%</string>
+    <string name="home_assess_exercise">Exercise %1$s kcal</string>
+    <string name="home_assess_no_exercise">No exercise logged</string>
+    <string name="home_assess_protein_low">Protein low</string>
+    <string name="home_assess_protein_ok">Protein OK</string>
+    <string name="home_assessment">Today\'s review</string>
+    <string name="home_assessment_action">View suggestions</string>
+
+    <!-- Home: water / exercise tiles -->
+    <string name="home_water_tile">Water today</string>
+    <string name="home_exercise_tile">Exercise today</string>
+    <string name="home_workout">Workouts</string>
+    <string name="home_workout_goal_unset">Goal not set</string>
+    <string name="home_start_weight_value">Start %1$s kg</string>
+    <string name="home_weight_today">Today’s weight</string>
+    <string name="home_current_weight_value">Now %1$s kg</string>
+    <string name="home_no_plan">Nothing planned</string>
+    <string name="home_add_plan">+ Add a plan</string>
+    <string name="home_more_items">%1$d more</string>
+    <string name="home_minutes">%1$s min</string>
+
+    <!-- Home: date strip -->
+    <string name="a11y_select_date">Choose a date</string>
+    <string name="a11y_pick_month">Choose month</string>
+    <string name="a11y_prev_day">Previous day</string>
+    <string name="a11y_next_day">Next day</string>
+    <string name="a11y_jump">Go</string>
+    <string name="date_yesterday">Yesterday</string>
+    <string name="date_today">Today</string>
+    <string name="date_completion_percent">%1$d%% complete</string>
+    <string name="date_return_today">Back to today</string>
+    <string name="date_tomorrow">Tomorrow</string>
+
+    <!-- Home: weight progress -->
+    <string name="weight_progress">Weight progress</string>
+    <string name="weight_detail_entry">Details</string>
+    <string name="weight_change_total">Total change</string>
+    <string name="weight_progress_now">Progress</string>
+    <string name="weight_lost">Lost</string>
+    <string name="weight_goal_reached">Goal reached</string>
+    <string name="weight_remaining">%1$s kg to go</string>
+    <string name="weight_lost_none">Lost --</string>
+    <string name="weight_pct">%1$s%% done</string>
+    <string name="weight_pct_none">-- done</string>
+    <string name="weight_initial">Start</string>
+    <string name="weight_current">Now</string>
+    <string name="weight_target">Goal</string>
+    <string name="weight_setup_hint">Fill in your profile to see progress</string>
+    <string name="weight_msg_keep">Goal reached — now it\'s about keeping it</string>
+    <string name="weight_msg_start">The first step is the hardest — starting is enough</string>
+    <string name="weight_msg_step1">First step taken — keep it going</string>
+    <string name="weight_msg_steady">Coming down steadily, nice pace</string>
+    <string name="weight_msg_close">Not far from your goal now</string>
+
+    <!-- Scan a screenshot to log metrics -->
+    <string name="scan_metric_title">Log body data · %1$s</string>
+    <string name="scan_reading_image">Reading image…</string>
+    <string name="scan_recognising">Recognising numbers, please wait…</string>
+    <string name="scan_read_failed_title">Can\'t read this image</string>
+    <string name="scan_read_failed_body">This image can\'t be opened. Take another photo or pick a different one.</string>
+    <string name="scan_nothing_title">Nothing written</string>
+    <string name="scan_recorded">Recorded</string>
+    <string name="scan_or_screenshot">or scan a screenshot</string>
+    <string name="scan_photo">Take a photo</string>
+    <string name="scan_pick">Pick from gallery</string>
+    <string name="scan_privacy_note">Weight, sleep, steps and calories can all be recognised. The image is sent to your AI provider only when you tap "Start"; if it isn\'t configured yet, add a key in Settings → AI service.</string>
+    <string name="scan_form_title">Log today\'s body data</string>
+    <string name="scan_form_sub">Fill in whatever you want to log — nothing is required.</string>
+    <string name="scan_weight">Weight (kg)</string>
+    <string name="scan_weight_hint">e.g. 57.2</string>
+    <string name="scan_steps">Steps</string>
+    <string name="scan_steps_hint">e.g. 12000</string>
+    <string name="scan_steps_auto">With no calorie figure, %1$s kcal will be recorded from steps × 0.04 (you can change it).</string>
+    <string name="scan_steps_auto_short">With no calorie figure, it is estimated at ≈0.04 kcal per step (you can change it).</string>
+    <string name="scan_kcal">Total calories burned today (kcal)</string>
+    <string name="scan_kcal_hint">Total for today, as shown in your screenshot</string>
+    <string name="scan_kcal_deduct">Today\'s logged exercise (%1$s kcal) is subtracted automatically so it isn\'t counted twice.</string>
+    <string name="scan_kcal_no_exercise">No exercise logged today — this figure will be used as-is.</string>
+    <string name="scan_sleep_score">Sleep score</string>
+    <string name="scan_sleep_score_hint">1–100, can be left blank</string>
+    <string name="scan_sleep_in">Fell asleep</string>
+    <string name="scan_sleep_out">Woke up</string>
+    <string name="scan_sleep_note">Sleep is only saved when both falling-asleep and waking times are filled in.</string>
+    <string name="scan_write_today">Save to today</string>
+    <string name="scan_screenshot">Screenshot</string>
+    <string name="scan_start">Start recognition</string>
+    <string name="scan_reselect">Choose another image</string>
+    <string name="scan_no_data">No weight, steps, sleep or calorie figures were found in this image. Try a clearer screenshot.</string>
+    <string name="scan_service_unavailable">The recognition service is unavailable right now. Please try again shortly.</string>
+    <string name="scan_retry">Retry</string>
+    <string name="scan_rechoose">Take or pick another photo</string>
+    <string name="action_back">Back</string>
+    <string name="scan_result_title">Results (untick anything you don\'t need) — save to today</string>
+    <string name="scan_weight_label">Weight</string>
+    <string name="scan_steps_label">%1$s steps</string>
+    <string name="scan_kcal_label">Calories burned</string>
+    <string name="scan_sleep_label">Sleep</string>
+    <string name="scan_where">Where it goes</string>
+    <string name="scan_where_today">Today, %1$s</string>
+    <string name="scan_where_note">Weight → body records · Steps → daily steps (not shown on home) · Sleep → sleep records (times can be edited later) · Calories → exercise records.
+Sleep is only saved with both times; the score is converted to a quality rating.</string>
+    <string name="scan_write_with_count">Save to today (%1$d)</string>
+    <string name="scan_change_image">Use a different image</string>
+
+    <!-- Scan metrics: saved-item labels -->
+    <string name="scan_item_weight">Weight %1$s kg</string>
+    <string name="scan_item_steps">%1$s steps</string>
+    <string name="scan_item_sleep">Sleep %1$s–%2$s</string>
+    <string name="scan_item_exercise">Calories burned (screenshot)</string>
+    <string name="scan_item_kcal">Burned %1$s kcal</string>
+    <string name="scan_item_daily">Daily activity %1$s kcal (total %2$s − logged exercise %3$s)</string>
+    <string name="scan_nothing_selected">Nothing selected to save</string>
+    <string name="scan_fill_one">Fill in at least one field</string>
+
+    <!-- ==================== Notifications (daily agenda reminders) ==================== -->
+
+    <string name="notif_channel_agenda">Agenda reminders</string>
+    <string name="notif_channel_agenda_desc">Reminders you set for individual agenda items</string>
+    <!-- Prefix shown when this is an advance reminder; %1$d = minutes until it starts -->
+    <string name="notif_agenda_start_in">Starts in %1$d min</string>
+    <!-- subText on the notification; %1$d = how many items are still open today -->
+    <string name="notif_agenda_left">%1$d left today</string>
+    <!-- Title of the collapsed group summary for one day -->
+    <string name="notif_agenda_group">%1$d things left today</string>
+    <string name="notif_action_done">Done</string>
+    <string name="notif_action_snooze">Snooze 10 min</string>
+
+    <!-- ==================== Food units (servings / grams) ==================== -->
+    <!-- English has fewer distinct counters than Chinese, so several map to the same word -->
+    <string name="unit_piece">piece</string>
+    <string name="unit_stick">piece</string>
+    <string name="unit_slice">slice</string>
+    <string name="unit_bowl">bowl</string>
+    <string name="unit_box">box</string>
+    <string name="unit_cup">cup</string>
+    <string name="unit_bottle">bottle</string>
+    <string name="unit_can">can</string>
+    <string name="unit_bag">bag</string>
+    <string name="unit_serving">serving</string>
+    <string name="unit_spoon">spoon</string>
+    <string name="unit_chunk">piece</string>
+    <string name="unit_pair">pair</string>
+    <string name="unit_bucket">bucket</string>
+    <string name="unit_basket">basket</string>
+    <string name="unit_wedge">wedge</string>
+    <string name="unit_half">half</string>
+    <string name="unit_jar">cup</string>
+    <string name="unit_pack">pack</string>
+
+    <string name="unit_one_serving">1 %1$s ≈ %2$s g</string>
+    <string name="unit_skewer">skewer</string>
+    <string name="unit_ml">ml</string>
+    <string name="unit_servings_approx">≈ %1$s %2$s</string>
+    <string name="unit_record_label">%1$s %2$s (≈ %3$s g)</string>
+    <string name="unit_half_serving">half %1$s</string>
+    <string name="unit_count_label">%1$s %2$s</string>
+
+    <string name="unit_mode_servings">Servings</string>
+    <string name="unit_mode_grams">Grams</string>
+    <string name="unit_edit_title">Unit &amp; serving weight</string>
+    <string name="unit_edit_grams">Grams per serving</string>
+    <string name="unit_edit_note">Saved as this food\'s default for next time</string>
+
+    <!-- ==================== Add food: quantity dialog ==================== -->
+
+    <string name="qty_nutrition_per100g">Per 100g: %1$s kcal · Protein %2$s g · Carbs %3$s g · Fat %4$s g</string>
+    <string name="qty_grams_approx">≈ %1$s g</string>
+    <string name="qty_switch_to_grams">Switch to grams</string>
+    <string name="qty_switch_to_servings">Switch to servings</string>
+    <string name="qty_kcal_label">Estimated</string>
+    <string name="qty_add_spend">＋ Add cost</string>
+    <string name="qty_category">Category</string>
+    <string name="qty_spend_label">Cost (optional, CNY)</string>
+    <string name="qty_reference_note">Calories are estimates; the merchant\'s figures prevail</string>
+    <string name="qty_spend_hint">¥%1$s and %2$s kcal this meal</string>
+    <string name="qty_add">Add</string>
+
+    <!-- ==================== Add food: list page ==================== -->
+
+    <string name="add_search_hint">Search foods</string>
+    <string name="add_food_title">Add food</string>
+    <string name="add_clear">Clear</string>
+    <string name="add_empty_none">No foods yet</string>
+    <string name="add_empty_query">No match for \"%1$s\"</string>
+    <string name="add_from_recipe">Add from a recipe</string>
+    <string name="add_not_found">Can\'t find it?</string>
+    <string name="add_truncated">Showing part of the results; type a food name to narrow it down</string>
+
+    <string name="add_row_kcal_unit">kcal / 1 %1$s</string>
+    <string name="add_row_kcal_100g">kcal / 100g</string>
+
+    <string name="add_action_add">Add</string>
+    <string name="add_action_done">Added</string>
+
+    <string name="add_toast_added">Added · %1$s %2$s · %3$s kcal</string>
+    <string name="add_toast_undo">Undo</string>
+
+    <string name="add_summary">%1$s · %2$d added · %3$s kcal</string>
+    <string name="add_summary_done">Done</string>
+
+    <string name="qty_more">+ More (cost, category)</string>
+    <string name="qty_add_to_meal">Add to %1$s</string>
+    <string name="qty_decrease">Decrease</string>
+    <string name="qty_increase">Increase</string>
+
+    <string name="added_title">%1$s · %2$d added</string>
+    <string name="added_total">Total %1$s kcal</string>
+    <string name="added_deleted">Deleted · %1$s</string>
+    <string name="added_remove">Remove</string>
+    <string name="added_expand">View added items</string>
+
+    <string name="meal_breakfast">Breakfast</string>
+    <string name="meal_lunch">Lunch</string>
+    <string name="meal_dinner">Dinner</string>
+    <string name="meal_snack">Snack</string>
+    <!-- Time picker sheet -->
+    <string name="agenda_time_confirm">Done</string>
+    <string name="agenda_period_dawn">Late night</string>
+    <string name="agenda_period_morning">Morning</string>
+    <string name="agenda_period_noon">Noon</string>
+    <string name="agenda_period_afternoon">Afternoon</string>
+    <string name="agenda_period_evening">Evening</string>
+
+    <!-- ==================== Notes ==================== -->
+    <!-- Home -->
+    <string name="note_search">Search notes</string>
+    <string name="note_search_hint">Search your notes</string>
+    <string name="note_search_empty">No notes match that</string>
+    <string name="note_action_delete">Delete</string>
+    <string name="note_delete_title">Delete this note?</string>
+    <string name="note_delete_body">You can bring it back with Undo below.</string>
+    <string name="a11y_note_add">Write a new note</string>
+    <string name="a11y_note_day">%1$s, %2$d notes</string>
+    <string name="a11y_note_day_empty">%1$s, no notes yet</string>
+
+    <!-- Home: empty state card -->
+    <string name="note_today_empty">No note today yet</string>
+    <string name="note_day_empty">No note on this day</string>
+    <string name="note_write_one">Write one</string>
+    <string name="note_write_one_past">Add one</string>
+    <string name="a11y_note_book">My notebooks</string>
+
+    <!-- Home: this month\'s progress card -->
+    <string name="note_progress_title">%1$d / %2$d written this month</string>
+    <string name="note_progress_hint">%1$d more for next month\'s notebook</string>
+    <string name="note_progress_done">Goal reached — your notebook arrives next month</string>
+
+    <!-- Editor -->
+    <string name="note_done">Done</string>
+    <string name="note_page_of">%1$d / %2$d</string>
+    <string name="note_placeholder">Write something…</string>
+    <string name="note_mood_today">Today\'s mood</string>
+    <string name="note_pill_mood_line">Mood line</string>
+    <string name="note_pill_kcal">%1$s kcal that day</string>
+    <string name="note_share_failed">Could not export, please try again</string>
+    <string name="note_discard_title">Discard this note?</string>
+    <string name="note_discard_body">What you wrote hasn\'t been saved, and going back will lose it.</string>
+    <string name="note_discard_confirm">Discard</string>
+    <string name="note_discard_keep">Keep writing</string>
+    <string name="a11y_note_share">Export this card as an image and share it</string>
+    <string name="a11y_note_back">Back</string>
+    <string name="toast_note_pick_mood_first">Pick a mood first</string>
+    <string name="toast_note_no_food_today">Nothing logged to eat today yet</string>
+
+    <!-- ==================== My notebooks ==================== -->
+    <string name="notebook_title">My notebooks</string>
+    <string name="notebook_sub">Write %1$d notes in a month and its notebook arrives the following month</string>
+    <string name="notebook_earned">%1$s notebook · Earned</string>
+    <string name="notebook_issued">%1$d notes · filed %2$s</string>
+    <string name="notebook_locked">%1$s notebook · Not reached</string>
+    <string name="notebook_locked_hint">%1$d written that month — goal not reached</string>
+    <string name="notebook_current">In progress · %1$d written</string>
+    <string name="notebook_open">Open it</string>
+    <string name="notebook_export_pdf">Export PDF</string>
+    <string name="notebook_toast_earned">Your %1$s notebook has arrived</string>
+    <string name="notebook_page_of">%1$d / %2$d</string>
+    <string name="notebook_cover_count">%1$d notes</string>
+    <string name="notebook_page_notes">Notes</string>
+    <string name="notebook_exported">Exported</string>
+    <string name="notebook_export_failed">Export failed, please try again</string>
+    <string name="a11y_notebook_back">Back</string>
+    <string name="notebook_year_month">%2$s %1$d</string>
+    <string name="notebook_pdf_name">Ease-notes-%1$s.pdf</string>
+    <string name="a11y_notebook_export">Export this notebook as a PDF</string>
+
+    <!-- Mood level names -->
+    <string name="note_mood_1">Down</string>
+    <string name="note_mood_2">Sad</string>
+    <string name="note_mood_3">Calm</string>
+    <string name="note_mood_4">Happy</string>
+    <string name="note_mood_5">Elated</string>
+
+
+    <!-- Preset mood lines, picked at random when the switch is on.
+         All local strings — no network and no AI involved. -->
+    <string-array name="note_mood_1_lines">
+        <item>Today feels heavy. Writing it down is enough.</item>
+        <item>Low tide is part of the weather too.</item>
+        <item>No need to hurry back up.</item>
+        <item>Write it down and set a little of it aside.</item>
+        <item>A day like this still counts.</item>
+    </string-array>
+    <string-array name="note_mood_2_lines">
+        <item>The sadness is real, but it won\'t always be.</item>
+        <item>Let yourself stay here for a while.</item>
+        <item>Saying a bit of it makes it lighter.</item>
+        <item>You did okay today.</item>
+        <item>Tomorrow may not be better, but you\'ll be gentler with yourself.</item>
+    </string-array>
+    <string-array name="note_mood_3_lines">
+        <item>An ordinary day is still worth remembering.</item>
+        <item>Nothing much happened — that\'s good.</item>
+        <item>The day passed, quietly.</item>
+        <item>Calm isn\'t empty.</item>
+        <item>Steady is a good place to be.</item>
+    </string-array>
+    <string-array name="note_mood_4_lines">
+        <item>Store today\'s happiness here.</item>
+        <item>Good things deserve an extra line.</item>
+        <item>Hold on to this feeling.</item>
+        <item>Small joys count too.</item>
+        <item>May you have many days like this.</item>
+    </string-array>
+    <string-array name="note_mood_5_lines">
+        <item>Today deserves fireworks.</item>
+        <item>A day like this is worth writing down.</item>
+        <item>Happy enough to tell everyone.</item>
+        <item>Remember this moment — you can take it out later.</item>
+        <item>Wonderful. Truly wonderful.</item>
+    </string-array>
+
+    <!-- ==================== Study (知行) · Home ==================== -->
+    <string name="study_stats">Stats</string>
+    <string name="study_reminder">Reminders</string>
+    <string name="study_streak_pill">%1$d-day streak</string>
+    <string name="study_started_at">Started %1$s</string>
+    <string name="study_this_session">This session</string>
+    <string name="study_goal_reached">Today\'s goal reached</string>
+    <string name="study_paused">Paused</string>
+    <string name="study_end_session">End session</string>
+    <string name="study_start_session">Start studying</string>
+    <string name="study_free_study">Free study</string>
+    <string name="study_deleted_plan">Deleted plan</string>
+    <string name="study_pick_plan">Pick a plan</string>
+    <string name="study_today_tasks">Today\'s study tasks</string>
+    <string name="study_learned_of">Learned %1$s / %2$s</string>
+    <string name="study_in_progress">In progress</string>
+    <string name="study_recent_records">Recent records</string>
+    <string name="study_see_all">All</string>
+    <string name="study_menu_new_plan">New plan</string>
+    <string name="study_menu_log_record">Log a session</string>
+    <string name="study_menu_timer_no_plan">Timer without a plan</string>
+    <string name="study_recent_empty">No records yet. Log one, or start a timer.</string>
+    <string name="study_local_only">Study data is included in local backups.</string>
+    <string name="study_no_plan_yet">No study plans yet — create a goal to get started</string>
+    <string name="study_new_plan_button">New study plan</string>
+    <string name="study_target_not_set">No goal</string>
+    <string name="study_today_and_goal">Today %1$s / Goal %2$s</string>
+
+    <string name="study_zero_minutes">0 min</string>
+    <string name="study_minutes">%1$d min</string>
+    <string name="study_hours">%1$d h</string>
+    <string name="study_hours_minutes">%1$d h %2$d min</string>
+
+    <!-- ==================== Study · Records ==================== -->
+    <string name="study_records_title">Study records</string>
+    <string name="study_manage_categories">Manage categories</string>
+    <string name="study_log_record">Log a session</string>
+    <string name="study_all_categories">All categories</string>
+    <string name="study_all_plans">All plans</string>
+    <string name="study_records_empty">No records yet — log your first session</string>
+    <string name="study_records_no_match">No records match this filter</string>
+    <string name="study_record_deleted">Record deleted</string>
+    <string name="study_record_saved">Session logged</string>
+    <string name="study_record_save_failed">Couldn\'t save — please try again</string>
+    <string name="study_uncategorized">Uncategorized</string>
+
+    <!-- ==================== Study · Stats ==================== -->
+    <string name="study_stats_title">Study stats</string>
+    <string name="study_tab_stats">Stats</string>
+    <string name="study_tab_calendar">Calendar</string>
+    <string name="study_week_total">This week</string>
+    <string name="study_streak_days">Day streak</string>
+    <string name="study_days_unit">%1$d d</string>
+    <string name="study_today_done">Done today</string>
+    <string name="study_last7_days">Last 7 days</string>
+    <string name="study_chart_empty">Nothing logged in the last 7 days</string>
+
+    <!-- ==================== Study · Calendar ==================== -->
+    <string name="study_calendar_title">Study calendar</string>
+    <string name="study_prev_month">Previous month</string>
+    <string name="study_next_month">Next month</string>
+    <string name="study_calendar_empty">Nothing logged on this day</string>
+    <string name="study_calendar_summary">%1$s total · %2$d records · %3$s</string>
+    <string name="study_calendar_today_suffix">" (today)"</string>
+    <string name="study_list_sep">", "</string>
+    <string name="add_library_reuse_hint">%1$d local foods · reuse saved stickers</string>
+
+
+    <string name="weight_trend_week">7 days</string>
+    <string name="weight_trend_month">30 days</string>
+    <string name="weight_trend_all">All</string>
+    <string name="care_chat_intro">Xiaoyi naturally checks in based on your day, including meals, exercise, water, and evening wind-down.</string>
+    <string name="care_off_intro">Turn this on for adaptive daily greetings and gentle meal, exercise, water, and evening care.</string>
+    <string name="care_allow_notifications">Allow notifications</string>
+    <string name="care_daily_frequency">Daily check-ins</string>
+    <string name="care_greeting_detail">Everyday and holiday greetings</string>
+    <string name="care_occasion_title">Birthdays, holidays and solar terms</string>
+    <string name="care_occasion_detail">Get a greeting on the day.</string>
+    <string name="care_birthday_date">Birthday · %1$d/%2$d</string>
+    <string name="care_reminder_group">Daily reminders</string>
+    <string name="care_reminder_detail">Meal, exercise and water reminders have separate limits.</string>
+    <string name="care_meal_detail">Get a meal suggestion around your scheduled mealtime.</string>
+    <string name="care_exercise_detail">Get a reminder at your planned time if you have not already been active.</string>
+    <string name="care_water_reminder">Water reminders</string>
+    <string name="care_water_detail">Get an afternoon reminder when your water log is below half your goal.</string>
+    <string name="care_notification_detail">Allow system notifications to receive messages when the app is closed.</string>
+    <plurals name="care_daily_count">
+        <item quantity="one">%d time</item>
+        <item quantity="other">%d times</item>
+    </plurals>
+    <string name="scan_recognizing_food">Identifying food…</string>
+
+
+
+
+
+
+
+
+    <string name="member_points_streak">%1$d-day streak</string>
+
+
+
+    <string name="profile_checkin_action">Check in</string>
+    <string name="profile_checkin_done">Checked in</string>
+
+
+
+
+
+
+
+
+</resources>

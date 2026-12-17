@@ -1,0 +1,1062 @@
+[
+  {
+    "name": "鸡胸肉沙拉",
+    "aliases": [
+      "轻食沙拉",
+      "减脂沙拉",
+      "鸡胸沙拉"
+    ],
+    "category": "其他",
+    "kcalPer100g": 88,
+    "proteinPer100g": 8.5,
+    "carbPer100g": 7.2,
+    "fatPer100g": 2.8,
+    "source": "参考常见做法估算",
+    "servingGrams": 350,
+    "servingLabel": "份"
+  },
+  {
+    "name": "轻食沙拉碗",
+    "aliases": [
+      "沙拉碗",
+      "轻食碗",
+      "能量碗"
+    ],
+    "category": "其他",
+    "kcalPer100g": 80,
+    "proteinPer100g": 5.5,
+    "carbPer100g": 7.5,
+    "fatPer100g": 3.3,
+    "source": "参考常见做法估算",
+    "servingGrams": 400,
+    "servingLabel": "份"
+  },
+  {
+    "name": "鸡胸肉藜麦沙拉",
+    "aliases": [
+      "藜麦沙拉",
+      "藜麦鸡胸沙拉"
+    ],
+    "category": "其他",
+    "kcalPer100g": 95,
+    "proteinPer100g": 7.5,
+    "carbPer100g": 9.5,
+    "fatPer100g": 2.8,
+    "source": "参考常见做法估算",
+    "servingGrams": 400,
+    "servingLabel": "份"
+  },
+  {
+    "name": "三文鱼沙拉",
+    "aliases": [
+      "三文鱼轻食"
+    ],
+    "category": "其他",
+    "kcalPer100g": 100,
+    "proteinPer100g": 6.3,
+    "carbPer100g": 5.1,
+    "fatPer100g": 6.0,
+    "source": "参考常见做法估算",
+    "servingGrams": 350,
+    "servingLabel": "份"
+  },
+  {
+    "name": "金枪鱼沙拉",
+    "aliases": [
+      "金枪鱼轻食"
+    ],
+    "category": "其他",
+    "kcalPer100g": 80,
+    "proteinPer100g": 6.3,
+    "carbPer100g": 4.0,
+    "fatPer100g": 4.3,
+    "source": "参考常见做法估算",
+    "servingGrams": 350,
+    "servingLabel": "份"
+  },
+  {
+    "name": "虾仁沙拉",
+    "aliases": [
+      "鲜虾沙拉"
+    ],
+    "category": "其他",
+    "kcalPer100g": 69,
+    "proteinPer100g": 6.3,
+    "carbPer100g": 4.6,
+    "fatPer100g": 2.9,
+    "source": "参考常见做法估算",
+    "servingGrams": 350,
+    "servingLabel": "份"
+  },
+  {
+    "name": "牛肉沙拉",
+    "aliases": [
+      "牛排沙拉"
+    ],
+    "category": "其他",
+    "kcalPer100g": 97,
+    "proteinPer100g": 8.0,
+    "carbPer100g": 4.6,
+    "fatPer100g": 5.4,
+    "source": "参考常见做法估算",
+    "servingGrams": 350,
+    "servingLabel": "份"
+  },
+  {
+    "name": "纯蔬菜沙拉",
+    "aliases": [
+      "蔬菜沙拉",
+      "素沙拉"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 30,
+    "proteinPer100g": 1.0,
+    "carbPer100g": 4.0,
+    "fatPer100g": 1.0,
+    "source": "参考常见做法估算",
+    "servingGrams": 300,
+    "servingLabel": "份"
+  },
+  {
+    "name": "牛油果沙拉",
+    "aliases": [
+      "牛油果蔬菜沙拉"
+    ],
+    "category": "其他",
+    "kcalPer100g": 83,
+    "proteinPer100g": 2.0,
+    "carbPer100g": 6.0,
+    "fatPer100g": 6.0,
+    "source": "参考常见做法估算",
+    "servingGrams": 300,
+    "servingLabel": "份"
+  },
+  {
+    "name": "水果沙拉",
+    "aliases": [
+      "水果拼盘"
+    ],
+    "category": "水果",
+    "kcalPer100g": 50,
+    "proteinPer100g": 0.5,
+    "carbPer100g": 11.7,
+    "fatPer100g": 0.2,
+    "source": "参考常见做法估算",
+    "servingGrams": 300,
+    "servingLabel": "份"
+  },
+  {
+    "name": "油醋汁",
+    "aliases": [
+      "油醋沙拉汁"
+    ],
+    "category": "调味",
+    "kcalPer100g": 400,
+    "proteinPer100g": 1.5,
+    "carbPer100g": 35.0,
+    "fatPer100g": 27.5,
+    "source": "参考常见做法估算",
+    "servingGrams": 20,
+    "servingLabel": "勺"
+  },
+  {
+    "name": "低脂沙拉汁（意式）",
+    "aliases": [
+      "低脂沙拉汁",
+      "低脂沙拉酱"
+    ],
+    "category": "调味",
+    "kcalPer100g": 102.0,
+    "proteinPer100g": 0.39,
+    "carbPer100g": 9.99,
+    "fatPer100g": 6.68,
+    "source": "USDA SR Legacy · 171405（商业意式减脂沙拉汁参考值；具体产品以标签为准）",
+    "servingGrams": 20,
+    "servingLabel": "勺",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/171405/nutrients",
+    "referenceDescription": "Salad dressing, italian dressing, commercial, reduced fat"
+  },
+  {
+    "name": "水煮鸡胸肉",
+    "aliases": [
+      "白水煮鸡胸",
+      "水煮鸡胸"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 110,
+    "proteinPer100g": 20.7,
+    "carbPer100g": 0.0,
+    "fatPer100g": 2.4,
+    "source": "参考常见做法估算",
+    "servingGrams": 150,
+    "servingLabel": "份"
+  },
+  {
+    "name": "香煎鸡胸肉",
+    "aliases": [
+      "香煎鸡胸",
+      "煎鸡胸"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 120,
+    "proteinPer100g": 18.7,
+    "carbPer100g": 1.3,
+    "fatPer100g": 4.7,
+    "source": "参考常见做法估算",
+    "servingGrams": 150,
+    "servingLabel": "份"
+  },
+  {
+    "name": "黑椒鸡胸肉",
+    "aliases": [
+      "黑椒鸡胸"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 113,
+    "proteinPer100g": 18.0,
+    "carbPer100g": 2.0,
+    "fatPer100g": 3.7,
+    "source": "参考常见做法估算",
+    "servingGrams": 150,
+    "servingLabel": "份"
+  },
+  {
+    "name": "奥尔良鸡胸肉",
+    "aliases": [
+      "奥尔良鸡胸"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 107,
+    "proteinPer100g": 16.7,
+    "carbPer100g": 3.3,
+    "fatPer100g": 2.7,
+    "source": "参考常见做法估算",
+    "servingGrams": 150,
+    "servingLabel": "份"
+  },
+  {
+    "name": "即食鸡胸肉",
+    "aliases": [
+      "开袋即食鸡胸",
+      "鸡胸肉即食"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 130,
+    "proteinPer100g": 24.0,
+    "carbPer100g": 2.0,
+    "fatPer100g": 3.0,
+    "source": "参考常见做法估算",
+    "servingGrams": 100,
+    "servingLabel": "袋"
+  },
+  {
+    "name": "鸡胸肉丸",
+    "aliases": [
+      "鸡肉丸",
+      "鸡胸丸"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 120,
+    "proteinPer100g": 13.3,
+    "carbPer100g": 4.0,
+    "fatPer100g": 5.3,
+    "source": "参考常见做法估算",
+    "servingGrams": 150,
+    "servingLabel": "份"
+  },
+  {
+    "name": "鸡胸肉肠",
+    "aliases": [
+      "鸡肉肠",
+      "鸡胸肠"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 150,
+    "proteinPer100g": 20.0,
+    "carbPer100g": 5.0,
+    "fatPer100g": 6.0,
+    "source": "参考常见做法估算",
+    "servingGrams": 100,
+    "servingLabel": "根"
+  },
+  {
+    "name": "卤鸡胸",
+    "aliases": [
+      "卤鸡胸肉"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 93,
+    "proteinPer100g": 17.3,
+    "carbPer100g": 2.0,
+    "fatPer100g": 2.0,
+    "source": "参考常见做法估算",
+    "servingGrams": 150,
+    "servingLabel": "份"
+  },
+  {
+    "name": "卤牛肉",
+    "aliases": [
+      "卤牛腱",
+      "酱牛肉"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 133,
+    "proteinPer100g": 20.0,
+    "carbPer100g": 2.7,
+    "fatPer100g": 5.3,
+    "source": "参考常见做法估算",
+    "servingGrams": 150,
+    "servingLabel": "份"
+  },
+  {
+    "name": "牛肉干（碎制）",
+    "aliases": [
+      "牛肉干",
+      "风干牛肉"
+    ],
+    "category": "零食",
+    "kcalPer100g": 410.0,
+    "proteinPer100g": 33.2,
+    "carbPer100g": 11.0,
+    "fatPer100g": 25.6,
+    "source": "USDA SR Legacy · 167536（碎制牛肉干参考值；具体产品以标签为准）",
+    "servingGrams": 50,
+    "servingLabel": "包",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/167536/nutrients",
+    "referenceDescription": "Snacks, beef jerky, chopped and formed"
+  },
+  {
+    "name": "金枪鱼罐头",
+    "aliases": [
+      "水浸金枪鱼",
+      "金枪鱼罐头水浸"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 110,
+    "proteinPer100g": 24.0,
+    "carbPer100g": 0.0,
+    "fatPer100g": 1.0,
+    "source": "参考常见做法估算",
+    "servingGrams": 100,
+    "servingLabel": "罐"
+  },
+  {
+    "name": "水煮虾",
+    "aliases": [
+      "白灼虾",
+      "水煮虾仁"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 67,
+    "proteinPer100g": 13.3,
+    "carbPer100g": 0.7,
+    "fatPer100g": 1.0,
+    "source": "参考常见做法估算",
+    "servingGrams": 150,
+    "servingLabel": "份"
+  },
+  {
+    "name": "鸡蛋白",
+    "aliases": [
+      "蛋清",
+      "蛋白",
+      "egg white"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 52,
+    "proteinPer100g": 10.9,
+    "carbPer100g": 0.9,
+    "fatPer100g": 0.3,
+    "source": "中国食物成分表",
+    "servingGrams": 33,
+    "servingLabel": "个"
+  },
+  {
+    "name": "低脂芝士片",
+    "aliases": [
+      "低脂奶酪片"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 250,
+    "proteinPer100g": 30.0,
+    "carbPer100g": 5.0,
+    "fatPer100g": 12.5,
+    "source": "参考常见做法估算",
+    "servingGrams": 20,
+    "servingLabel": "片"
+  },
+  {
+    "name": "希腊酸奶",
+    "aliases": [
+      "无糖希腊酸奶",
+      "浓缩酸奶",
+      "greek yogurt"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 50,
+    "proteinPer100g": 5.0,
+    "carbPer100g": 2.0,
+    "fatPer100g": 2.5,
+    "source": "参考常见做法估算",
+    "servingGrams": 200,
+    "servingLabel": "杯"
+  },
+  {
+    "name": "无糖酸奶",
+    "aliases": [
+      "原味酸奶",
+      "无糖原味酸奶"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 30,
+    "proteinPer100g": 2.0,
+    "carbPer100g": 2.5,
+    "fatPer100g": 1.5,
+    "source": "参考常见做法估算",
+    "servingGrams": 200,
+    "servingLabel": "杯"
+  },
+  {
+    "name": "脱脂酸奶",
+    "aliases": [
+      "零脂酸奶"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 23,
+    "proteinPer100g": 2.3,
+    "carbPer100g": 3.0,
+    "fatPer100g": 0.3,
+    "source": "参考常见做法估算",
+    "servingGrams": 200,
+    "servingLabel": "杯"
+  },
+  {
+    "name": "无糖豆花",
+    "aliases": [
+      "豆花",
+      "豆腐脑无糖"
+    ],
+    "category": "豆制品",
+    "kcalPer100g": 25,
+    "proteinPer100g": 2.5,
+    "carbPer100g": 1.3,
+    "fatPer100g": 1.3,
+    "source": "参考常见做法估算",
+    "servingGrams": 200,
+    "servingLabel": "碗"
+  },
+  {
+    "name": "杂粮饭",
+    "aliases": [
+      "五谷饭",
+      "杂粮米饭"
+    ],
+    "category": "主食",
+    "kcalPer100g": 77,
+    "proteinPer100g": 2.0,
+    "carbPer100g": 16.0,
+    "fatPer100g": 0.5,
+    "source": "参考常见做法估算",
+    "servingGrams": 150,
+    "servingLabel": "碗"
+  },
+  {
+    "name": "紫米饭",
+    "aliases": [
+      "紫薯饭"
+    ],
+    "category": "主食",
+    "kcalPer100g": 80,
+    "proteinPer100g": 2.3,
+    "carbPer100g": 16.7,
+    "fatPer100g": 0.6,
+    "source": "参考常见做法估算",
+    "servingGrams": 150,
+    "servingLabel": "碗"
+  },
+  {
+    "name": "全麦贝果",
+    "aliases": [
+      "贝果"
+    ],
+    "category": "主食",
+    "kcalPer100g": 250,
+    "proteinPer100g": 10.0,
+    "carbPer100g": 48.0,
+    "fatPer100g": 2.0,
+    "source": "参考常见做法估算",
+    "servingGrams": 100,
+    "servingLabel": "个"
+  },
+  {
+    "name": "全麦三明治",
+    "aliases": [
+      "全麦三明治半个",
+      "轻食三明治"
+    ],
+    "category": "其他",
+    "kcalPer100g": 156,
+    "proteinPer100g": 7.8,
+    "carbPer100g": 20.0,
+    "fatPer100g": 4.4,
+    "source": "参考常见做法估算",
+    "servingGrams": 180,
+    "servingLabel": "份"
+  },
+  {
+    "name": "鸡胸肉三明治",
+    "aliases": [
+      "鸡肉三明治"
+    ],
+    "category": "其他",
+    "kcalPer100g": 160,
+    "proteinPer100g": 12.0,
+    "carbPer100g": 17.0,
+    "fatPer100g": 4.5,
+    "source": "参考常见做法估算",
+    "servingGrams": 200,
+    "servingLabel": "份"
+  },
+  {
+    "name": "低脂鸡肉卷",
+    "aliases": [
+      "鸡肉卷饼"
+    ],
+    "category": "其他",
+    "kcalPer100g": 159,
+    "proteinPer100g": 10.9,
+    "carbPer100g": 17.3,
+    "fatPer100g": 4.5,
+    "source": "参考常见做法估算",
+    "servingGrams": 220,
+    "servingLabel": "份"
+  },
+  {
+    "name": "全麦鸡肉卷",
+    "aliases": [
+      "全麦卷饼"
+    ],
+    "category": "其他",
+    "kcalPer100g": 165,
+    "proteinPer100g": 11.3,
+    "carbPer100g": 17.4,
+    "fatPer100g": 4.8,
+    "source": "参考常见做法估算",
+    "servingGrams": 230,
+    "servingLabel": "份"
+  },
+  {
+    "name": "荞麦面",
+    "aliases": [
+      "荞麦面条",
+      "一份荞麦面"
+    ],
+    "category": "主食",
+    "kcalPer100g": 113,
+    "proteinPer100g": 4.0,
+    "carbPer100g": 22.0,
+    "fatPer100g": 1.0,
+    "source": "参考常见做法估算",
+    "servingGrams": 300,
+    "servingLabel": "份"
+  },
+  {
+    "name": "荞麦冷面",
+    "aliases": [
+      "韩式冷面"
+    ],
+    "category": "主食",
+    "kcalPer100g": 109,
+    "proteinPer100g": 4.0,
+    "carbPer100g": 19.4,
+    "fatPer100g": 1.4,
+    "source": "参考常见做法估算",
+    "servingGrams": 350,
+    "servingLabel": "份"
+  },
+  {
+    "name": "魔芋面",
+    "aliases": [
+      "魔芋面条"
+    ],
+    "category": "主食",
+    "kcalPer100g": 12,
+    "proteinPer100g": 0.2,
+    "carbPer100g": 2.4,
+    "fatPer100g": 0.1,
+    "source": "参考常见做法估算",
+    "servingGrams": 250,
+    "servingLabel": "份"
+  },
+  {
+    "name": "魔芋粉丝",
+    "aliases": [
+      "魔芋丝"
+    ],
+    "category": "主食",
+    "kcalPer100g": 10,
+    "proteinPer100g": 0.2,
+    "carbPer100g": 2.0,
+    "fatPer100g": 0.1,
+    "source": "参考常见做法估算",
+    "servingGrams": 250,
+    "servingLabel": "份"
+  },
+  {
+    "name": "魔芋结",
+    "aliases": [
+      "魔芋结一份"
+    ],
+    "category": "主食",
+    "kcalPer100g": 10,
+    "proteinPer100g": 0.2,
+    "carbPer100g": 2.0,
+    "fatPer100g": 0.1,
+    "source": "参考常见做法估算",
+    "servingGrams": 200,
+    "servingLabel": "份"
+  },
+  {
+    "name": "水煮西兰花",
+    "aliases": [
+      "白灼西兰花"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 20,
+    "proteinPer100g": 1.5,
+    "carbPer100g": 3.5,
+    "fatPer100g": 0.3,
+    "source": "参考常见做法估算",
+    "servingGrams": 200,
+    "servingLabel": "份"
+  },
+  {
+    "name": "清炒芦笋",
+    "aliases": [
+      "蒜炒芦笋"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 40,
+    "proteinPer100g": 2.0,
+    "carbPer100g": 3.3,
+    "fatPer100g": 2.0,
+    "source": "参考常见做法估算",
+    "servingGrams": 150,
+    "servingLabel": "份"
+  },
+  {
+    "name": "蒸红薯",
+    "aliases": [
+      "烤地瓜",
+      "烤红薯",
+      "地瓜"
+    ],
+    "category": "主食",
+    "kcalPer100g": 45,
+    "proteinPer100g": 0.8,
+    "carbPer100g": 10.5,
+    "fatPer100g": 0.1,
+    "source": "参考常见做法估算",
+    "servingGrams": 200,
+    "servingLabel": "个"
+  },
+  {
+    "name": "蒸紫薯",
+    "aliases": [
+      "紫薯"
+    ],
+    "category": "主食",
+    "kcalPer100g": 48,
+    "proteinPer100g": 0.9,
+    "carbPer100g": 11.0,
+    "fatPer100g": 0.1,
+    "source": "参考常见做法估算",
+    "servingGrams": 200,
+    "servingLabel": "个"
+  },
+  {
+    "name": "蒸玉米",
+    "aliases": [
+      "水煮玉米",
+      "玉米棒一根"
+    ],
+    "category": "主食",
+    "kcalPer100g": 55,
+    "proteinPer100g": 2.0,
+    "carbPer100g": 12.0,
+    "fatPer100g": 0.6,
+    "source": "参考常见做法估算",
+    "servingGrams": 200,
+    "servingLabel": "根"
+  },
+  {
+    "name": "鹰嘴豆",
+    "aliases": [
+      "熟鹰嘴豆",
+      "chickpea"
+    ],
+    "category": "豆制品",
+    "kcalPer100g": 350,
+    "proteinPer100g": 20.0,
+    "carbPer100g": 60.0,
+    "fatPer100g": 6.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "奇亚籽",
+    "aliases": [
+      "奇亚籽一勺"
+    ],
+    "category": "坚果",
+    "kcalPer100g": 490,
+    "proteinPer100g": 17.0,
+    "carbPer100g": 42.0,
+    "fatPer100g": 31.0,
+    "source": "参考常见做法估算",
+    "servingGrams": 15,
+    "servingLabel": "勺"
+  },
+  {
+    "name": "亚麻籽",
+    "aliases": [
+      "亚麻籽一勺"
+    ],
+    "category": "坚果",
+    "kcalPer100g": 530,
+    "proteinPer100g": 18.0,
+    "carbPer100g": 29.0,
+    "fatPer100g": 42.0,
+    "source": "参考常见做法估算",
+    "servingGrams": 15,
+    "servingLabel": "勺"
+  },
+  {
+    "name": "无糖花生酱",
+    "aliases": [
+      "纯花生酱"
+    ],
+    "category": "调味",
+    "kcalPer100g": 590,
+    "proteinPer100g": 25.0,
+    "carbPer100g": 20.0,
+    "fatPer100g": 50.0,
+    "source": "参考常见做法估算",
+    "servingGrams": 15,
+    "servingLabel": "勺"
+  },
+  {
+    "name": "燕麦麸皮",
+    "aliases": [
+      "燕麦麸"
+    ],
+    "category": "主食",
+    "kcalPer100g": 250,
+    "proteinPer100g": 17.0,
+    "carbPer100g": 66.0,
+    "fatPer100g": 7.0,
+    "source": "参考常见做法估算",
+    "servingGrams": 30,
+    "servingLabel": "勺"
+  },
+  {
+    "name": "隔夜燕麦杯",
+    "aliases": [
+      "隔夜燕麦",
+      "燕麦杯"
+    ],
+    "category": "其他",
+    "kcalPer100g": 107,
+    "proteinPer100g": 4.0,
+    "carbPer100g": 16.7,
+    "fatPer100g": 2.7,
+    "source": "参考常见做法估算",
+    "servingGrams": 300,
+    "servingLabel": "杯"
+  },
+  {
+    "name": "无糖酸奶碗",
+    "aliases": [
+      "酸奶碗",
+      "酸奶水果杯"
+    ],
+    "category": "其他",
+    "kcalPer100g": 70,
+    "proteinPer100g": 2.0,
+    "carbPer100g": 11.3,
+    "fatPer100g": 2.0,
+    "source": "参考常见做法估算",
+    "servingGrams": 300,
+    "servingLabel": "碗"
+  },
+  {
+    "name": "燕麦牛奶粥",
+    "aliases": [
+      "牛奶燕麦",
+      "燕麦粥"
+    ],
+    "category": "主食",
+    "kcalPer100g": 71,
+    "proteinPer100g": 2.9,
+    "carbPer100g": 10.9,
+    "fatPer100g": 1.7,
+    "source": "参考常见做法估算",
+    "servingGrams": 350,
+    "servingLabel": "碗"
+  },
+  {
+    "name": "代餐奶昔",
+    "aliases": [
+      "代餐粉冲剂",
+      "奶昔代餐"
+    ],
+    "category": "饮品",
+    "kcalPer100g": 50,
+    "proteinPer100g": 4.5,
+    "carbPer100g": 5.5,
+    "fatPer100g": 1.3,
+    "source": "参考常见做法估算",
+    "servingGrams": 400,
+    "servingLabel": "杯"
+  },
+  {
+    "name": "蛋白粉",
+    "aliases": [
+      "乳清蛋白粉",
+      "蛋白粉一勺"
+    ],
+    "category": "其他",
+    "kcalPer100g": 400,
+    "proteinPer100g": 80.0,
+    "carbPer100g": 10.0,
+    "fatPer100g": 5.0,
+    "source": "参考常见做法估算",
+    "servingGrams": 30,
+    "servingLabel": "勺"
+  },
+  {
+    "name": "蛋白棒",
+    "aliases": [
+      "能量棒",
+      "蛋白能量棒"
+    ],
+    "category": "零食",
+    "kcalPer100g": 333,
+    "proteinPer100g": 25.0,
+    "carbPer100g": 36.7,
+    "fatPer100g": 11.7,
+    "source": "参考常见做法估算",
+    "servingGrams": 60,
+    "servingLabel": "根"
+  },
+  {
+    "name": "膳食纤维粉",
+    "aliases": [
+      "纤维粉",
+      "膳食纤维"
+    ],
+    "category": "其他",
+    "kcalPer100g": 200,
+    "proteinPer100g": 3.3,
+    "carbPer100g": 53.3,
+    "fatPer100g": 1.3,
+    "source": "参考常见做法估算",
+    "servingGrams": 15,
+    "servingLabel": "勺"
+  },
+  {
+    "name": "每日坚果",
+    "aliases": [
+      "每日坚果一包",
+      "混合坚果小包"
+    ],
+    "category": "坚果",
+    "kcalPer100g": 650,
+    "proteinPer100g": 20.0,
+    "carbPer100g": 25.0,
+    "fatPer100g": 55.0,
+    "source": "参考常见做法估算",
+    "servingGrams": 20,
+    "servingLabel": "包"
+  },
+  {
+    "name": "混合坚果（油烤含花生）",
+    "aliases": [
+      "混合坚果",
+      "坚果拼盘"
+    ],
+    "category": "坚果",
+    "kcalPer100g": 607.0,
+    "proteinPer100g": 20.04,
+    "carbPer100g": 21.05,
+    "fatPer100g": 53.95,
+    "source": "USDA SR Legacy · 170587（油烤含花生无盐混合坚果参考值；具体产品以标签为准）",
+    "servingGrams": 25,
+    "servingLabel": "包",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/170587/nutrients",
+    "referenceDescription": "Nuts, mixed nuts, oil roasted, with peanuts, without salt added"
+  },
+  {
+    "name": "圣女果",
+    "aliases": [
+      "小番茄",
+      "樱桃番茄"
+    ],
+    "category": "水果",
+    "kcalPer100g": 15,
+    "proteinPer100g": 0.7,
+    "carbPer100g": 3.3,
+    "fatPer100g": 0.1,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "低脂牛奶",
+    "aliases": [
+      "低脂奶",
+      "半脱脂牛奶",
+      "低脂纯牛乳",
+      "low fat milk"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 17,
+    "proteinPer100g": 1.4,
+    "carbPer100g": 2.0,
+    "fatPer100g": 0.5,
+    "source": "参考常见做法估算",
+    "servingGrams": 250,
+    "servingLabel": "盒"
+  },
+  {
+    "name": "气泡水",
+    "aliases": [
+      "苏打水",
+      "无糖气泡水"
+    ],
+    "category": "饮品",
+    "kcalPer100g": 0,
+    "proteinPer100g": 0.0,
+    "carbPer100g": 0.0,
+    "fatPer100g": 0.0,
+    "source": "参考常见做法估算",
+    "servingGrams": 500,
+    "servingLabel": "瓶"
+  },
+  {
+    "name": "零度可乐",
+    "aliases": [
+      "无糖可乐",
+      "零卡可乐"
+    ],
+    "category": "饮品",
+    "kcalPer100g": 0,
+    "proteinPer100g": 0.0,
+    "carbPer100g": 0.1,
+    "fatPer100g": 0.0,
+    "source": "参考常见做法估算",
+    "servingGrams": 400,
+    "servingLabel": "罐"
+  },
+  {
+    "name": "减脂餐",
+    "aliases": [
+      "标准减脂餐",
+      "减脂套餐"
+    ],
+    "category": "其他",
+    "kcalPer100g": 90,
+    "proteinPer100g": 7.0,
+    "carbPer100g": 9.0,
+    "fatPer100g": 2.6,
+    "source": "参考常见做法估算",
+    "servingGrams": 500,
+    "servingLabel": "份"
+  },
+  {
+    "name": "轻食餐",
+    "aliases": [
+      "轻食套餐",
+      "轻食餐盒"
+    ],
+    "category": "其他",
+    "kcalPer100g": 84,
+    "proteinPer100g": 6.7,
+    "carbPer100g": 8.4,
+    "fatPer100g": 2.4,
+    "source": "参考常见做法估算",
+    "servingGrams": 450,
+    "servingLabel": "份"
+  },
+  {
+    "name": "高蛋白减脂餐",
+    "aliases": [
+      "高蛋白餐",
+      "增肌减脂餐"
+    ],
+    "category": "其他",
+    "kcalPer100g": 104,
+    "proteinPer100g": 9.0,
+    "carbPer100g": 8.0,
+    "fatPer100g": 3.0,
+    "source": "参考常见做法估算",
+    "servingGrams": 500,
+    "servingLabel": "份"
+  },
+  {
+    "name": "健身餐",
+    "aliases": [
+      "健身餐增肌",
+      "增肌餐"
+    ],
+    "category": "其他",
+    "kcalPer100g": 108,
+    "proteinPer100g": 8.3,
+    "carbPer100g": 11.7,
+    "fatPer100g": 2.7,
+    "source": "参考常见做法估算",
+    "servingGrams": 600,
+    "servingLabel": "份"
+  },
+  {
+    "name": "轻食便当",
+    "aliases": [
+      "减脂便当"
+    ],
+    "category": "其他",
+    "kcalPer100g": 90,
+    "proteinPer100g": 5.8,
+    "carbPer100g": 10.0,
+    "fatPer100g": 2.7,
+    "source": "参考常见做法估算",
+    "servingGrams": 480,
+    "servingLabel": "份"
+  },
+  {
+    "name": "减脂鸡胸饺子",
+    "aliases": [
+      "鸡胸饺子",
+      "低脂饺子"
+    ],
+    "category": "主食",
+    "kcalPer100g": 150,
+    "proteinPer100g": 8.5,
+    "carbPer100g": 18.0,
+    "fatPer100g": 4.5,
+    "source": "参考常见做法估算",
+    "servingGrams": 400,
+    "servingLabel": "份"
+  },
+  {
+    "name": "减脂包子",
+    "aliases": [
+      "鸡胸包子",
+      "低脂包子"
+    ],
+    "category": "主食",
+    "kcalPer100g": 167,
+    "proteinPer100g": 8.9,
+    "carbPer100g": 24.4,
+    "fatPer100g": 3.9,
+    "source": "参考常见做法估算",
+    "servingGrams": 90,
+    "servingLabel": "个"
+  }
+]

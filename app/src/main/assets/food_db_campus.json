@@ -1,0 +1,769 @@
+[
+  {
+    "name": "鸡柳饭",
+    "aliases": [
+      "鸡柳盖饭",
+      "香酥鸡柳饭"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 340,
+    "servingLabel": "份",
+    "kcalPer100g": 166.2,
+    "proteinPer100g": 7.1,
+    "carbPer100g": 20.3,
+    "fatPer100g": 6.3
+  },
+  {
+    "name": "鸡米花盖饭",
+    "aliases": [
+      "鸡米花饭",
+      "鸡米花拌饭"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 350,
+    "servingLabel": "份",
+    "kcalPer100g": 166.1,
+    "proteinPer100g": 6.8,
+    "carbPer100g": 21.0,
+    "fatPer100g": 6.1
+  },
+  {
+    "name": "黑椒牛肉饭",
+    "aliases": [
+      "黑椒牛肉盖饭",
+      "黑胡椒牛肉饭"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 350,
+    "servingLabel": "份",
+    "kcalPer100g": 128.0,
+    "proteinPer100g": 7.4,
+    "carbPer100g": 16.4,
+    "fatPer100g": 3.7
+  },
+  {
+    "name": "肥牛饭",
+    "aliases": [
+      "肥牛盖饭",
+      "日式肥牛饭"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 340,
+    "servingLabel": "份",
+    "kcalPer100g": 160.9,
+    "proteinPer100g": 6.4,
+    "carbPer100g": 16.9,
+    "fatPer100g": 7.6
+  },
+  {
+    "name": "番茄肥牛饭",
+    "aliases": [
+      "番茄肥牛盖饭",
+      "西红柿肥牛饭"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 380,
+    "servingLabel": "份",
+    "kcalPer100g": 143.9,
+    "proteinPer100g": 5.8,
+    "carbPer100g": 14.9,
+    "fatPer100g": 6.8
+  },
+  {
+    "name": "牛肉炒面",
+    "aliases": [
+      "炒牛肉面",
+      "牛肉炒拉面"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 350,
+    "servingLabel": "份",
+    "kcalPer100g": 125.0,
+    "proteinPer100g": 6.9,
+    "carbPer100g": 14.5,
+    "fatPer100g": 4.5
+  },
+  {
+    "name": "鸡蛋炒面",
+    "aliases": [
+      "蛋炒面",
+      "鸡蛋炒拉面"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 290,
+    "servingLabel": "份",
+    "kcalPer100g": 140.1,
+    "proteinPer100g": 4.9,
+    "carbPer100g": 15.9,
+    "fatPer100g": 6.2
+  },
+  {
+    "name": "鸡柳炒饭",
+    "aliases": [
+      "香酥鸡柳炒饭"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 325,
+    "servingLabel": "份",
+    "kcalPer100g": 196.4,
+    "proteinPer100g": 8.1,
+    "carbPer100g": 20.3,
+    "fatPer100g": 9.0
+  },
+  {
+    "name": "鸡排炒饭",
+    "aliases": [
+      "炸鸡排炒饭"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 345,
+    "servingLabel": "份",
+    "kcalPer100g": 206.6,
+    "proteinPer100g": 8.6,
+    "carbPer100g": 21.0,
+    "fatPer100g": 9.6
+  },
+  {
+    "name": "金枪鱼拌饭",
+    "aliases": [
+      "金枪鱼玉米拌饭"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 360,
+    "servingLabel": "份",
+    "kcalPer100g": 106.4,
+    "proteinPer100g": 6.1,
+    "carbPer100g": 18.0,
+    "fatPer100g": 1.2
+  },
+  {
+    "name": "肥牛拌饭",
+    "aliases": [
+      "韩式肥牛拌饭"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 380,
+    "servingLabel": "份",
+    "kcalPer100g": 151.2,
+    "proteinPer100g": 6.5,
+    "carbPer100g": 14.5,
+    "fatPer100g": 7.5
+  },
+  {
+    "name": "芝士鸡排饭",
+    "aliases": [
+      "芝士鸡排盖饭",
+      "芝士炸鸡饭"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 370,
+    "servingLabel": "份",
+    "kcalPer100g": 181.7,
+    "proteinPer100g": 8.4,
+    "carbPer100g": 19.8,
+    "fatPer100g": 7.6
+  },
+  {
+    "name": "鸡排咖喱饭",
+    "aliases": [
+      "咖喱鸡排饭",
+      "咖喱炸鸡排饭"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 380,
+    "servingLabel": "份",
+    "kcalPer100g": 199.2,
+    "proteinPer100g": 8.4,
+    "carbPer100g": 21.4,
+    "fatPer100g": 9.1
+  },
+  {
+    "name": "手抓饼加蛋加肠",
+    "aliases": [
+      "手抓饼加肠加蛋",
+      "鸡蛋香肠手抓饼",
+      "双料手抓饼"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 190,
+    "servingLabel": "个",
+    "kcalPer100g": 307.3,
+    "proteinPer100g": 10.8,
+    "carbPer100g": 26.1,
+    "fatPer100g": 17.4
+  },
+  {
+    "name": "鸡柳手抓饼",
+    "aliases": [
+      "手抓饼加鸡柳",
+      "鸡柳鸡蛋手抓饼"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 210,
+    "servingLabel": "个",
+    "kcalPer100g": 283.5,
+    "proteinPer100g": 10.7,
+    "carbPer100g": 25.9,
+    "fatPer100g": 14.8
+  },
+  {
+    "name": "鸡排手抓饼",
+    "aliases": [
+      "手抓饼加鸡排"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 185,
+    "servingLabel": "个",
+    "kcalPer100g": 312.3,
+    "proteinPer100g": 10.7,
+    "carbPer100g": 31.9,
+    "fatPer100g": 15.3
+  },
+  {
+    "name": "芝士鸡蛋手抓饼",
+    "aliases": [
+      "芝士手抓饼",
+      "芝士加蛋手抓饼"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 165,
+    "servingLabel": "个",
+    "kcalPer100g": 300.1,
+    "proteinPer100g": 11.0,
+    "carbPer100g": 28.2,
+    "fatPer100g": 15.4
+  },
+  {
+    "name": "烤冷面加蛋加肠",
+    "aliases": [
+      "鸡蛋香肠烤冷面",
+      "烤冷面加肠加蛋"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 255,
+    "servingLabel": "份",
+    "kcalPer100g": 271.4,
+    "proteinPer100g": 10.9,
+    "carbPer100g": 26.4,
+    "fatPer100g": 13.8
+  },
+  {
+    "name": "烤冷面加鸡柳",
+    "aliases": [
+      "鸡柳烤冷面"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 230,
+    "servingLabel": "份",
+    "kcalPer100g": 266.9,
+    "proteinPer100g": 10.3,
+    "carbPer100g": 31.0,
+    "fatPer100g": 11.5
+  },
+  {
+    "name": "煎饼果子加肠",
+    "aliases": [
+      "加肠煎饼果子",
+      "香肠煎饼果子"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 250,
+    "servingLabel": "个",
+    "kcalPer100g": 254.6,
+    "proteinPer100g": 9.9,
+    "carbPer100g": 27.7,
+    "fatPer100g": 11.9
+  },
+  {
+    "name": "煎饼果子加鸡柳",
+    "aliases": [
+      "鸡柳煎饼果子"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 270,
+    "servingLabel": "个",
+    "kcalPer100g": 240.0,
+    "proteinPer100g": 9.9,
+    "carbPer100g": 27.5,
+    "fatPer100g": 10.3
+  },
+  {
+    "name": "鸡排卷饼",
+    "aliases": [
+      "炸鸡排卷饼",
+      "鸡排卷"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 250,
+    "servingLabel": "个",
+    "kcalPer100g": 260.7,
+    "proteinPer100g": 9.5,
+    "carbPer100g": 25.6,
+    "fatPer100g": 13.0
+  },
+  {
+    "name": "鸡柳卷饼",
+    "aliases": [
+      "鸡柳卷",
+      "炸鸡柳卷饼"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 230,
+    "servingLabel": "个",
+    "kcalPer100g": 251.4,
+    "proteinPer100g": 8.9,
+    "carbPer100g": 25.2,
+    "fatPer100g": 12.4
+  },
+  {
+    "name": "牛肉卷饼",
+    "aliases": [
+      "牛肉卷",
+      "香煎牛肉卷饼"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 245,
+    "servingLabel": "个",
+    "kcalPer100g": 198.2,
+    "proteinPer100g": 9.7,
+    "carbPer100g": 20.1,
+    "fatPer100g": 8.6
+  },
+  {
+    "name": "鸡蛋肠粉",
+    "aliases": [
+      "加蛋肠粉",
+      "鲜蛋肠粉"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 230,
+    "servingLabel": "份",
+    "kcalPer100g": 138.5,
+    "proteinPer100g": 6.0,
+    "carbPer100g": 14.8,
+    "fatPer100g": 6.0
+  },
+  {
+    "name": "牛肉肠粉",
+    "aliases": [
+      "鲜牛肉肠粉"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 230,
+    "servingLabel": "份",
+    "kcalPer100g": 130.2,
+    "proteinPer100g": 7.5,
+    "carbPer100g": 14.6,
+    "fatPer100g": 4.6
+  },
+  {
+    "name": "玉米鸡蛋饼",
+    "aliases": [
+      "玉米蛋饼"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 150,
+    "servingLabel": "个",
+    "kcalPer100g": 205.4,
+    "proteinPer100g": 8.4,
+    "carbPer100g": 26.5,
+    "fatPer100g": 6.9
+  },
+  {
+    "name": "鸡蛋芝士吐司",
+    "aliases": [
+      "芝士鸡蛋吐司",
+      "芝士蛋吐司"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 125,
+    "servingLabel": "份",
+    "kcalPer100g": 239.3,
+    "proteinPer100g": 13.5,
+    "carbPer100g": 21.9,
+    "fatPer100g": 10.8
+  },
+  {
+    "name": "螺蛳粉加炸蛋",
+    "aliases": [
+      "螺蛳粉加蛋",
+      "炸蛋螺蛳粉"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 450,
+    "servingLabel": "碗",
+    "kcalPer100g": 116.4,
+    "proteinPer100g": 3.3,
+    "carbPer100g": 12.4,
+    "fatPer100g": 5.8
+  },
+  {
+    "name": "螺蛳粉加豆腐泡",
+    "aliases": [
+      "豆腐泡螺蛳粉"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 440,
+    "servingLabel": "碗",
+    "kcalPer100g": 100.4,
+    "proteinPer100g": 3.5,
+    "carbPer100g": 12.8,
+    "fatPer100g": 3.8
+  },
+  {
+    "name": "麻酱麻辣烫",
+    "aliases": [
+      "麻辣烫加麻酱",
+      "芝麻酱麻辣烫"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 425,
+    "servingLabel": "碗",
+    "kcalPer100g": 150.0,
+    "proteinPer100g": 7.7,
+    "carbPer100g": 8.9,
+    "fatPer100g": 9.7
+  },
+  {
+    "name": "麻辣烫加方便面",
+    "aliases": [
+      "方便面麻辣烫",
+      "麻辣烫加面"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 475,
+    "servingLabel": "碗",
+    "kcalPer100g": 133.4,
+    "proteinPer100g": 6.1,
+    "carbPer100g": 11.8,
+    "fatPer100g": 7.1
+  },
+  {
+    "name": "麻辣拌",
+    "aliases": [
+      "东北麻辣拌",
+      "麻酱麻辣拌"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 360,
+    "servingLabel": "份",
+    "kcalPer100g": 145.6,
+    "proteinPer100g": 4.6,
+    "carbPer100g": 14.4,
+    "fatPer100g": 8.0
+  },
+  {
+    "name": "麻辣香锅配米饭",
+    "aliases": [
+      "麻辣香锅饭",
+      "麻辣香锅套餐饭"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 500,
+    "servingLabel": "份",
+    "kcalPer100g": 178.4,
+    "proteinPer100g": 7.0,
+    "carbPer100g": 17.6,
+    "fatPer100g": 9.1
+  },
+  {
+    "name": "酸辣粉加蛋",
+    "aliases": [
+      "鸡蛋酸辣粉",
+      "加蛋酸辣粉"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 395,
+    "servingLabel": "碗",
+    "kcalPer100g": 107.7,
+    "proteinPer100g": 3.0,
+    "carbPer100g": 15.3,
+    "fatPer100g": 3.8
+  },
+  {
+    "name": "酸辣粉加肥牛",
+    "aliases": [
+      "肥牛酸辣粉"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 410,
+    "servingLabel": "碗",
+    "kcalPer100g": 118.5,
+    "proteinPer100g": 3.7,
+    "carbPer100g": 14.7,
+    "fatPer100g": 5.0
+  },
+  {
+    "name": "鸡公煲配米饭",
+    "aliases": [
+      "鸡公煲饭",
+      "鸡公煲套餐"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 450,
+    "servingLabel": "份",
+    "kcalPer100g": 114.3,
+    "proteinPer100g": 4.3,
+    "carbPer100g": 15.7,
+    "fatPer100g": 3.7
+  },
+  {
+    "name": "炸鸡薯条拼盘",
+    "aliases": [
+      "炸鸡薯条",
+      "鸡排薯条拼盘"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 220,
+    "servingLabel": "份",
+    "kcalPer100g": 325.5,
+    "proteinPer100g": 11.4,
+    "carbPer100g": 29.3,
+    "fatPer100g": 17.9
+  },
+  {
+    "name": "鸡米花薯条拼盘",
+    "aliases": [
+      "鸡米花薯条双拼",
+      "鸡米花薯条"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 200,
+    "servingLabel": "份",
+    "kcalPer100g": 326.7,
+    "proteinPer100g": 10.8,
+    "carbPer100g": 30.7,
+    "fatPer100g": 17.8
+  },
+  {
+    "name": "年糕鸡柳拼盘",
+    "aliases": [
+      "炸年糕鸡柳",
+      "鸡柳炸年糕双拼"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 200,
+    "servingLabel": "份",
+    "kcalPer100g": 298.1,
+    "proteinPer100g": 10.8,
+    "carbPer100g": 27.1,
+    "fatPer100g": 16.3
+  },
+  {
+    "name": "炸串拼盘",
+    "aliases": [
+      "炸串",
+      "炸串套餐"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 230,
+    "servingLabel": "份",
+    "kcalPer100g": 266.9,
+    "proteinPer100g": 8.9,
+    "carbPer100g": 22.9,
+    "fatPer100g": 15.6
+  },
+  {
+    "name": "烤肠饭团",
+    "aliases": [
+      "香肠饭团",
+      "烤肠包饭"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 172,
+    "servingLabel": "个",
+    "kcalPer100g": 174.0,
+    "proteinPer100g": 6.5,
+    "carbPer100g": 20.7,
+    "fatPer100g": 7.4
+  },
+  {
+    "name": "鸡排饭团",
+    "aliases": [
+      "炸鸡排饭团"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 202,
+    "servingLabel": "个",
+    "kcalPer100g": 172.7,
+    "proteinPer100g": 7.3,
+    "carbPer100g": 21.7,
+    "fatPer100g": 6.3
+  },
+  {
+    "name": "鸡柳饭团",
+    "aliases": [
+      "炸鸡柳饭团"
+    ],
+    "category": "食堂外卖",
+    "source": "校园常见配方估算",
+    "servingGrams": 192,
+    "servingLabel": "个",
+    "kcalPer100g": 161.8,
+    "proteinPer100g": 6.8,
+    "carbPer100g": 21.0,
+    "fatPer100g": 5.6
+  },
+  {
+    "name": "紫米酸奶杯",
+    "aliases": [
+      "酸奶紫米杯",
+      "紫米酸奶"
+    ],
+    "category": "饮品",
+    "source": "校园常见配方估算",
+    "servingGrams": 268,
+    "servingLabel": "杯",
+    "kcalPer100g": 84.2,
+    "proteinPer100g": 2.4,
+    "carbPer100g": 14.2,
+    "fatPer100g": 2.0
+  },
+  {
+    "name": "红豆牛奶",
+    "aliases": [
+      "牛奶红豆",
+      "红豆鲜奶"
+    ],
+    "category": "饮品",
+    "source": "校园常见配方估算",
+    "servingGrams": 320,
+    "servingLabel": "杯",
+    "kcalPer100g": 84.3,
+    "proteinPer100g": 3.8,
+    "carbPer100g": 10.9,
+    "fatPer100g": 3.0
+  },
+  {
+    "name": "燕麦牛奶",
+    "aliases": [
+      "燕麦鲜奶"
+    ],
+    "category": "饮品",
+    "source": "校园常见配方估算",
+    "servingGrams": 280,
+    "servingLabel": "杯",
+    "kcalPer100g": 99.7,
+    "proteinPer100g": 4.3,
+    "carbPer100g": 11.6,
+    "fatPer100g": 4.0
+  },
+  {
+    "name": "香蕉牛奶",
+    "aliases": [
+      "香蕉奶昔",
+      "鲜奶香蕉"
+    ],
+    "category": "饮品",
+    "source": "校园常见配方估算",
+    "servingGrams": 308,
+    "servingLabel": "杯",
+    "kcalPer100g": 83.4,
+    "proteinPer100g": 2.6,
+    "carbPer100g": 12.9,
+    "fatPer100g": 2.5
+  },
+  {
+    "name": "芒果酸奶杯",
+    "aliases": [
+      "芒果酸奶",
+      "酸奶芒果杯"
+    ],
+    "category": "饮品",
+    "source": "校园常见配方估算",
+    "servingGrams": 288,
+    "servingLabel": "杯",
+    "kcalPer100g": 76.9,
+    "proteinPer100g": 1.8,
+    "carbPer100g": 13.4,
+    "fatPer100g": 1.8
+  },
+  {
+    "name": "草莓酸奶杯",
+    "aliases": [
+      "草莓酸奶",
+      "酸奶草莓杯"
+    ],
+    "category": "饮品",
+    "source": "校园常见配方估算",
+    "servingGrams": 288,
+    "servingLabel": "杯",
+    "kcalPer100g": 67.2,
+    "proteinPer100g": 1.9,
+    "carbPer100g": 11.1,
+    "fatPer100g": 1.8
+  },
+  {
+    "name": "水果酸奶捞",
+    "aliases": [
+      "酸奶捞",
+      "水果捞酸奶"
+    ],
+    "category": "零食",
+    "source": "校园常见配方估算",
+    "servingGrams": 300,
+    "servingLabel": "碗",
+    "kcalPer100g": 70.5,
+    "proteinPer100g": 1.6,
+    "carbPer100g": 12.9,
+    "fatPer100g": 1.5
+  },
+  {
+    "name": "红糖糍粑",
+    "aliases": [
+      "糍粑红糖",
+      "炸糍粑"
+    ],
+    "category": "零食",
+    "source": "校园常见配方估算",
+    "servingGrams": 120,
+    "servingLabel": "份",
+    "kcalPer100g": 283.1,
+    "proteinPer100g": 2.9,
+    "carbPer100g": 45.0,
+    "fatPer100g": 10.5
+  }
+]

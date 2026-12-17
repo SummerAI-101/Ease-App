@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alipay_success_access_label">Ease 页面账单识别</string>
+    <string name="alipay_success_access_description">使用快捷方式后，在本机读取账单信息。页面文字不可读时，通过临时画面识字，图片不会保存或上传。</string>
+    <string name="payment_shortcut_label">Ease 识别账单</string>
+</resources>

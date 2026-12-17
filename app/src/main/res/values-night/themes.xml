@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  深色（系统处于深色模式时的兜底）。
+
+  ⚠️ 这里只管**没有快照时**（首次安装、升级上来的老用户）那一次启动：
+  一旦 `BootSnapshot` 有值，`MainActivity.onCreate` 会按用户自己选的外观模式
+  `setTheme`，跟系统深不深色无关，那份在 `values/themes.xml` 的 `Theme.HealthDiary.Dark`。
+-->
+<resources>
+    <style name="Theme.HealthDiary" parent="Theme.HealthDiary.Dark" />
+</resources>

@@ -1,0 +1,78 @@
+*.iml
+.gradle
+.kotlin
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+app/build
+/app/build
+
+# ---- 签名与本地配置：绝对不能进仓库 ----
+# release 签名文件一旦进了公开仓库，等于把 App 的签名身份交出去
+*.jks
+*.keystore
+keystore.properties
+*.p12
+*.pem
+
+__pycache__/
+*.pyc
+
+# ---- 调试脚本的中间产物（脚本本身保留）----
+tools/out/
+tools/out_hull/
+tools/out_model/
+tools/out_container/
+tools/out_real/
+tools/out_sticker/
+tools/_device/
+# 试验用的备用模型（110M，非打包内容）；正式模型在 app/src/main/assets/ 下，已入库
+tools/models/
+
+# ---- 真机验证的截图与数据拉取产物（.py 脚本本身保留）----
+verify/**/*.png
+verify/**/*.db
+verify/**/*.db-shm
+verify/**/*.db-wal
+verify/**/*.xml
+verify/**/*.json
+verify/**/*.pb
+# logcat / 崩溃日志：同样是「某一刻设备上发生了什么」的快照，存档点不该带着它。
+# 上面那几条漏了 .txt，于是 verify/crash_<日期>/ 里的日志一直是未跟踪状态、
+# 每次 git status 都冒出来（它的 .png 早被上面那条挡住了，只剩 .txt 露在外面）。
+verify/**/*.txt
+verify/**/*.log
+
+# ---- 根目录临时调试产物 ----
+/*.png
+/logcat.txt
+/lc*.txt
+/build_out.txt
+
+# ---- 首页卡片底图的素材与预览 ----
+# art/raw 是处理前的原图（含 AI 生成水印），art/preview 是验收截图，都是过程产物；
+# 真正要入库的是 app/src/main/res/drawable-nodpi/card_bg_*.webp
+/art/raw/
+/art/preview/
+
+# ---- 合并远程 GitHub 模板时并进来的条目 ----
+# 远程仓库建的时候用的是标准 Android 模板，下面这些本地那份没有。
+# 解冲突按**并集**：两边有用的都留。google-services.json 尤其不能漏——
+# 那是 Firebase 的配置，进了公开仓库等于把项目配置交出去。
+*.aab
+*.apk
+*.hprof
+*.log
+.idea/
+build/
+captures/
+deploymentTargetDropDown.xml
+google-services.json
+misc.xml
+output-metadata.json
+render.experimental.xml

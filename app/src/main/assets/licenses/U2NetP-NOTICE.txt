@@ -1,0 +1,11 @@
+U2NetP (U²-Net portable) background removal model
+Authors: Xuebin Qin and the U-2-Net contributors
+Upstream: https://github.com/xuebinqin/U-2-Net
+ONNX distribution: https://github.com/danielgatis/rembg/releases/download/v0.0.0/u2netp.onnx
+License: Apache-2.0 (see U2Net-APACHE-2.0.txt)
+Model bytes: 4574861
+Model MD5: 8e83ca70e441ab06c318d82300c84806
+Model weights are unmodified. App preprocessing/postprocessing are separate.
+Application postprocessing updated on 2026-11-05 to preserve pale food and
+recover bounded dish/container regions. This processing runs locally and does
+not modify the bundled model weights.

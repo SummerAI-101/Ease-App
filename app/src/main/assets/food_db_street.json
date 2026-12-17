@@ -1,0 +1,409 @@
+[
+  {
+    "name": "炸鸡叉骨",
+    "aliases": [
+      "鸡叉骨",
+      "鸡锁骨",
+      "炸鸡锁骨",
+      "香酥鸡叉骨",
+      "香酥鸡锁骨",
+      "香辣鸡叉骨",
+      "香辣鸡锁骨",
+      "椒盐鸡叉骨",
+      "椒盐鸡锁骨"
+    ],
+    "category": "肉蛋奶",
+    "source": "常见配方估算（去骨可食部）",
+    "servingGrams": 100,
+    "servingLabel": "份（去骨可食部）",
+    "kcalPer100g": 355.8,
+    "proteinPer100g": 17.5,
+    "carbPer100g": 21.9,
+    "fatPer100g": 21.8
+  },
+  {
+    "name": "卤鸡叉骨",
+    "aliases": [
+      "卤鸡锁骨",
+      "卤香鸡叉骨"
+    ],
+    "category": "肉蛋奶",
+    "source": "常见配方估算（去骨可食部）",
+    "servingGrams": 100,
+    "servingLabel": "份（去骨可食部）",
+    "kcalPer100g": 242.4,
+    "proteinPer100g": 20.5,
+    "carbPer100g": 8.9,
+    "fatPer100g": 13.9
+  },
+  {
+    "name": "烤鸡叉骨",
+    "aliases": [
+      "烤鸡锁骨",
+      "烧烤鸡锁骨"
+    ],
+    "category": "肉蛋奶",
+    "source": "常见配方估算（去骨可食部）",
+    "servingGrams": 100,
+    "servingLabel": "份（去骨可食部）",
+    "kcalPer100g": 280.0,
+    "proteinPer100g": 20.5,
+    "carbPer100g": 7.8,
+    "fatPer100g": 18.6
+  },
+  {
+    "name": "炸鸡架",
+    "aliases": [
+      "香酥鸡架",
+      "炸鸡骨架",
+      "香辣鸡架"
+    ],
+    "category": "肉蛋奶",
+    "source": "常见配方估算（去骨可食部）",
+    "servingGrams": 100,
+    "servingLabel": "份（去骨可食部）",
+    "kcalPer100g": 349.5,
+    "proteinPer100g": 17.4,
+    "carbPer100g": 20.4,
+    "fatPer100g": 21.8
+  },
+  {
+    "name": "卤鸡架",
+    "aliases": [
+      "卤鸡骨架"
+    ],
+    "category": "肉蛋奶",
+    "source": "常见配方估算（去骨可食部）",
+    "servingGrams": 100,
+    "servingLabel": "份（去骨可食部）",
+    "kcalPer100g": 242.4,
+    "proteinPer100g": 20.5,
+    "carbPer100g": 8.9,
+    "fatPer100g": 13.9
+  },
+  {
+    "name": "炸鸡排",
+    "aliases": [
+      "鸡排",
+      "香酥鸡排",
+      "大鸡排",
+      "无骨鸡排"
+    ],
+    "category": "肉蛋奶",
+    "source": "常见配方估算",
+    "servingGrams": 100,
+    "servingLabel": "份",
+    "kcalPer100g": 336.8,
+    "proteinPer100g": 18.0,
+    "carbPer100g": 19.6,
+    "fatPer100g": 20.4
+  },
+  {
+    "name": "鸡米花",
+    "aliases": [
+      "炸鸡米花",
+      "香酥鸡米花",
+      "劲爆鸡米花"
+    ],
+    "category": "肉蛋奶",
+    "source": "常见配方估算",
+    "servingGrams": 100,
+    "servingLabel": "份",
+    "kcalPer100g": 341.4,
+    "proteinPer100g": 18.1,
+    "carbPer100g": 20.4,
+    "fatPer100g": 20.6
+  },
+  {
+    "name": "盐酥鸡",
+    "aliases": [
+      "台湾盐酥鸡",
+      "台式盐酥鸡"
+    ],
+    "category": "肉蛋奶",
+    "source": "常见配方估算",
+    "servingGrams": 100,
+    "servingLabel": "份",
+    "kcalPer100g": 337.7,
+    "proteinPer100g": 17.0,
+    "carbPer100g": 19.6,
+    "fatPer100g": 21.2
+  },
+  {
+    "name": "炸鸡胗",
+    "aliases": [
+      "香酥鸡胗",
+      "炸鸡肫"
+    ],
+    "category": "肉蛋奶",
+    "source": "常见配方估算",
+    "servingGrams": 100,
+    "servingLabel": "份",
+    "kcalPer100g": 259.8,
+    "proteinPer100g": 19.4,
+    "carbPer100g": 16.8,
+    "fatPer100g": 12.8
+  },
+  {
+    "name": "烤鸡胗",
+    "aliases": [
+      "烤鸡肫",
+      "鸡胗串",
+      "烤胗串"
+    ],
+    "category": "肉蛋奶",
+    "source": "常见配方估算",
+    "servingGrams": 100,
+    "servingLabel": "份",
+    "kcalPer100g": 203.7,
+    "proteinPer100g": 24.0,
+    "carbPer100g": 5.0,
+    "fatPer100g": 9.7
+  },
+  {
+    "name": "烤鸡心",
+    "aliases": [
+      "鸡心串",
+      "烧烤鸡心"
+    ],
+    "category": "肉蛋奶",
+    "source": "常见配方估算",
+    "servingGrams": 100,
+    "servingLabel": "份",
+    "kcalPer100g": 271.2,
+    "proteinPer100g": 19.9,
+    "carbPer100g": 0.8,
+    "fatPer100g": 21.0
+  },
+  {
+    "name": "炸鱿鱼圈",
+    "aliases": [
+      "鱿鱼圈",
+      "香酥鱿鱼圈"
+    ],
+    "category": "肉蛋奶",
+    "source": "常见配方估算",
+    "servingGrams": 100,
+    "servingLabel": "份",
+    "kcalPer100g": 264.7,
+    "proteinPer100g": 16.1,
+    "carbPer100g": 19.3,
+    "fatPer100g": 13.4
+  },
+  {
+    "name": "铁板鱿鱼",
+    "aliases": [
+      "烤鱿鱼",
+      "鱿鱼串",
+      "铁板鱿鱼串"
+    ],
+    "category": "肉蛋奶",
+    "source": "常见配方估算",
+    "servingGrams": 100,
+    "servingLabel": "份",
+    "kcalPer100g": 187.0,
+    "proteinPer100g": 20.0,
+    "carbPer100g": 3.5,
+    "fatPer100g": 10.3
+  },
+  {
+    "name": "炸虾",
+    "aliases": [
+      "香酥虾",
+      "酥炸虾仁"
+    ],
+    "category": "肉蛋奶",
+    "source": "常见配方估算",
+    "servingGrams": 100,
+    "servingLabel": "份",
+    "kcalPer100g": 279.7,
+    "proteinPer100g": 17.5,
+    "carbPer100g": 21.7,
+    "fatPer100g": 13.4
+  },
+  {
+    "name": "炸豆腐",
+    "aliases": [
+      "炸豆腐块",
+      "香酥豆腐",
+      "炸豆腐串"
+    ],
+    "category": "豆制品",
+    "source": "常见配方估算",
+    "servingGrams": 100,
+    "servingLabel": "份",
+    "kcalPer100g": 208.9,
+    "proteinPer100g": 8.8,
+    "carbPer100g": 10.6,
+    "fatPer100g": 14.7
+  },
+  {
+    "name": "铁板豆腐",
+    "aliases": [
+      "铁板嫩豆腐",
+      "煎豆腐串"
+    ],
+    "category": "豆制品",
+    "source": "常见配方估算",
+    "servingGrams": 100,
+    "servingLabel": "份",
+    "kcalPer100g": 157.8,
+    "proteinPer100g": 8.7,
+    "carbPer100g": 5.9,
+    "fatPer100g": 11.1
+  },
+  {
+    "name": "炸金针菇",
+    "aliases": [
+      "酥炸金针菇",
+      "香酥金针菇"
+    ],
+    "category": "蔬菜",
+    "source": "常见配方估算",
+    "servingGrams": 100,
+    "servingLabel": "份",
+    "kcalPer100g": 261.6,
+    "proteinPer100g": 4.5,
+    "carbPer100g": 27.8,
+    "fatPer100g": 14.9
+  },
+  {
+    "name": "炸香菇",
+    "aliases": [
+      "香酥香菇",
+      "酥炸香菇"
+    ],
+    "category": "蔬菜",
+    "source": "常见配方估算",
+    "servingGrams": 100,
+    "servingLabel": "份",
+    "kcalPer100g": 255.9,
+    "proteinPer100g": 4.3,
+    "carbPer100g": 27.1,
+    "fatPer100g": 14.9
+  },
+  {
+    "name": "炸茄盒",
+    "aliases": [
+      "茄盒",
+      "炸茄夹",
+      "香酥茄盒"
+    ],
+    "category": "其他",
+    "source": "常见配方估算",
+    "servingGrams": 100,
+    "servingLabel": "份",
+    "kcalPer100g": 236.1,
+    "proteinPer100g": 7.3,
+    "carbPer100g": 20.2,
+    "fatPer100g": 14.0
+  },
+  {
+    "name": "狼牙土豆",
+    "aliases": [
+      "狼牙土豆条",
+      "香辣狼牙土豆"
+    ],
+    "category": "零食",
+    "source": "常见配方估算",
+    "servingGrams": 100,
+    "servingLabel": "份",
+    "kcalPer100g": 184.5,
+    "proteinPer100g": 2.1,
+    "carbPer100g": 19.6,
+    "fatPer100g": 10.9
+  },
+  {
+    "name": "锅巴土豆",
+    "aliases": [
+      "香煎小土豆",
+      "脆皮小土豆"
+    ],
+    "category": "零食",
+    "source": "常见配方估算",
+    "servingGrams": 100,
+    "servingLabel": "份",
+    "kcalPer100g": 159.6,
+    "proteinPer100g": 2.1,
+    "carbPer100g": 18.2,
+    "fatPer100g": 8.8
+  },
+  {
+    "name": "炸年糕",
+    "aliases": [
+      "炸年糕条",
+      "香酥年糕"
+    ],
+    "category": "主食",
+    "source": "常见配方估算",
+    "servingGrams": 100,
+    "servingLabel": "份",
+    "kcalPer100g": 268.5,
+    "proteinPer100g": 3.1,
+    "carbPer100g": 37.8,
+    "fatPer100g": 12.0
+  },
+  {
+    "name": "烤年糕",
+    "aliases": [
+      "烤年糕串",
+      "烧烤年糕"
+    ],
+    "category": "主食",
+    "source": "常见配方估算",
+    "servingGrams": 100,
+    "servingLabel": "份",
+    "kcalPer100g": 202.0,
+    "proteinPer100g": 3.3,
+    "carbPer100g": 37.7,
+    "fatPer100g": 4.6
+  },
+  {
+    "name": "炸馒头片",
+    "aliases": [
+      "炸馍片",
+      "油炸馒头片",
+      "香酥馒头片"
+    ],
+    "category": "主食",
+    "source": "常见配方估算",
+    "servingGrams": 100,
+    "servingLabel": "份",
+    "kcalPer100g": 357.9,
+    "proteinPer100g": 7.0,
+    "carbPer100g": 47.0,
+    "fatPer100g": 16.1
+  },
+  {
+    "name": "炸香蕉",
+    "aliases": [
+      "脆皮香蕉",
+      "香酥香蕉"
+    ],
+    "category": "零食",
+    "source": "常见配方估算",
+    "servingGrams": 100,
+    "servingLabel": "份",
+    "kcalPer100g": 272.5,
+    "proteinPer100g": 3.6,
+    "carbPer100g": 40.8,
+    "fatPer100g": 10.5
+  },
+  {
+    "name": "炸红薯条",
+    "aliases": [
+      "地瓜条",
+      "炸地瓜条",
+      "甘梅地瓜",
+      "甘梅薯条"
+    ],
+    "category": "零食",
+    "source": "常见配方估算",
+    "servingGrams": 100,
+    "servingLabel": "份",
+    "kcalPer100g": 238.0,
+    "proteinPer100g": 1.4,
+    "carbPer100g": 32.6,
+    "fatPer100g": 11.1
+  }
+]

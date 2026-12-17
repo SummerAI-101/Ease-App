@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="sticker_photo" path="sticker/" />
+    <cache-path name="posters" path="posters/" />
+    <!-- 笔记本子导出的 PDF。API 29 以下没有 MediaStore.Downloads，只能先在缓存里落一份再分享 -->
+    <cache-path name="notes" path="notes/" />
+    <!-- 饮食日历导出的图片 / PDF / 表格 -->
+    <cache-path name="calendar" path="calendar/" />
+    <cache-path name="foodscan" path="foodscan/" />
+    <cache-path name="metricscan" path="metricscan/" />
+    <cache-path name="foodlabel" path="foodlabel/" />
+    <!-- 分享卡片：「保存到相册」走 MediaStore（不需要这个），但**「分享」那条路**
+         要先在 cacheDir/sharecard 落一份再用 FileProvider 发出去。
+         ⚠️ 漏掉这一行的表现是**保存能用、分享永远失败**——FileProvider 找不到匹配的 root 会
+         抛 IllegalArgumentException，而那个异常被 catch 吞掉，界面只显示一句「操作失败」，
+         真正的原因在界面上一辈子看不出来。 -->
+    <cache-path name="sharecard" path="sharecard/" />
+    <cache-path name="medical_exports" path="medical_exports/" />
+</paths>

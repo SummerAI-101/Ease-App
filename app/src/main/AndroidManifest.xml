@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 默认本机存储、不上传任何数据。仅当用户在设置中开启「AI 建议」、或在饮食页主动使用
+         「拍照识别」时，才会把当日聚合数字 / 所选图片发送给 AI 服务商（硅基流动 SiliconFlow）处理，可随时关闭。 -->
+
+    <!-- AI 建议 / 拍照识别：调用 AI 服务商 API 需要联网 -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera.any" android:required="false" />
+    <!-- 记账页仅查询公开 USD/CNY 参考汇率，不发送账目或金额。 -->
+    <!-- 只用来判断「设备当前有没有网」，好把「你没网」和「服务器连不上」分成两句提示。
+         普通权限，无运行时弹窗；不读取任何网络内容 -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- 保存贴纸到相册：仅 Android 8-9（API 26-28）需要，10+ 走 MediaStore 免权限 -->
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+    <!-- 点快捷卡记录成功时的短促震动（200ms）。普通权限，不涉及隐私，也不会弹授权框 -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <!-- 截屏后提示「要把这一页做成分享卡片吗」。
+         ⚠️ 这个权限**只用来知道「刚刚截了一张图」这个事件**，读不到截图内容本身
+         （系统根本没有把截图给回调，回调不带任何参数）。也不需要存储权限。
+         只在 Android 14+ 生效；更低版本不注册这个回调，「分享」按钮照旧可用。 -->
+    <uses-permission android:name="android.permission.DETECT_SCREEN_CAPTURE" />
+
+    <!-- Android 13+ 通知要运行时授权。 -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- 逐条提醒要**准点**（「提前 5 分钟」晚了就落在事项之后，等于没用），
+         所以用 AlarmManager 的精确闹钟。Android 12+ 要在系统设置里手动授予。 -->
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+
+    <!-- ⚠️ 这一条是**提醒链路必需**的，别再按「WorkManager 会自己恢复」删掉：
+         WorkManager 的任务确实会自己重排，但行程提醒和学习提醒走的是 **AlarmManager**，
+         AlarmManager 里的闹钟在重启后被系统**全部清空**。重排逻辑写在
+         `HealthDiaryApp.onCreate` 里，而重启后没有这条广播就**没人会把进程拉起来** ——
+         结果是「设置看着还开着、明天一个提醒都不响」。见 BootReceiver 的注释。 -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <!-- AI 助手语音输入：系统语音识别要实时接麦克风。
+         ⚠️ 只有用户点那枚麦克风时才会申请，识别结束立刻断开；
+         本 App **不录音、不保存音频**，拿到的只有识别出来的文字。 -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <!-- Android Health Connect（只读同步步数、睡眠、体重、运动、心率、血糖、血压） -->
+    <uses-permission android:name="android.permission.health.READ_STEPS" />
+    <uses-permission android:name="android.permission.health.READ_WEIGHT" />
+    <uses-permission android:name="android.permission.health.READ_SLEEP" />
+    <uses-permission android:name="android.permission.health.READ_EXERCISE" />
+    <uses-permission android:name="android.permission.health.READ_HEART_RATE" />
+    <uses-permission android:name="android.permission.health.READ_BLOOD_GLUCOSE" />
+    <uses-permission android:name="android.permission.health.READ_BLOOD_PRESSURE" />
+
+    <!-- ⚠️ Android 11+ 的包可见性：不声明这一段，`SpeechRecognizer.isRecognitionAvailable()`
+         会**误报「设备没有语音识别服务」**——即使系统里明明装着。这是加语音输入时
+         最容易漏、且症状最像「设备不支持」的一个坑。 -->
+    <queries>
+        <package android:name="com.tencent.mm" />
+        <package android:name="com.google.android.apps.healthdata" />
+        <intent><action android:name="android.provider.Telephony.SMS_DELIVER" /></intent>
+        <intent>
+            <action android:name="android.speech.RecognitionService" />
+        </intent>
+    </queries>
+
+    <application
+        android:name=".HealthDiaryApp"
+        android:allowBackup="false"
+        android:usesCleartextTraffic="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.HealthDiary">
+
+        <service android:name=".ui.notify.PaymentNotificationListener"
+            android:label="Ease 自动记录（付款、步数与活动消耗）"
+            android:exported="true" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter><action android:name="android.service.notification.NotificationListenerService" /></intent-filter>
+        </service>
+        <service android:name=".ui.notify.AlipaySuccessService"
+            android:label="@string/alipay_success_access_label"
+            android:exported="true" android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter><action android:name="android.accessibilityservice.AccessibilityService" /></intent-filter>
+            <meta-data android:name="android.accessibilityservice" android:resource="@xml/alipay_success_accessibility" />
+        </service>
+
+        <activity
+            android:name=".MainActivity"
+            android:icon="@mipmap/ease_launcher_mascot"
+            android:roundIcon="@mipmap/ease_launcher_mascot_round"
+            android:exported="true"
+            android:theme="@style/Theme.HealthDiary.Main"
+            android:windowSoftInputMode="adjustResize">
+            <meta-data android:name="android.app.shortcuts" android:resource="${lifeShortcutResource}" />
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.health.ACTION_SHOW_PERMISSIONS_RATIONALE" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".ui.notify.PaymentShortcutActivity"
+            android:exported="false" android:label="@string/payment_shortcut_label"
+            android:excludeFromRecents="true" android:noHistory="true"
+            android:taskAffinity="${applicationId}.paymentShortcut"
+            android:theme="@android:style/Theme.NoDisplay" />
+        <service android:name=".ui.notify.PaymentShortcutTile"
+            android:exported="true" android:label="识别账单" android:icon="@drawable/ease_status_mascot"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter><action android:name="android.service.quicksettings.action.QS_TILE" /></intent-filter>
+        </service>
+
+        <receiver android:name=".ui.life.LifeWidget" android:exported="false" android:enabled="@bool/life_companion_enabled" android:label="@string/life_widget_name">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /><action android:name="android.intent.action.DATE_CHANGED" /><action android:name="android.intent.action.TIME_SET" /><action android:name="android.intent.action.TIMEZONE_CHANGED" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/life_widget_info" />
+        </receiver>
+        <receiver android:name=".ui.life.AgendaDesktopWidget" android:exported="false" android:enabled="@bool/life_companion_enabled" android:label="今日行程">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/><action android:name="android.intent.action.DATE_CHANGED"/><action android:name="android.intent.action.TIME_SET"/><action android:name="android.intent.action.TIMEZONE_CHANGED"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/agenda_desktop_widget_info"/>
+        </receiver>
+        <receiver android:name=".ui.life.FoodDesktopWidget" android:exported="false" android:enabled="@bool/life_companion_enabled" android:label="饮食记录">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/><action android:name="android.intent.action.DATE_CHANGED"/><action android:name="android.intent.action.TIME_SET"/><action android:name="android.intent.action.TIMEZONE_CHANGED"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/food_desktop_widget_info"/>
+        </receiver>
+        <receiver android:name=".ui.life.ExerciseDesktopWidget" android:exported="false" android:enabled="@bool/life_companion_enabled" android:label="运动记录">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/><action android:name="android.intent.action.DATE_CHANGED"/><action android:name="android.intent.action.TIME_SET"/><action android:name="android.intent.action.TIMEZONE_CHANGED"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/exercise_desktop_widget_info"/>
+        </receiver>
+        <receiver android:name=".ui.life.AiDesktopWidget" android:exported="false" android:enabled="@bool/life_companion_enabled" android:label="AI助手">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/><action android:name="android.intent.action.DATE_CHANGED"/><action android:name="android.intent.action.TIME_SET"/><action android:name="android.intent.action.TIMEZONE_CHANGED"/></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/ai_desktop_widget_info"/>
+        </receiver>
+        <receiver android:name=".ui.widget.HealthQuickWidget" android:exported="false" android:label="Ease 今日健康">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="android.intent.action.DATE_CHANGED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="com.healthdiary.app.widget.ACTION_ADD_WATER_250" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/health_quick_widget_info" />
+        </receiver>
+        <receiver android:name=".ui.life.WidgetPinReceiver" android:exported="false" android:enabled="@bool/life_companion_enabled" />
+        <activity android:name=".ui.life.ImportantDayWidgetConfigureActivity" android:exported="true" android:enabled="@bool/life_companion_enabled" android:label="重要日子">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" /></intent-filter>
+        </activity>
+        <receiver android:name=".ui.life.ImportantDayWidget" android:exported="false" android:enabled="@bool/life_companion_enabled" android:label="重要日子">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /><action android:name="android.intent.action.DATE_CHANGED" /><action android:name="android.intent.action.TIME_SET" /><action android:name="android.intent.action.TIMEZONE_CHANGED" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/important_day_widget_info" />
+        </receiver>
+        <receiver android:name=".ui.life.LifeReminderReceiver" android:exported="false" android:enabled="@bool/life_companion_enabled">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+            </intent-filter>
+        </receiver>
+        <!-- 拍照贴纸：相机拍照输出到缓存目录 -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+        <receiver android:name=".ui.notify.EatingWindowReceiver" android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+            </intent-filter>
+        </receiver>
+        <receiver android:name=".ui.notify.PostMealSugarReceiver" android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+            </intent-filter>
+        </receiver>
+        <receiver android:name=".ui.notify.XiaoyiCareReceiver" android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+            </intent-filter>
+        </receiver>
+        <!-- 逐条行程提醒。**不是** BOOT_COMPLETED —— 开机恢复在下面另说 -->
+        <receiver
+            android:name=".ui.notify.ReminderReceiver"
+            android:exported="false" />
+        <!-- 通知上两个按钮（「完成」/「10 分钟后再提醒」）。**必须 exported=false**：
+             它接受外部传入的 key 并据此改用户数据，导出去等于让别人替用户勾行程 -->
+        <receiver
+            android:name=".ui.notify.AgendaActionReceiver"
+            android:exported="false" />
+        <!-- 知行（学习）提醒。和行程提醒用同一个渠道吗？**不**——分渠道，
+             用户在学习提醒上静音不该把行程提醒一起静掉。exported=false：
+             它只接受本 App 排的闹钟，导出去等于让别人替用户触发提醒 -->
+        <receiver
+            android:name=".ui.notify.StudyReminderReceiver"
+            android:exported="false" />
+
+        <!-- 开机 / 应用更新后把闹钟重新排一遍。
+             ⚠️ 它本身几乎不做事（重排都在 Application.onCreate 里），
+             存在的意义是**让系统在重启后把这个进程拉起来** —— AlarmManager 的闹钟
+             重启即清空，没有这条广播就没人触发重排。exported=false：
+             只有系统能发这两个广播，不接外部调用。 -->
+        <receiver
+            android:name=".ui.notify.BootReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED" />
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <!-- 覆盖安装 / 应用升级后同样是闹钟被清的情形 -->
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <!-- 部分国产 ROM（vivo/OPPO 等）的「快速开机」走的是这个私有 action -->
+                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+            </intent-filter>
+        </receiver>
+
+    </application>
+
+</manifest>

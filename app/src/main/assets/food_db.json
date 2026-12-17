@@ -1,0 +1,3771 @@
+[
+  {
+    "name": "米饭",
+    "aliases": [
+      "白米饭",
+      "大米饭",
+      "白饭",
+      "蒸米饭",
+      "熟米饭",
+      "steamed rice"
+    ],
+    "category": "主食",
+    "kcalPer100g": 116,
+    "proteinPer100g": 2.6,
+    "carbPer100g": 25.9,
+    "fatPer100g": 0.3,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "糙米饭",
+    "aliases": [
+      "糙米",
+      "糙米饭团"
+    ],
+    "category": "主食",
+    "kcalPer100g": 111,
+    "proteinPer100g": 2.6,
+    "carbPer100g": 23.0,
+    "fatPer100g": 0.9,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "白粥",
+    "aliases": [
+      "大米粥",
+      "稀饭",
+      "米粥",
+      "白米粥",
+      "rice congee"
+    ],
+    "category": "主食",
+    "kcalPer100g": 46,
+    "proteinPer100g": 1.1,
+    "carbPer100g": 9.9,
+    "fatPer100g": 0.3,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "小米粥",
+    "category": "主食",
+    "kcalPer100g": 46,
+    "proteinPer100g": 1.4,
+    "carbPer100g": 8.4,
+    "fatPer100g": 0.7,
+    "source": "中国食物成分表",
+    "aliases": [
+      "millet porridge"
+    ]
+  },
+  {
+    "name": "小米饭",
+    "aliases": [
+      "小米"
+    ],
+    "category": "主食",
+    "kcalPer100g": 120,
+    "proteinPer100g": 3.0,
+    "carbPer100g": 25.2,
+    "fatPer100g": 1.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "藜麦饭",
+    "category": "主食",
+    "kcalPer100g": 120,
+    "proteinPer100g": 4.4,
+    "carbPer100g": 21.3,
+    "fatPer100g": 1.9,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "馒头",
+    "aliases": [
+      "白馒头",
+      "刀切馒头",
+      "steamed bun"
+    ],
+    "category": "主食",
+    "kcalPer100g": 223,
+    "proteinPer100g": 7.0,
+    "carbPer100g": 47.0,
+    "fatPer100g": 1.1,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "花卷",
+    "category": "主食",
+    "kcalPer100g": 217,
+    "proteinPer100g": 6.4,
+    "carbPer100g": 45.6,
+    "fatPer100g": 1.0,
+    "source": "中国食物成分表",
+    "aliases": [
+      "花卷馒头"
+    ]
+  },
+  {
+    "name": "全麦馒头",
+    "category": "主食",
+    "kcalPer100g": 206,
+    "proteinPer100g": 7.4,
+    "carbPer100g": 43.0,
+    "fatPer100g": 1.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "肉包子",
+    "aliases": [
+      "猪肉包",
+      "包子",
+      "大肉包"
+    ],
+    "category": "主食",
+    "kcalPer100g": 227,
+    "proteinPer100g": 7.5,
+    "carbPer100g": 35.6,
+    "fatPer100g": 6.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "素包子",
+    "aliases": [
+      "青菜包"
+    ],
+    "category": "主食",
+    "kcalPer100g": 198,
+    "proteinPer100g": 6.0,
+    "carbPer100g": 36.0,
+    "fatPer100g": 3.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "奶黄包",
+    "category": "主食",
+    "kcalPer100g": 260,
+    "proteinPer100g": 5.5,
+    "carbPer100g": 47.0,
+    "fatPer100g": 5.5,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "小笼包",
+    "category": "主食",
+    "kcalPer100g": 230,
+    "proteinPer100g": 8.0,
+    "carbPer100g": 34.0,
+    "fatPer100g": 6.8,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "烧麦",
+    "aliases": [
+      "烧卖",
+      "糯米烧卖"
+    ],
+    "category": "主食",
+    "kcalPer100g": 238,
+    "proteinPer100g": 7.2,
+    "carbPer100g": 36.0,
+    "fatPer100g": 6.6,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "蒸饺",
+    "aliases": [
+      "蒸饺皮"
+    ],
+    "category": "主食",
+    "kcalPer100g": 220,
+    "proteinPer100g": 7.8,
+    "carbPer100g": 33.5,
+    "fatPer100g": 6.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "饺子",
+    "aliases": [
+      "猪肉饺子",
+      "水饺",
+      "猪肉水饺",
+      "dumplings"
+    ],
+    "category": "主食",
+    "kcalPer100g": 240,
+    "proteinPer100g": 8.0,
+    "carbPer100g": 31.0,
+    "fatPer100g": 9.2,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "素饺子",
+    "aliases": [
+      "素水饺"
+    ],
+    "category": "主食",
+    "kcalPer100g": 200,
+    "proteinPer100g": 5.6,
+    "carbPer100g": 33.0,
+    "fatPer100g": 5.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "馄饨",
+    "aliases": [
+      "抄手",
+      "云吞",
+      "猪肉馄饨",
+      "wonton"
+    ],
+    "category": "主食",
+    "kcalPer100g": 200,
+    "proteinPer100g": 7.0,
+    "carbPer100g": 30.0,
+    "fatPer100g": 5.8,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "面条",
+    "aliases": [
+      "汤面",
+      "挂面",
+      "煮面",
+      "白面条",
+      "熟面条",
+      "煮面条"
+    ],
+    "category": "主食",
+    "kcalPer100g": 110,
+    "proteinPer100g": 3.5,
+    "carbPer100g": 22.0,
+    "fatPer100g": 0.8,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "阳春面",
+    "category": "主食",
+    "kcalPer100g": 90,
+    "proteinPer100g": 3.0,
+    "carbPer100g": 17.5,
+    "fatPer100g": 1.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "炸酱面",
+    "aliases": [
+      "杂酱面"
+    ],
+    "category": "主食",
+    "kcalPer100g": 160,
+    "proteinPer100g": 6.0,
+    "carbPer100g": 24.0,
+    "fatPer100g": 4.5,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "牛肉面",
+    "aliases": [
+      "兰州拉面",
+      "牛肉拉面",
+      "兰州牛肉面"
+    ],
+    "category": "主食",
+    "kcalPer100g": 140,
+    "proteinPer100g": 7.0,
+    "carbPer100g": 20.0,
+    "fatPer100g": 3.5,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "刀削面",
+    "category": "主食",
+    "kcalPer100g": 120,
+    "proteinPer100g": 4.0,
+    "carbPer100g": 23.0,
+    "fatPer100g": 1.5,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "重庆小面",
+    "aliases": [
+      "小面"
+    ],
+    "category": "主食",
+    "kcalPer100g": 180,
+    "proteinPer100g": 6.0,
+    "carbPer100g": 24.0,
+    "fatPer100g": 6.5,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "葱油拌面",
+    "category": "主食",
+    "kcalPer100g": 200,
+    "proteinPer100g": 5.0,
+    "carbPer100g": 30.0,
+    "fatPer100g": 7.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "米线",
+    "aliases": [
+      "米粉",
+      "米粉线"
+    ],
+    "category": "主食",
+    "kcalPer100g": 110,
+    "proteinPer100g": 1.8,
+    "carbPer100g": 25.0,
+    "fatPer100g": 0.3,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "过桥米线",
+    "category": "主食",
+    "kcalPer100g": 120,
+    "proteinPer100g": 4.5,
+    "carbPer100g": 20.0,
+    "fatPer100g": 2.2,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "河粉",
+    "aliases": [
+      "沙河粉",
+      "炒河粉"
+    ],
+    "category": "主食",
+    "kcalPer100g": 115,
+    "proteinPer100g": 2.5,
+    "carbPer100g": 24.0,
+    "fatPer100g": 0.6,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "炒饭",
+    "category": "主食",
+    "kcalPer100g": 180,
+    "proteinPer100g": 4.8,
+    "carbPer100g": 26.0,
+    "fatPer100g": 6.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "蛋炒饭",
+    "category": "主食",
+    "kcalPer100g": 190,
+    "proteinPer100g": 5.2,
+    "carbPer100g": 26.5,
+    "fatPer100g": 6.8,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "扬州炒饭",
+    "category": "主食",
+    "kcalPer100g": 195,
+    "proteinPer100g": 6.0,
+    "carbPer100g": 26.0,
+    "fatPer100g": 7.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "炒面",
+    "category": "主食",
+    "kcalPer100g": 200,
+    "proteinPer100g": 5.0,
+    "carbPer100g": 28.0,
+    "fatPer100g": 7.5,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "炒米粉",
+    "aliases": [
+      "炒米线"
+    ],
+    "category": "主食",
+    "kcalPer100g": 190,
+    "proteinPer100g": 3.0,
+    "carbPer100g": 30.0,
+    "fatPer100g": 6.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "意大利面",
+    "aliases": [
+      "意面",
+      "番茄意面",
+      "肉酱意面",
+      "pasta"
+    ],
+    "category": "主食",
+    "kcalPer100g": 160,
+    "proteinPer100g": 6.0,
+    "carbPer100g": 26.0,
+    "fatPer100g": 3.5,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "油条",
+    "category": "主食",
+    "kcalPer100g": 388,
+    "proteinPer100g": 6.9,
+    "carbPer100g": 51.0,
+    "fatPer100g": 17.6,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "烧饼",
+    "category": "主食",
+    "kcalPer100g": 290,
+    "proteinPer100g": 8.0,
+    "carbPer100g": 50.0,
+    "fatPer100g": 6.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "葱油饼",
+    "category": "主食",
+    "kcalPer100g": 330,
+    "proteinPer100g": 6.0,
+    "carbPer100g": 48.0,
+    "fatPer100g": 12.5,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "手抓饼",
+    "category": "主食",
+    "kcalPer100g": 340,
+    "proteinPer100g": 7.0,
+    "carbPer100g": 45.0,
+    "fatPer100g": 14.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "煎饼果子",
+    "category": "主食",
+    "kcalPer100g": 220,
+    "proteinPer100g": 8.0,
+    "carbPer100g": 30.0,
+    "fatPer100g": 8.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "鸡蛋灌饼",
+    "category": "主食",
+    "kcalPer100g": 260,
+    "proteinPer100g": 9.0,
+    "carbPer100g": 32.0,
+    "fatPer100g": 11.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "面包",
+    "aliases": [
+      "吐司",
+      "白面包",
+      "全麦吐司",
+      "切片面包"
+    ],
+    "category": "主食",
+    "kcalPer100g": 266,
+    "proteinPer100g": 8.3,
+    "carbPer100g": 50.0,
+    "fatPer100g": 3.3,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "全麦面包",
+    "category": "主食",
+    "kcalPer100g": 240,
+    "proteinPer100g": 9.5,
+    "carbPer100g": 43.0,
+    "fatPer100g": 3.5,
+    "source": "中国食物成分表",
+    "aliases": [
+      "whole wheat bread"
+    ]
+  },
+  {
+    "name": "牛角包",
+    "aliases": [
+      "可颂",
+      "croissant"
+    ],
+    "category": "主食",
+    "kcalPer100g": 406,
+    "proteinPer100g": 8.0,
+    "carbPer100g": 45.0,
+    "fatPer100g": 21.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "三明治",
+    "category": "主食",
+    "kcalPer100g": 250,
+    "proteinPer100g": 10.0,
+    "carbPer100g": 30.0,
+    "fatPer100g": 10.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "汉堡",
+    "aliases": [
+      "牛肉汉堡"
+    ],
+    "category": "主食",
+    "kcalPer100g": 260,
+    "proteinPer100g": 11.0,
+    "carbPer100g": 28.0,
+    "fatPer100g": 11.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "玉米",
+    "aliases": [
+      "玉米棒",
+      "煮玉米",
+      "甜玉米"
+    ],
+    "category": "主食",
+    "kcalPer100g": 112,
+    "proteinPer100g": 4.0,
+    "carbPer100g": 22.8,
+    "fatPer100g": 1.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "红薯",
+    "aliases": [
+      "地瓜",
+      "番薯",
+      "烤红薯",
+      "sweet potato"
+    ],
+    "category": "主食",
+    "kcalPer100g": 90,
+    "proteinPer100g": 1.4,
+    "carbPer100g": 20.1,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "紫薯",
+    "category": "主食",
+    "kcalPer100g": 106,
+    "proteinPer100g": 1.7,
+    "carbPer100g": 24.7,
+    "fatPer100g": 0.3,
+    "source": "中国食物成分表",
+    "aliases": [
+      "紫心番薯"
+    ]
+  },
+  {
+    "name": "土豆",
+    "aliases": [
+      "马铃薯",
+      "蒸土豆",
+      "洋芋",
+      "potato"
+    ],
+    "category": "主食",
+    "kcalPer100g": 77,
+    "proteinPer100g": 2.0,
+    "carbPer100g": 17.0,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "山药",
+    "aliases": [
+      "淮山",
+      "铁棍山药",
+      "淮山药"
+    ],
+    "category": "主食",
+    "kcalPer100g": 57,
+    "proteinPer100g": 1.9,
+    "carbPer100g": 12.4,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "燕麦片",
+    "aliases": [
+      "燕麦",
+      "纯燕麦",
+      "oatmeal",
+      "rolled oats"
+    ],
+    "category": "主食",
+    "kcalPer100g": 377,
+    "proteinPer100g": 15.0,
+    "carbPer100g": 61.0,
+    "fatPer100g": 6.7,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "麦片",
+    "aliases": [
+      "牛奶燕麦",
+      "混合麦片"
+    ],
+    "category": "主食",
+    "kcalPer100g": 360,
+    "proteinPer100g": 9.0,
+    "carbPer100g": 70.0,
+    "fatPer100g": 5.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "汤圆",
+    "aliases": [
+      "黑芝麻汤圆",
+      "元宵汤圆"
+    ],
+    "category": "主食",
+    "kcalPer100g": 311,
+    "proteinPer100g": 4.4,
+    "carbPer100g": 53.0,
+    "fatPer100g": 8.5,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "粽子",
+    "category": "主食",
+    "kcalPer100g": 195,
+    "proteinPer100g": 4.5,
+    "carbPer100g": 38.0,
+    "fatPer100g": 1.8,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "鸡蛋",
+    "aliases": [
+      "煮鸡蛋",
+      "白煮蛋",
+      "水煮蛋",
+      "全鸡蛋",
+      "whole egg"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 144,
+    "proteinPer100g": 13.1,
+    "carbPer100g": 2.4,
+    "fatPer100g": 8.6,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "煎鸡蛋",
+    "aliases": [
+      "煎蛋",
+      "荷包蛋",
+      "太阳蛋"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 199,
+    "proteinPer100g": 13.6,
+    "carbPer100g": 2.0,
+    "fatPer100g": 15.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "炒鸡蛋",
+    "aliases": [
+      "炒蛋",
+      "葱花炒蛋"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 190,
+    "proteinPer100g": 12.0,
+    "carbPer100g": 2.5,
+    "fatPer100g": 14.5,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "鸡蛋羹",
+    "aliases": [
+      "蒸蛋",
+      "水蒸蛋",
+      "蒸鸡蛋"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 90,
+    "proteinPer100g": 8.0,
+    "carbPer100g": 2.0,
+    "fatPer100g": 5.5,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "茶叶蛋",
+    "category": "肉蛋奶",
+    "kcalPer100g": 140,
+    "proteinPer100g": 12.5,
+    "carbPer100g": 3.0,
+    "fatPer100g": 8.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "鸭蛋",
+    "aliases": [
+      "煮鸭蛋"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 180,
+    "proteinPer100g": 12.6,
+    "carbPer100g": 3.1,
+    "fatPer100g": 13.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "咸鸭蛋",
+    "category": "肉蛋奶",
+    "kcalPer100g": 190,
+    "proteinPer100g": 12.7,
+    "carbPer100g": 6.3,
+    "fatPer100g": 12.7,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "皮蛋",
+    "aliases": [
+      "松花蛋"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 171,
+    "proteinPer100g": 14.2,
+    "carbPer100g": 4.5,
+    "fatPer100g": 10.7,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "鹌鹑蛋",
+    "category": "肉蛋奶",
+    "kcalPer100g": 160,
+    "proteinPer100g": 12.8,
+    "carbPer100g": 2.1,
+    "fatPer100g": 11.1,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "牛奶",
+    "aliases": [
+      "纯牛奶",
+      "全脂牛奶",
+      "纯牛乳",
+      "milk"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 66,
+    "proteinPer100g": 3.3,
+    "carbPer100g": 4.9,
+    "fatPer100g": 3.8,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "脱脂牛奶",
+    "category": "肉蛋奶",
+    "kcalPer100g": 34,
+    "proteinPer100g": 3.4,
+    "carbPer100g": 5.0,
+    "fatPer100g": 0.1,
+    "source": "中国食物成分表",
+    "aliases": [
+      "脱脂纯牛乳",
+      "skim milk"
+    ]
+  },
+  {
+    "name": "酸奶",
+    "aliases": [
+      "原味酸奶",
+      "酸牛奶"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 72,
+    "proteinPer100g": 2.5,
+    "carbPer100g": 9.3,
+    "fatPer100g": 2.7,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "奶酪",
+    "aliases": [
+      "芝士",
+      "切达奶酪",
+      "干酪",
+      "cheese"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 328,
+    "proteinPer100g": 25.0,
+    "carbPer100g": 3.5,
+    "fatPer100g": 23.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "瘦猪肉",
+    "aliases": [
+      "精瘦肉",
+      "猪瘦肉"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 143,
+    "proteinPer100g": 20.3,
+    "carbPer100g": 1.5,
+    "fatPer100g": 6.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "五花肉",
+    "aliases": [
+      "猪五花"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 508,
+    "proteinPer100g": 9.3,
+    "carbPer100g": 0.0,
+    "fatPer100g": 53.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "猪里脊",
+    "aliases": [
+      "里脊肉",
+      "猪里脊肉"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 155,
+    "proteinPer100g": 20.2,
+    "carbPer100g": 0.7,
+    "fatPer100g": 7.9,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "猪排骨",
+    "aliases": [
+      "排骨",
+      "肋排"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 264,
+    "proteinPer100g": 18.3,
+    "carbPer100g": 1.7,
+    "fatPer100g": 20.4,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "猪蹄",
+    "aliases": [
+      "猪手",
+      "红烧猪蹄"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 260,
+    "proteinPer100g": 22.6,
+    "carbPer100g": 0.0,
+    "fatPer100g": 18.8,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "猪肝",
+    "category": "肉蛋奶",
+    "kcalPer100g": 129,
+    "proteinPer100g": 19.3,
+    "carbPer100g": 5.0,
+    "fatPer100g": 3.5,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "叉烧",
+    "aliases": [
+      "叉烧肉"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 290,
+    "proteinPer100g": 20.0,
+    "carbPer100g": 12.0,
+    "fatPer100g": 18.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "烤鸭",
+    "category": "肉蛋奶",
+    "kcalPer100g": 290,
+    "proteinPer100g": 19.0,
+    "carbPer100g": 3.0,
+    "fatPer100g": 22.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "红烧肉",
+    "category": "肉蛋奶",
+    "kcalPer100g": 470,
+    "proteinPer100g": 9.0,
+    "carbPer100g": 8.0,
+    "fatPer100g": 44.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "梅菜扣肉",
+    "category": "肉蛋奶",
+    "kcalPer100g": 450,
+    "proteinPer100g": 8.0,
+    "carbPer100g": 9.0,
+    "fatPer100g": 42.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "回锅肉",
+    "category": "肉蛋奶",
+    "kcalPer100g": 330,
+    "proteinPer100g": 10.0,
+    "carbPer100g": 6.0,
+    "fatPer100g": 29.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "粉蒸肉",
+    "category": "肉蛋奶",
+    "kcalPer100g": 350,
+    "proteinPer100g": 12.0,
+    "carbPer100g": 18.0,
+    "fatPer100g": 25.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "红烧狮子头",
+    "aliases": [
+      "狮子头",
+      "四喜丸子",
+      "红烧大肉丸"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 260,
+    "proteinPer100g": 13.0,
+    "carbPer100g": 12.0,
+    "fatPer100g": 18.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "糖醋排骨",
+    "category": "肉蛋奶",
+    "kcalPer100g": 330,
+    "proteinPer100g": 15.0,
+    "carbPer100g": 18.0,
+    "fatPer100g": 22.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "红烧排骨",
+    "category": "肉蛋奶",
+    "kcalPer100g": 330,
+    "proteinPer100g": 16.0,
+    "carbPer100g": 8.0,
+    "fatPer100g": 26.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "锅包肉",
+    "category": "肉蛋奶",
+    "kcalPer100g": 310,
+    "proteinPer100g": 14.0,
+    "carbPer100g": 22.0,
+    "fatPer100g": 19.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "咕噜肉",
+    "aliases": [
+      "菠萝咕噜肉"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 290,
+    "proteinPer100g": 12.0,
+    "carbPer100g": 20.0,
+    "fatPer100g": 18.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "小炒肉",
+    "category": "肉蛋奶",
+    "kcalPer100g": 280,
+    "proteinPer100g": 13.0,
+    "carbPer100g": 6.0,
+    "fatPer100g": 23.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "青椒肉丝",
+    "category": "肉蛋奶",
+    "kcalPer100g": 180,
+    "proteinPer100g": 10.0,
+    "carbPer100g": 5.0,
+    "fatPer100g": 13.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "鱼香肉丝",
+    "category": "肉蛋奶",
+    "kcalPer100g": 200,
+    "proteinPer100g": 9.0,
+    "carbPer100g": 9.0,
+    "fatPer100g": 14.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "京酱肉丝",
+    "category": "肉蛋奶",
+    "kcalPer100g": 220,
+    "proteinPer100g": 12.0,
+    "carbPer100g": 10.0,
+    "fatPer100g": 14.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "木须肉",
+    "category": "肉蛋奶",
+    "kcalPer100g": 180,
+    "proteinPer100g": 12.0,
+    "carbPer100g": 4.0,
+    "fatPer100g": 13.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "瘦肉炒菜",
+    "aliases": [
+      "肉炒时蔬"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 150,
+    "proteinPer100g": 10.0,
+    "carbPer100g": 5.0,
+    "fatPer100g": 10.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "鸡肉",
+    "aliases": [
+      "白切鸡",
+      "水煮鸡"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 167,
+    "proteinPer100g": 19.3,
+    "carbPer100g": 1.3,
+    "fatPer100g": 9.4,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "鸡胸肉",
+    "category": "肉蛋奶",
+    "kcalPer100g": 133,
+    "proteinPer100g": 19.4,
+    "carbPer100g": 2.5,
+    "fatPer100g": 5.0,
+    "source": "中国食物成分表",
+    "aliases": [
+      "鸡脯肉",
+      "鸡胸脯肉",
+      "chicken breast"
+    ]
+  },
+  {
+    "name": "鸡腿肉",
+    "aliases": [
+      "鸡腿"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 181,
+    "proteinPer100g": 16.0,
+    "carbPer100g": 0.0,
+    "fatPer100g": 13.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "鸡翅",
+    "aliases": [
+      "鸡翅中",
+      "鸡中翅"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 194,
+    "proteinPer100g": 17.4,
+    "carbPer100g": 4.6,
+    "fatPer100g": 11.8,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "鸡爪",
+    "category": "肉蛋奶",
+    "kcalPer100g": 254,
+    "proteinPer100g": 23.9,
+    "carbPer100g": 2.7,
+    "fatPer100g": 16.4,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "烤鸡",
+    "category": "肉蛋奶",
+    "kcalPer100g": 250,
+    "proteinPer100g": 20.0,
+    "carbPer100g": 1.0,
+    "fatPer100g": 18.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "宫保鸡丁",
+    "category": "肉蛋奶",
+    "kcalPer100g": 220,
+    "proteinPer100g": 13.0,
+    "carbPer100g": 10.0,
+    "fatPer100g": 14.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "辣子鸡",
+    "category": "肉蛋奶",
+    "kcalPer100g": 300,
+    "proteinPer100g": 14.0,
+    "carbPer100g": 12.0,
+    "fatPer100g": 22.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "可乐鸡翅",
+    "category": "肉蛋奶",
+    "kcalPer100g": 230,
+    "proteinPer100g": 15.0,
+    "carbPer100g": 12.0,
+    "fatPer100g": 13.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "红烧鸡块",
+    "aliases": [
+      "红烧鸡"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 240,
+    "proteinPer100g": 15.0,
+    "carbPer100g": 6.0,
+    "fatPer100g": 17.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "大盘鸡",
+    "category": "肉蛋奶",
+    "kcalPer100g": 190,
+    "proteinPer100g": 10.0,
+    "carbPer100g": 14.0,
+    "fatPer100g": 10.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "黄焖鸡",
+    "category": "肉蛋奶",
+    "kcalPer100g": 200,
+    "proteinPer100g": 12.0,
+    "carbPer100g": 10.0,
+    "fatPer100g": 12.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "牛肉",
+    "aliases": [
+      "牛里脊",
+      "牛瘦肉",
+      "瘦牛肉"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 106,
+    "proteinPer100g": 20.2,
+    "carbPer100g": 1.2,
+    "fatPer100g": 2.3,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "牛腱子",
+    "category": "肉蛋奶",
+    "kcalPer100g": 120,
+    "proteinPer100g": 20.0,
+    "carbPer100g": 1.0,
+    "fatPer100g": 4.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "肥牛",
+    "category": "肉蛋奶",
+    "kcalPer100g": 250,
+    "proteinPer100g": 16.0,
+    "carbPer100g": 1.0,
+    "fatPer100g": 20.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "牛排",
+    "aliases": [
+      "煎牛排",
+      "西冷牛排"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 180,
+    "proteinPer100g": 20.0,
+    "carbPer100g": 1.0,
+    "fatPer100g": 11.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "炖牛肉",
+    "category": "肉蛋奶",
+    "kcalPer100g": 180,
+    "proteinPer100g": 17.0,
+    "carbPer100g": 4.0,
+    "fatPer100g": 10.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "红烧牛肉",
+    "category": "肉蛋奶",
+    "kcalPer100g": 220,
+    "proteinPer100g": 16.0,
+    "carbPer100g": 6.0,
+    "fatPer100g": 14.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "番茄牛腩",
+    "aliases": [
+      "西红柿炖牛腩"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 160,
+    "proteinPer100g": 13.0,
+    "carbPer100g": 5.0,
+    "fatPer100g": 9.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "牛肉丸",
+    "aliases": [
+      "牛丸"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 200,
+    "proteinPer100g": 14.0,
+    "carbPer100g": 8.0,
+    "fatPer100g": 12.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "羊肉",
+    "aliases": [
+      "羊腿肉",
+      "瘦羊肉"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 118,
+    "proteinPer100g": 20.5,
+    "carbPer100g": 0.2,
+    "fatPer100g": 3.9,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "羊肉串",
+    "aliases": [
+      "烤羊肉串",
+      "烤串"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 250,
+    "proteinPer100g": 18.0,
+    "carbPer100g": 2.0,
+    "fatPer100g": 19.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "涮羊肉",
+    "category": "肉蛋奶",
+    "kcalPer100g": 180,
+    "proteinPer100g": 17.0,
+    "carbPer100g": 2.0,
+    "fatPer100g": 11.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "草鱼",
+    "category": "肉蛋奶",
+    "kcalPer100g": 113,
+    "proteinPer100g": 16.6,
+    "carbPer100g": 0.0,
+    "fatPer100g": 5.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "鲈鱼",
+    "category": "肉蛋奶",
+    "kcalPer100g": 105,
+    "proteinPer100g": 18.6,
+    "carbPer100g": 0.0,
+    "fatPer100g": 3.4,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "带鱼",
+    "category": "肉蛋奶",
+    "kcalPer100g": 127,
+    "proteinPer100g": 17.7,
+    "carbPer100g": 3.1,
+    "fatPer100g": 4.9,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "三文鱼",
+    "category": "肉蛋奶",
+    "kcalPer100g": 208,
+    "proteinPer100g": 20.0,
+    "carbPer100g": 0.0,
+    "fatPer100g": 13.0,
+    "source": "中国食物成分表",
+    "aliases": [
+      "salmon"
+    ]
+  },
+  {
+    "name": "鳕鱼",
+    "category": "肉蛋奶",
+    "kcalPer100g": 88,
+    "proteinPer100g": 20.4,
+    "carbPer100g": 0.0,
+    "fatPer100g": 0.5,
+    "source": "中国食物成分表",
+    "aliases": [
+      "cod"
+    ]
+  },
+  {
+    "name": "龙利鱼",
+    "category": "肉蛋奶",
+    "kcalPer100g": 90,
+    "proteinPer100g": 17.0,
+    "carbPer100g": 0.0,
+    "fatPer100g": 1.5,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "鲫鱼",
+    "category": "肉蛋奶",
+    "kcalPer100g": 108,
+    "proteinPer100g": 17.1,
+    "carbPer100g": 3.8,
+    "fatPer100g": 2.7,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "清蒸鱼",
+    "aliases": [
+      "蒸鱼"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 110,
+    "proteinPer100g": 17.0,
+    "carbPer100g": 1.5,
+    "fatPer100g": 4.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "红烧鱼",
+    "category": "肉蛋奶",
+    "kcalPer100g": 160,
+    "proteinPer100g": 15.0,
+    "carbPer100g": 5.0,
+    "fatPer100g": 8.5,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "糖醋鱼",
+    "category": "肉蛋奶",
+    "kcalPer100g": 220,
+    "proteinPer100g": 12.0,
+    "carbPer100g": 18.0,
+    "fatPer100g": 11.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "酸菜鱼",
+    "category": "肉蛋奶",
+    "kcalPer100g": 130,
+    "proteinPer100g": 10.0,
+    "carbPer100g": 4.0,
+    "fatPer100g": 8.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "水煮鱼",
+    "category": "肉蛋奶",
+    "kcalPer100g": 180,
+    "proteinPer100g": 13.0,
+    "carbPer100g": 3.0,
+    "fatPer100g": 13.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "烤鱼",
+    "category": "肉蛋奶",
+    "kcalPer100g": 180,
+    "proteinPer100g": 16.0,
+    "carbPer100g": 5.0,
+    "fatPer100g": 10.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "虾",
+    "aliases": [
+      "基围虾",
+      "对虾"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 93,
+    "proteinPer100g": 18.6,
+    "carbPer100g": 2.8,
+    "fatPer100g": 0.8,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "虾仁",
+    "category": "肉蛋奶",
+    "kcalPer100g": 90,
+    "proteinPer100g": 18.0,
+    "carbPer100g": 1.5,
+    "fatPer100g": 0.8,
+    "source": "中国食物成分表",
+    "aliases": [
+      "shrimp meat"
+    ]
+  },
+  {
+    "name": "油焖大虾",
+    "aliases": [
+      "红烧大虾"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 140,
+    "proteinPer100g": 15.0,
+    "carbPer100g": 5.0,
+    "fatPer100g": 6.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "白灼虾",
+    "category": "肉蛋奶",
+    "kcalPer100g": 95,
+    "proteinPer100g": 18.0,
+    "carbPer100g": 2.0,
+    "fatPer100g": 1.5,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "螃蟹",
+    "aliases": [
+      "大闸蟹",
+      "梭子蟹",
+      "螃蟹肉"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 103,
+    "proteinPer100g": 17.5,
+    "carbPer100g": 2.3,
+    "fatPer100g": 2.6,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "鱿鱼",
+    "aliases": [],
+    "category": "肉蛋奶",
+    "kcalPer100g": 75,
+    "proteinPer100g": 17.0,
+    "carbPer100g": 0.0,
+    "fatPer100g": 0.8,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "蛤蜊",
+    "aliases": [
+      "花甲",
+      "花蛤"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 62,
+    "proteinPer100g": 10.1,
+    "carbPer100g": 2.8,
+    "fatPer100g": 1.1,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "扇贝",
+    "category": "肉蛋奶",
+    "kcalPer100g": 60,
+    "proteinPer100g": 11.1,
+    "carbPer100g": 2.6,
+    "fatPer100g": 0.6,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "生蚝",
+    "aliases": [
+      "牡蛎"
+    ],
+    "category": "肉蛋奶",
+    "kcalPer100g": 73,
+    "proteinPer100g": 10.9,
+    "carbPer100g": 5.3,
+    "fatPer100g": 1.5,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "西兰花",
+    "aliases": [
+      "绿花菜",
+      "西蓝花",
+      "青花椰菜",
+      "broccoli"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 34,
+    "proteinPer100g": 4.1,
+    "carbPer100g": 4.3,
+    "fatPer100g": 0.6,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "菜花",
+    "aliases": [
+      "白花菜",
+      "花菜",
+      "花椰菜",
+      "cauliflower"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 24,
+    "proteinPer100g": 2.1,
+    "carbPer100g": 4.6,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "菠菜",
+    "category": "蔬菜",
+    "kcalPer100g": 24,
+    "proteinPer100g": 2.6,
+    "carbPer100g": 4.5,
+    "fatPer100g": 0.3,
+    "source": "中国食物成分表",
+    "aliases": [
+      "spinach"
+    ]
+  },
+  {
+    "name": "油麦菜",
+    "category": "蔬菜",
+    "kcalPer100g": 15,
+    "proteinPer100g": 1.4,
+    "carbPer100g": 2.1,
+    "fatPer100g": 0.4,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "生菜",
+    "aliases": [
+      "叶用莴苣",
+      "lettuce"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 13,
+    "proteinPer100g": 1.3,
+    "carbPer100g": 2.0,
+    "fatPer100g": 0.3,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "大白菜",
+    "aliases": [
+      "黄芽菜",
+      "白菜",
+      "结球白菜"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 17,
+    "proteinPer100g": 1.5,
+    "carbPer100g": 3.2,
+    "fatPer100g": 0.1,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "娃娃菜",
+    "aliases": [
+      "微型大白菜"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 13,
+    "proteinPer100g": 1.3,
+    "carbPer100g": 2.0,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "小白菜",
+    "aliases": [
+      "上海青",
+      "青菜",
+      "油菜"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 15,
+    "proteinPer100g": 1.5,
+    "carbPer100g": 2.7,
+    "fatPer100g": 0.3,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "芹菜",
+    "aliases": [
+      "西芹",
+      "celery"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 17,
+    "proteinPer100g": 1.2,
+    "carbPer100g": 3.3,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "莴笋",
+    "aliases": [
+      "莴苣",
+      "青笋",
+      "莴苣笋",
+      "莴苣茎"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 15,
+    "proteinPer100g": 1.0,
+    "carbPer100g": 2.8,
+    "fatPer100g": 0.1,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "芦笋",
+    "category": "蔬菜",
+    "kcalPer100g": 19,
+    "proteinPer100g": 1.4,
+    "carbPer100g": 3.0,
+    "fatPer100g": 0.1,
+    "source": "中国食物成分表",
+    "aliases": [
+      "石刁柏",
+      "asparagus"
+    ]
+  },
+  {
+    "name": "黄瓜",
+    "aliases": [
+      "青瓜",
+      "cucumber"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 16,
+    "proteinPer100g": 0.8,
+    "carbPer100g": 2.9,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "番茄",
+    "aliases": [
+      "西红柿",
+      "tomato"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 20,
+    "proteinPer100g": 0.9,
+    "carbPer100g": 4.0,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "茄子",
+    "aliases": [
+      "长茄",
+      "矮瓜",
+      "eggplant"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 23,
+    "proteinPer100g": 1.1,
+    "carbPer100g": 4.9,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "青椒",
+    "aliases": [
+      "灯笼椒",
+      "甜椒",
+      "柿子椒"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 22,
+    "proteinPer100g": 1.0,
+    "carbPer100g": 5.4,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "彩椒",
+    "aliases": [
+      "三色椒",
+      "甜彩椒",
+      "bell pepper"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 26,
+    "proteinPer100g": 1.0,
+    "carbPer100g": 6.0,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "尖椒",
+    "aliases": [
+      "杭椒",
+      "辣椒",
+      "线椒"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 32,
+    "proteinPer100g": 1.3,
+    "carbPer100g": 6.0,
+    "fatPer100g": 0.4,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "豆角",
+    "aliases": [
+      "长豆角",
+      "四季豆",
+      "芸豆角"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 30,
+    "proteinPer100g": 2.0,
+    "carbPer100g": 5.7,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "豇豆",
+    "aliases": [
+      "长豇豆"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 33,
+    "proteinPer100g": 2.7,
+    "carbPer100g": 5.8,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "荷兰豆",
+    "category": "蔬菜",
+    "kcalPer100g": 30,
+    "proteinPer100g": 2.5,
+    "carbPer100g": 4.9,
+    "fatPer100g": 0.3,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "豌豆",
+    "aliases": [
+      "青豌豆",
+      "青豆",
+      "甜豆"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 105,
+    "proteinPer100g": 7.4,
+    "carbPer100g": 18.2,
+    "fatPer100g": 0.3,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "毛豆",
+    "category": "蔬菜",
+    "kcalPer100g": 131,
+    "proteinPer100g": 13.1,
+    "carbPer100g": 10.5,
+    "fatPer100g": 5.0,
+    "source": "中国食物成分表",
+    "aliases": [
+      "嫩黄豆",
+      "edamame"
+    ]
+  },
+  {
+    "name": "胡萝卜",
+    "aliases": [
+      "红萝卜",
+      "carrot"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 39,
+    "proteinPer100g": 1.0,
+    "carbPer100g": 8.8,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "白萝卜",
+    "aliases": [
+      "萝卜",
+      "白玉萝卜",
+      "daikon"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 21,
+    "proteinPer100g": 0.9,
+    "carbPer100g": 4.6,
+    "fatPer100g": 0.1,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "冬瓜",
+    "category": "蔬菜",
+    "kcalPer100g": 12,
+    "proteinPer100g": 0.4,
+    "carbPer100g": 2.6,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表",
+    "aliases": [
+      "winter melon"
+    ]
+  },
+  {
+    "name": "南瓜",
+    "category": "蔬菜",
+    "kcalPer100g": 23,
+    "proteinPer100g": 0.7,
+    "carbPer100g": 5.3,
+    "fatPer100g": 0.1,
+    "source": "中国食物成分表",
+    "aliases": [
+      "pumpkin"
+    ]
+  },
+  {
+    "name": "丝瓜",
+    "category": "蔬菜",
+    "kcalPer100g": 20,
+    "proteinPer100g": 1.0,
+    "carbPer100g": 4.2,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "苦瓜",
+    "category": "蔬菜",
+    "kcalPer100g": 22,
+    "proteinPer100g": 1.0,
+    "carbPer100g": 4.9,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "西葫芦",
+    "aliases": [
+      "角瓜",
+      "zucchini"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 19,
+    "proteinPer100g": 0.8,
+    "carbPer100g": 3.8,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "洋葱",
+    "aliases": [
+      "圆葱",
+      "onion"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 40,
+    "proteinPer100g": 1.1,
+    "carbPer100g": 9.0,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "韭菜",
+    "category": "蔬菜",
+    "kcalPer100g": 25,
+    "proteinPer100g": 2.4,
+    "carbPer100g": 4.6,
+    "fatPer100g": 0.4,
+    "source": "中国食物成分表",
+    "aliases": [
+      "chinese chives"
+    ]
+  },
+  {
+    "name": "蒜苔",
+    "aliases": [
+      "蒜薹"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 61,
+    "proteinPer100g": 2.0,
+    "carbPer100g": 15.4,
+    "fatPer100g": 0.3,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "茼蒿",
+    "aliases": [
+      "蓬蒿"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 21,
+    "proteinPer100g": 1.9,
+    "carbPer100g": 3.9,
+    "fatPer100g": 0.3,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "空心菜",
+    "aliases": [
+      "通菜",
+      "蕹菜",
+      "通心菜"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 20,
+    "proteinPer100g": 2.2,
+    "carbPer100g": 3.6,
+    "fatPer100g": 0.3,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "菜心",
+    "aliases": [
+      "菜薹"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 18,
+    "proteinPer100g": 1.9,
+    "carbPer100g": 2.8,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "芥蓝",
+    "aliases": [
+      "盖菜",
+      "芥兰"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 24,
+    "proteinPer100g": 2.8,
+    "carbPer100g": 2.6,
+    "fatPer100g": 0.5,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "圆白菜",
+    "aliases": [
+      "包菜",
+      "卷心菜",
+      "大头菜",
+      "洋白菜",
+      "莲花白",
+      "高丽菜"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 24,
+    "proteinPer100g": 1.5,
+    "carbPer100g": 4.6,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "金针菇",
+    "category": "蔬菜",
+    "kcalPer100g": 32,
+    "proteinPer100g": 2.4,
+    "carbPer100g": 6.0,
+    "fatPer100g": 0.4,
+    "source": "中国食物成分表",
+    "aliases": [
+      "enoki mushroom"
+    ]
+  },
+  {
+    "name": "香菇",
+    "aliases": [
+      "冬菇",
+      "鲜香菇"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 26,
+    "proteinPer100g": 2.2,
+    "carbPer100g": 5.2,
+    "fatPer100g": 0.3,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "杏鲍菇",
+    "category": "蔬菜",
+    "kcalPer100g": 35,
+    "proteinPer100g": 1.3,
+    "carbPer100g": 8.3,
+    "fatPer100g": 0.1,
+    "source": "中国食物成分表",
+    "aliases": [
+      "king oyster mushroom"
+    ]
+  },
+  {
+    "name": "平菇",
+    "category": "蔬菜",
+    "kcalPer100g": 24,
+    "proteinPer100g": 1.9,
+    "carbPer100g": 4.6,
+    "fatPer100g": 0.3,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "口蘑",
+    "aliases": [
+      "白蘑菇"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 20,
+    "proteinPer100g": 3.0,
+    "carbPer100g": 3.0,
+    "fatPer100g": 0.3,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "黑木耳",
+    "aliases": [
+      "木耳",
+      "云耳",
+      "wood ear mushroom"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 27,
+    "proteinPer100g": 1.5,
+    "carbPer100g": 6.0,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "银耳（干）",
+    "aliases": [
+      "银耳",
+      "白木耳",
+      "雪耳",
+      "干银耳",
+      "干白木耳"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 261.0,
+    "proteinPer100g": 10.0,
+    "carbPer100g": 67.3,
+    "fatPer100g": 1.4,
+    "source": "中国疾控营养所食物查询 · 587（每100g可食部；能量由kJ换算）",
+    "sourceUrl": "https://nlc.chinanutri.cn/fq/foodinfo/587.html"
+  },
+  {
+    "name": "海带",
+    "aliases": [
+      "昆布",
+      "kelp"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 13,
+    "proteinPer100g": 1.2,
+    "carbPer100g": 2.1,
+    "fatPer100g": 0.1,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "紫菜",
+    "aliases": [
+      "干紫菜",
+      "laver"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 250,
+    "proteinPer100g": 26.7,
+    "carbPer100g": 44.0,
+    "fatPer100g": 1.1,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "竹笋",
+    "aliases": [
+      "春笋"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 20,
+    "proteinPer100g": 2.6,
+    "carbPer100g": 3.0,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "莲藕",
+    "aliases": [
+      "藕",
+      "lotus root"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 73,
+    "proteinPer100g": 1.9,
+    "carbPer100g": 16.4,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "芋头",
+    "aliases": [
+      "芋艿",
+      "taro"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 79,
+    "proteinPer100g": 2.2,
+    "carbPer100g": 18.1,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "秋葵",
+    "aliases": [
+      "黄秋葵",
+      "羊角豆",
+      "okra"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 25,
+    "proteinPer100g": 2.0,
+    "carbPer100g": 4.0,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "豆芽",
+    "aliases": [
+      "黄豆芽"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 44,
+    "proteinPer100g": 4.5,
+    "carbPer100g": 4.5,
+    "fatPer100g": 1.6,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "绿豆芽",
+    "category": "蔬菜",
+    "kcalPer100g": 18,
+    "proteinPer100g": 2.1,
+    "carbPer100g": 2.9,
+    "fatPer100g": 0.1,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "凉拌黄瓜",
+    "aliases": [
+      "拍黄瓜"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 40,
+    "proteinPer100g": 1.0,
+    "carbPer100g": 4.0,
+    "fatPer100g": 2.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "蒜蓉西兰花",
+    "aliases": [
+      "清炒西兰花"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 55,
+    "proteinPer100g": 3.5,
+    "carbPer100g": 5.0,
+    "fatPer100g": 2.5,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "清炒时蔬",
+    "aliases": [
+      "炒青菜",
+      "素炒青菜"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 55,
+    "proteinPer100g": 2.0,
+    "carbPer100g": 4.0,
+    "fatPer100g": 3.5,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "醋溜白菜",
+    "category": "蔬菜",
+    "kcalPer100g": 50,
+    "proteinPer100g": 1.5,
+    "carbPer100g": 6.0,
+    "fatPer100g": 2.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "手撕包菜",
+    "aliases": [
+      "手撕圆白菜",
+      "炝炒包菜",
+      "手撕卷心菜"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 70,
+    "proteinPer100g": 1.5,
+    "carbPer100g": 5.0,
+    "fatPer100g": 4.5,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "酸辣土豆丝",
+    "category": "蔬菜",
+    "kcalPer100g": 120,
+    "proteinPer100g": 2.0,
+    "carbPer100g": 15.0,
+    "fatPer100g": 5.5,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "地三鲜",
+    "category": "蔬菜",
+    "kcalPer100g": 150,
+    "proteinPer100g": 2.5,
+    "carbPer100g": 12.0,
+    "fatPer100g": 10.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "干煸豆角",
+    "category": "蔬菜",
+    "kcalPer100g": 150,
+    "proteinPer100g": 3.0,
+    "carbPer100g": 10.0,
+    "fatPer100g": 10.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "番茄炒蛋",
+    "aliases": [
+      "西红柿炒鸡蛋",
+      "西红柿炒蛋",
+      "番茄炒鸡蛋"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 120,
+    "proteinPer100g": 6.0,
+    "carbPer100g": 5.0,
+    "fatPer100g": 8.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "蚝油生菜",
+    "category": "蔬菜",
+    "kcalPer100g": 55,
+    "proteinPer100g": 1.5,
+    "carbPer100g": 4.0,
+    "fatPer100g": 3.5,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "上汤娃娃菜",
+    "category": "蔬菜",
+    "kcalPer100g": 60,
+    "proteinPer100g": 3.0,
+    "carbPer100g": 4.0,
+    "fatPer100g": 3.5,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "香菇油菜",
+    "category": "蔬菜",
+    "kcalPer100g": 60,
+    "proteinPer100g": 2.5,
+    "carbPer100g": 5.0,
+    "fatPer100g": 3.5,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "白灼菜心",
+    "category": "蔬菜",
+    "kcalPer100g": 50,
+    "proteinPer100g": 3.0,
+    "carbPer100g": 4.0,
+    "fatPer100g": 2.5,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "鱼香茄子",
+    "aliases": [
+      "鱼香茄子煲"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 140,
+    "proteinPer100g": 2.0,
+    "carbPer100g": 10.0,
+    "fatPer100g": 10.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "红烧茄子",
+    "category": "蔬菜",
+    "kcalPer100g": 150,
+    "proteinPer100g": 1.5,
+    "carbPer100g": 11.0,
+    "fatPer100g": 10.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "拔丝地瓜",
+    "aliases": [
+      "拔丝红薯"
+    ],
+    "category": "蔬菜",
+    "kcalPer100g": 250,
+    "proteinPer100g": 1.5,
+    "carbPer100g": 45.0,
+    "fatPer100g": 7.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "苹果",
+    "aliases": [
+      "富士苹果",
+      "apple"
+    ],
+    "category": "水果",
+    "kcalPer100g": 54,
+    "proteinPer100g": 0.2,
+    "carbPer100g": 13.7,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "香蕉",
+    "aliases": [
+      "芭蕉",
+      "banana"
+    ],
+    "category": "水果",
+    "kcalPer100g": 93,
+    "proteinPer100g": 1.4,
+    "carbPer100g": 22.0,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "橙子",
+    "aliases": [
+      "脐橙",
+      "orange"
+    ],
+    "category": "水果",
+    "kcalPer100g": 48,
+    "proteinPer100g": 0.8,
+    "carbPer100g": 11.1,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "橘子",
+    "aliases": [
+      "蜜橘",
+      "柑橘",
+      "砂糖橘",
+      "桔子",
+      "蜜桔"
+    ],
+    "category": "水果",
+    "kcalPer100g": 44,
+    "proteinPer100g": 0.8,
+    "carbPer100g": 10.2,
+    "fatPer100g": 0.1,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "柚子",
+    "aliases": [
+      "文旦",
+      "pomelo"
+    ],
+    "category": "水果",
+    "kcalPer100g": 42,
+    "proteinPer100g": 0.8,
+    "carbPer100g": 9.5,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "西柚",
+    "aliases": [
+      "葡萄柚",
+      "grapefruit"
+    ],
+    "category": "水果",
+    "kcalPer100g": 42,
+    "proteinPer100g": 0.8,
+    "carbPer100g": 9.0,
+    "fatPer100g": 0.1,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "梨",
+    "aliases": [
+      "雪梨",
+      "香梨",
+      "鸭梨",
+      "pear"
+    ],
+    "category": "水果",
+    "kcalPer100g": 50,
+    "proteinPer100g": 0.4,
+    "carbPer100g": 13.1,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "桃",
+    "aliases": [
+      "水蜜桃",
+      "桃子",
+      "peach"
+    ],
+    "category": "水果",
+    "kcalPer100g": 51,
+    "proteinPer100g": 0.9,
+    "carbPer100g": 12.2,
+    "fatPer100g": 0.1,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "李子",
+    "aliases": [
+      "黑布林",
+      "黑李子"
+    ],
+    "category": "水果",
+    "kcalPer100g": 38,
+    "proteinPer100g": 0.7,
+    "carbPer100g": 8.7,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "杏",
+    "category": "水果",
+    "kcalPer100g": 38,
+    "proteinPer100g": 0.9,
+    "carbPer100g": 9.1,
+    "fatPer100g": 0.1,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "葡萄",
+    "aliases": [
+      "巨峰葡萄",
+      "提子",
+      "红提",
+      "青提",
+      "grape"
+    ],
+    "category": "水果",
+    "kcalPer100g": 45,
+    "proteinPer100g": 0.4,
+    "carbPer100g": 10.3,
+    "fatPer100g": 0.3,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "西瓜",
+    "category": "水果",
+    "kcalPer100g": 31,
+    "proteinPer100g": 0.5,
+    "carbPer100g": 6.8,
+    "fatPer100g": 0.3,
+    "source": "中国食物成分表",
+    "aliases": [
+      "watermelon"
+    ]
+  },
+  {
+    "name": "哈密瓜",
+    "aliases": [
+      "甜瓜",
+      "cantaloupe"
+    ],
+    "category": "水果",
+    "kcalPer100g": 34,
+    "proteinPer100g": 0.5,
+    "carbPer100g": 7.9,
+    "fatPer100g": 0.1,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "猕猴桃",
+    "aliases": [
+      "奇异果",
+      "kiwi"
+    ],
+    "category": "水果",
+    "kcalPer100g": 61,
+    "proteinPer100g": 0.8,
+    "carbPer100g": 14.5,
+    "fatPer100g": 0.6,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "草莓",
+    "category": "水果",
+    "kcalPer100g": 32,
+    "proteinPer100g": 1.0,
+    "carbPer100g": 7.1,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表",
+    "aliases": [
+      "strawberry"
+    ]
+  },
+  {
+    "name": "蓝莓",
+    "category": "水果",
+    "kcalPer100g": 57,
+    "proteinPer100g": 0.7,
+    "carbPer100g": 14.5,
+    "fatPer100g": 0.3,
+    "source": "中国食物成分表",
+    "aliases": [
+      "blueberry"
+    ]
+  },
+  {
+    "name": "樱桃",
+    "aliases": [
+      "车厘子",
+      "cherry"
+    ],
+    "category": "水果",
+    "kcalPer100g": 63,
+    "proteinPer100g": 1.1,
+    "carbPer100g": 16.0,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "芒果",
+    "category": "水果",
+    "kcalPer100g": 60,
+    "proteinPer100g": 0.6,
+    "carbPer100g": 14.0,
+    "fatPer100g": 0.4,
+    "source": "中国食物成分表",
+    "aliases": [
+      "mango"
+    ]
+  },
+  {
+    "name": "菠萝",
+    "aliases": [
+      "凤梨"
+    ],
+    "category": "水果",
+    "kcalPer100g": 44,
+    "proteinPer100g": 0.5,
+    "carbPer100g": 10.8,
+    "fatPer100g": 0.1,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "火龙果",
+    "category": "水果",
+    "kcalPer100g": 55,
+    "proteinPer100g": 1.1,
+    "carbPer100g": 13.3,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表",
+    "aliases": [
+      "pitaya",
+      "dragon fruit"
+    ]
+  },
+  {
+    "name": "榴莲",
+    "category": "水果",
+    "kcalPer100g": 150,
+    "proteinPer100g": 2.6,
+    "carbPer100g": 28.3,
+    "fatPer100g": 3.3,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "牛油果",
+    "aliases": [
+      "鳄梨",
+      "avocado"
+    ],
+    "category": "水果",
+    "kcalPer100g": 171,
+    "proteinPer100g": 2.0,
+    "carbPer100g": 8.5,
+    "fatPer100g": 15.3,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "鲜枣",
+    "aliases": [
+      "冬枣",
+      "大枣"
+    ],
+    "category": "水果",
+    "kcalPer100g": 125,
+    "proteinPer100g": 1.1,
+    "carbPer100g": 30.5,
+    "fatPer100g": 0.3,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "柿子",
+    "category": "水果",
+    "kcalPer100g": 71,
+    "proteinPer100g": 0.7,
+    "carbPer100g": 17.1,
+    "fatPer100g": 0.1,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "石榴",
+    "category": "水果",
+    "kcalPer100g": 63,
+    "proteinPer100g": 1.3,
+    "carbPer100g": 14.5,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "荔枝",
+    "category": "水果",
+    "kcalPer100g": 70,
+    "proteinPer100g": 0.9,
+    "carbPer100g": 16.6,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "龙眼",
+    "aliases": [
+      "桂圆",
+      "桂圆鲜果",
+      "鲜桂圆"
+    ],
+    "category": "水果",
+    "kcalPer100g": 71,
+    "proteinPer100g": 1.2,
+    "carbPer100g": 16.2,
+    "fatPer100g": 0.1,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "木瓜",
+    "aliases": [
+      "番木瓜"
+    ],
+    "category": "水果",
+    "kcalPer100g": 29,
+    "proteinPer100g": 0.5,
+    "carbPer100g": 7.0,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "椰子",
+    "category": "水果",
+    "kcalPer100g": 241,
+    "proteinPer100g": 4.0,
+    "carbPer100g": 31.3,
+    "fatPer100g": 12.1,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "柠檬",
+    "category": "水果",
+    "kcalPer100g": 37,
+    "proteinPer100g": 1.1,
+    "carbPer100g": 6.2,
+    "fatPer100g": 1.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "桑葚",
+    "category": "水果",
+    "kcalPer100g": 57,
+    "proteinPer100g": 1.4,
+    "carbPer100g": 13.8,
+    "fatPer100g": 0.4,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "杨梅",
+    "category": "水果",
+    "kcalPer100g": 28,
+    "proteinPer100g": 0.8,
+    "carbPer100g": 6.7,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "豆腐",
+    "aliases": [
+      "水豆腐"
+    ],
+    "category": "豆制品",
+    "kcalPer100g": 82,
+    "proteinPer100g": 8.1,
+    "carbPer100g": 4.2,
+    "fatPer100g": 3.7,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "北豆腐",
+    "aliases": [
+      "老豆腐",
+      "卤水豆腐"
+    ],
+    "category": "豆制品",
+    "kcalPer100g": 99,
+    "proteinPer100g": 9.2,
+    "carbPer100g": 3.0,
+    "fatPer100g": 5.5,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "嫩豆腐",
+    "aliases": [
+      "南豆腐",
+      "内酯豆腐"
+    ],
+    "category": "豆制品",
+    "kcalPer100g": 57,
+    "proteinPer100g": 5.0,
+    "carbPer100g": 3.0,
+    "fatPer100g": 2.5,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "冻豆腐",
+    "category": "豆制品",
+    "kcalPer100g": 80,
+    "proteinPer100g": 8.0,
+    "carbPer100g": 4.0,
+    "fatPer100g": 3.5,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "豆腐干",
+    "aliases": [
+      "豆干",
+      "香干",
+      "dried tofu"
+    ],
+    "category": "豆制品",
+    "kcalPer100g": 140,
+    "proteinPer100g": 16.2,
+    "carbPer100g": 4.0,
+    "fatPer100g": 5.5,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "素鸡",
+    "category": "豆制品",
+    "kcalPer100g": 194,
+    "proteinPer100g": 16.5,
+    "carbPer100g": 4.2,
+    "fatPer100g": 12.5,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "豆腐皮",
+    "aliases": [
+      "千张",
+      "百叶",
+      "豆皮",
+      "百叶豆皮"
+    ],
+    "category": "豆制品",
+    "kcalPer100g": 409,
+    "proteinPer100g": 44.6,
+    "carbPer100g": 18.8,
+    "fatPer100g": 17.4,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "腐竹",
+    "category": "豆制品",
+    "kcalPer100g": 461,
+    "proteinPer100g": 44.6,
+    "carbPer100g": 22.3,
+    "fatPer100g": 21.7,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "油豆腐",
+    "aliases": [
+      "豆腐泡",
+      "豆泡"
+    ],
+    "category": "豆制品",
+    "kcalPer100g": 244,
+    "proteinPer100g": 17.0,
+    "carbPer100g": 5.0,
+    "fatPer100g": 17.6,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "豆浆",
+    "aliases": [
+      "纯豆浆",
+      "无糖豆浆",
+      "soy milk"
+    ],
+    "category": "豆制品",
+    "kcalPer100g": 31,
+    "proteinPer100g": 3.0,
+    "carbPer100g": 1.2,
+    "fatPer100g": 1.6,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "黄豆",
+    "category": "豆制品",
+    "kcalPer100g": 390,
+    "proteinPer100g": 35.0,
+    "carbPer100g": 34.2,
+    "fatPer100g": 16.0,
+    "source": "中国食物成分表",
+    "aliases": [
+      "大豆",
+      "soybean"
+    ]
+  },
+  {
+    "name": "绿豆",
+    "category": "豆制品",
+    "kcalPer100g": 329,
+    "proteinPer100g": 21.6,
+    "carbPer100g": 62.0,
+    "fatPer100g": 0.8,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "红豆",
+    "aliases": [
+      "赤小豆",
+      "红小豆"
+    ],
+    "category": "豆制品",
+    "kcalPer100g": 324,
+    "proteinPer100g": 20.2,
+    "carbPer100g": 63.4,
+    "fatPer100g": 0.6,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "黑豆",
+    "category": "豆制品",
+    "kcalPer100g": 381,
+    "proteinPer100g": 36.0,
+    "carbPer100g": 33.6,
+    "fatPer100g": 15.9,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "麻婆豆腐",
+    "category": "豆制品",
+    "kcalPer100g": 130,
+    "proteinPer100g": 7.0,
+    "carbPer100g": 5.0,
+    "fatPer100g": 9.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "家常豆腐",
+    "category": "豆制品",
+    "kcalPer100g": 140,
+    "proteinPer100g": 7.0,
+    "carbPer100g": 6.0,
+    "fatPer100g": 9.5,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "皮蛋豆腐",
+    "category": "豆制品",
+    "kcalPer100g": 110,
+    "proteinPer100g": 8.0,
+    "carbPer100g": 4.0,
+    "fatPer100g": 7.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "可乐",
+    "aliases": [
+      "可口可乐"
+    ],
+    "category": "饮品",
+    "kcalPer100g": 43,
+    "proteinPer100g": 0.0,
+    "carbPer100g": 10.6,
+    "fatPer100g": 0.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "雪碧",
+    "category": "饮品",
+    "kcalPer100g": 41,
+    "proteinPer100g": 0.0,
+    "carbPer100g": 10.2,
+    "fatPer100g": 0.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "冰红茶",
+    "aliases": [
+      "柠檬茶"
+    ],
+    "category": "饮品",
+    "kcalPer100g": 37,
+    "proteinPer100g": 0.0,
+    "carbPer100g": 9.0,
+    "fatPer100g": 0.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "珍珠奶茶",
+    "aliases": [
+      "奶茶",
+      "波霸奶茶"
+    ],
+    "category": "饮品",
+    "kcalPer100g": 80,
+    "proteinPer100g": 1.0,
+    "carbPer100g": 13.0,
+    "fatPer100g": 2.5,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "拿铁咖啡",
+    "aliases": [
+      "拿铁",
+      "caffe latte"
+    ],
+    "category": "饮品",
+    "kcalPer100g": 45,
+    "proteinPer100g": 3.0,
+    "carbPer100g": 4.0,
+    "fatPer100g": 2.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "美式咖啡",
+    "aliases": [
+      "黑咖啡",
+      "americano"
+    ],
+    "category": "饮品",
+    "kcalPer100g": 2,
+    "proteinPer100g": 0.1,
+    "carbPer100g": 0.0,
+    "fatPer100g": 0.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "卡布奇诺",
+    "category": "饮品",
+    "kcalPer100g": 45,
+    "proteinPer100g": 2.5,
+    "carbPer100g": 4.5,
+    "fatPer100g": 2.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "鲜榨橙汁",
+    "aliases": [
+      "橙汁",
+      "鲜橙汁"
+    ],
+    "category": "饮品",
+    "kcalPer100g": 45,
+    "proteinPer100g": 0.7,
+    "carbPer100g": 10.4,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "苹果汁",
+    "category": "饮品",
+    "kcalPer100g": 47,
+    "proteinPer100g": 0.1,
+    "carbPer100g": 11.0,
+    "fatPer100g": 0.1,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "椰子水",
+    "category": "饮品",
+    "kcalPer100g": 19,
+    "proteinPer100g": 0.7,
+    "carbPer100g": 3.7,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "绿茶",
+    "aliases": [
+      "茶水",
+      "无糖茶"
+    ],
+    "category": "饮品",
+    "kcalPer100g": 0,
+    "proteinPer100g": 0.0,
+    "carbPer100g": 0.0,
+    "fatPer100g": 0.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "红茶",
+    "aliases": [
+      "乌龙茶"
+    ],
+    "category": "饮品",
+    "kcalPer100g": 1,
+    "proteinPer100g": 0.0,
+    "carbPer100g": 0.2,
+    "fatPer100g": 0.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "啤酒",
+    "category": "饮品",
+    "kcalPer100g": 43,
+    "proteinPer100g": 0.4,
+    "carbPer100g": 3.1,
+    "fatPer100g": 0.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "红酒",
+    "aliases": [
+      "红葡萄酒"
+    ],
+    "category": "饮品",
+    "kcalPer100g": 74,
+    "proteinPer100g": 0.1,
+    "carbPer100g": 2.5,
+    "fatPer100g": 0.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "白酒",
+    "category": "饮品",
+    "kcalPer100g": 298,
+    "proteinPer100g": 0.0,
+    "carbPer100g": 0.0,
+    "fatPer100g": 0.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "运动饮料",
+    "aliases": [
+      "功能饮料",
+      "脉动"
+    ],
+    "category": "饮品",
+    "kcalPer100g": 26,
+    "proteinPer100g": 0.0,
+    "carbPer100g": 6.0,
+    "fatPer100g": 0.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "酸梅汤",
+    "category": "饮品",
+    "kcalPer100g": 30,
+    "proteinPer100g": 0.1,
+    "carbPer100g": 7.5,
+    "fatPer100g": 0.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "银耳汤",
+    "category": "饮品",
+    "kcalPer100g": 35,
+    "proteinPer100g": 0.5,
+    "carbPer100g": 8.0,
+    "fatPer100g": 0.1,
+    "source": "参考常见做法估算",
+    "aliases": [
+      "银耳羹",
+      "银耳糖水"
+    ]
+  },
+  {
+    "name": "薯片",
+    "aliases": [
+      "薯片薯条"
+    ],
+    "category": "零食",
+    "kcalPer100g": 536,
+    "proteinPer100g": 5.5,
+    "carbPer100g": 53.0,
+    "fatPer100g": 35.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "薯条",
+    "category": "零食",
+    "kcalPer100g": 312,
+    "proteinPer100g": 3.4,
+    "carbPer100g": 41.0,
+    "fatPer100g": 15.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "苏打饼干",
+    "category": "零食",
+    "kcalPer100g": 490,
+    "proteinPer100g": 8.5,
+    "carbPer100g": 70.0,
+    "fatPer100g": 20.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "曲奇饼干",
+    "aliases": [
+      "曲奇"
+    ],
+    "category": "零食",
+    "kcalPer100g": 520,
+    "proteinPer100g": 6.0,
+    "carbPer100g": 60.0,
+    "fatPer100g": 27.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "巧克力",
+    "aliases": [
+      "牛奶巧克力"
+    ],
+    "category": "零食",
+    "kcalPer100g": 590,
+    "proteinPer100g": 7.0,
+    "carbPer100g": 50.0,
+    "fatPer100g": 40.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "黑巧克力",
+    "category": "零食",
+    "kcalPer100g": 550,
+    "proteinPer100g": 8.0,
+    "carbPer100g": 45.0,
+    "fatPer100g": 37.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "奶油蛋糕",
+    "aliases": [
+      "蛋糕",
+      "生日蛋糕"
+    ],
+    "category": "零食",
+    "kcalPer100g": 348,
+    "proteinPer100g": 6.0,
+    "carbPer100g": 47.0,
+    "fatPer100g": 15.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "慕斯蛋糕",
+    "category": "零食",
+    "kcalPer100g": 250,
+    "proteinPer100g": 5.0,
+    "carbPer100g": 30.0,
+    "fatPer100g": 12.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "冰淇淋",
+    "aliases": [
+      "雪糕",
+      "甜筒"
+    ],
+    "category": "零食",
+    "kcalPer100g": 207,
+    "proteinPer100g": 3.5,
+    "carbPer100g": 24.0,
+    "fatPer100g": 11.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "布丁",
+    "category": "零食",
+    "kcalPer100g": 130,
+    "proteinPer100g": 3.0,
+    "carbPer100g": 22.0,
+    "fatPer100g": 3.5,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "蛋挞",
+    "category": "零食",
+    "kcalPer100g": 375,
+    "proteinPer100g": 5.0,
+    "carbPer100g": 38.0,
+    "fatPer100g": 22.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "爆米花",
+    "category": "零食",
+    "kcalPer100g": 460,
+    "proteinPer100g": 9.0,
+    "carbPer100g": 60.0,
+    "fatPer100g": 20.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "辣条",
+    "aliases": [
+      "辣片"
+    ],
+    "category": "零食",
+    "kcalPer100g": 390,
+    "proteinPer100g": 10.0,
+    "carbPer100g": 45.0,
+    "fatPer100g": 19.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "棒棒糖",
+    "aliases": [
+      "糖果",
+      "硬糖"
+    ],
+    "category": "零食",
+    "kcalPer100g": 397,
+    "proteinPer100g": 0.0,
+    "carbPer100g": 99.0,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "麻花",
+    "category": "零食",
+    "kcalPer100g": 527,
+    "proteinPer100g": 8.0,
+    "carbPer100g": 70.0,
+    "fatPer100g": 24.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "沙琪玛",
+    "aliases": [
+      "萨其马"
+    ],
+    "category": "零食",
+    "kcalPer100g": 495,
+    "proteinPer100g": 7.0,
+    "carbPer100g": 65.0,
+    "fatPer100g": 23.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "桃酥",
+    "category": "零食",
+    "kcalPer100g": 500,
+    "proteinPer100g": 7.0,
+    "carbPer100g": 65.0,
+    "fatPer100g": 23.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "月饼",
+    "category": "零食",
+    "kcalPer100g": 420,
+    "proteinPer100g": 7.0,
+    "carbPer100g": 58.0,
+    "fatPer100g": 17.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "海苔",
+    "category": "零食",
+    "kcalPer100g": 220,
+    "proteinPer100g": 30.0,
+    "carbPer100g": 25.0,
+    "fatPer100g": 4.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "花生",
+    "aliases": [
+      "花生米",
+      "油炸花生米",
+      "peanut"
+    ],
+    "category": "坚果",
+    "kcalPer100g": 574,
+    "proteinPer100g": 24.8,
+    "carbPer100g": 21.7,
+    "fatPer100g": 44.3,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "葵花籽",
+    "aliases": [
+      "瓜子",
+      "葵瓜子",
+      "向日葵籽",
+      "sunflower seeds"
+    ],
+    "category": "坚果",
+    "kcalPer100g": 597,
+    "proteinPer100g": 23.9,
+    "carbPer100g": 19.0,
+    "fatPer100g": 49.9,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "西瓜子",
+    "category": "坚果",
+    "kcalPer100g": 573,
+    "proteinPer100g": 32.7,
+    "carbPer100g": 10.7,
+    "fatPer100g": 44.8,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "核桃",
+    "aliases": [
+      "核桃仁",
+      "walnut"
+    ],
+    "category": "坚果",
+    "kcalPer100g": 654,
+    "proteinPer100g": 15.2,
+    "carbPer100g": 13.7,
+    "fatPer100g": 61.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "腰果",
+    "category": "坚果",
+    "kcalPer100g": 559,
+    "proteinPer100g": 17.3,
+    "carbPer100g": 41.6,
+    "fatPer100g": 36.7,
+    "source": "中国食物成分表",
+    "aliases": [
+      "cashew"
+    ]
+  },
+  {
+    "name": "杏仁",
+    "aliases": [
+      "巴旦木",
+      "扁桃仁"
+    ],
+    "category": "坚果",
+    "kcalPer100g": 578,
+    "proteinPer100g": 22.5,
+    "carbPer100g": 22.0,
+    "fatPer100g": 45.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "开心果",
+    "category": "坚果",
+    "kcalPer100g": 614,
+    "proteinPer100g": 20.0,
+    "carbPer100g": 21.0,
+    "fatPer100g": 54.0,
+    "source": "中国食物成分表",
+    "aliases": [
+      "pistachio"
+    ]
+  },
+  {
+    "name": "夏威夷果",
+    "category": "坚果",
+    "kcalPer100g": 718,
+    "proteinPer100g": 7.9,
+    "carbPer100g": 13.8,
+    "fatPer100g": 75.0,
+    "source": "中国食物成分表",
+    "aliases": [
+      "澳洲坚果",
+      "macadamia"
+    ]
+  },
+  {
+    "name": "碧根果",
+    "category": "坚果",
+    "kcalPer100g": 691,
+    "proteinPer100g": 9.0,
+    "carbPer100g": 14.0,
+    "fatPer100g": 72.0,
+    "source": "中国食物成分表",
+    "aliases": [
+      "美国山核桃",
+      "pecan"
+    ]
+  },
+  {
+    "name": "松子",
+    "category": "坚果",
+    "kcalPer100g": 698,
+    "proteinPer100g": 14.0,
+    "carbPer100g": 13.0,
+    "fatPer100g": 69.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "榛子",
+    "category": "坚果",
+    "kcalPer100g": 628,
+    "proteinPer100g": 15.0,
+    "carbPer100g": 16.7,
+    "fatPer100g": 60.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "板栗",
+    "aliases": [
+      "栗子",
+      "炒栗子",
+      "糖炒栗子",
+      "chestnut"
+    ],
+    "category": "坚果",
+    "kcalPer100g": 214,
+    "proteinPer100g": 4.2,
+    "carbPer100g": 46.0,
+    "fatPer100g": 1.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "食用油",
+    "aliases": [
+      "植物油"
+    ],
+    "category": "调味",
+    "kcalPer100g": 899,
+    "proteinPer100g": 0.0,
+    "carbPer100g": 0.0,
+    "fatPer100g": 99.9,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "花生油",
+    "category": "调味",
+    "kcalPer100g": 899,
+    "proteinPer100g": 0.0,
+    "carbPer100g": 0.0,
+    "fatPer100g": 99.9,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "橄榄油",
+    "category": "调味",
+    "kcalPer100g": 899,
+    "proteinPer100g": 0.0,
+    "carbPer100g": 0.0,
+    "fatPer100g": 99.9,
+    "source": "中国食物成分表",
+    "aliases": [
+      "olive oil"
+    ]
+  },
+  {
+    "name": "白砂糖",
+    "aliases": [
+      "白糖",
+      "糖",
+      "white sugar"
+    ],
+    "category": "调味",
+    "kcalPer100g": 400,
+    "proteinPer100g": 0.0,
+    "carbPer100g": 99.9,
+    "fatPer100g": 0.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "红糖",
+    "category": "调味",
+    "kcalPer100g": 389,
+    "proteinPer100g": 0.7,
+    "carbPer100g": 96.6,
+    "fatPer100g": 0.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "蜂蜜",
+    "category": "调味",
+    "kcalPer100g": 321,
+    "proteinPer100g": 0.4,
+    "carbPer100g": 79.5,
+    "fatPer100g": 1.9,
+    "source": "中国食物成分表",
+    "aliases": [
+      "honey"
+    ]
+  },
+  {
+    "name": "芝麻酱",
+    "category": "调味",
+    "kcalPer100g": 630,
+    "proteinPer100g": 19.2,
+    "carbPer100g": 22.7,
+    "fatPer100g": 52.7,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "花生酱",
+    "category": "调味",
+    "kcalPer100g": 594,
+    "proteinPer100g": 20.0,
+    "carbPer100g": 22.0,
+    "fatPer100g": 50.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "沙拉酱",
+    "aliases": [
+      "蛋黄酱",
+      "千岛酱"
+    ],
+    "category": "调味",
+    "kcalPer100g": 680,
+    "proteinPer100g": 1.0,
+    "carbPer100g": 2.0,
+    "fatPer100g": 74.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "番茄酱",
+    "category": "调味",
+    "kcalPer100g": 88,
+    "proteinPer100g": 1.7,
+    "carbPer100g": 19.0,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表",
+    "aliases": [
+      "ketchup"
+    ]
+  },
+  {
+    "name": "辣椒酱",
+    "category": "调味",
+    "kcalPer100g": 105,
+    "proteinPer100g": 4.0,
+    "carbPer100g": 10.0,
+    "fatPer100g": 5.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "豆瓣酱",
+    "category": "调味",
+    "kcalPer100g": 178,
+    "proteinPer100g": 13.6,
+    "carbPer100g": 17.1,
+    "fatPer100g": 6.8,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "甜面酱",
+    "category": "调味",
+    "kcalPer100g": 136,
+    "proteinPer100g": 5.5,
+    "carbPer100g": 28.3,
+    "fatPer100g": 0.6,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "蚝油",
+    "category": "调味",
+    "kcalPer100g": 114,
+    "proteinPer100g": 4.0,
+    "carbPer100g": 21.0,
+    "fatPer100g": 0.3,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "酱油",
+    "aliases": [
+      "生抽",
+      "老抽"
+    ],
+    "category": "调味",
+    "kcalPer100g": 63,
+    "proteinPer100g": 5.6,
+    "carbPer100g": 10.1,
+    "fatPer100g": 0.1,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "盐",
+    "category": "调味",
+    "kcalPer100g": 0,
+    "proteinPer100g": 0.0,
+    "carbPer100g": 0.0,
+    "fatPer100g": 0.0,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "味精",
+    "aliases": [
+      "鸡精"
+    ],
+    "category": "调味",
+    "kcalPer100g": 268,
+    "proteinPer100g": 10.0,
+    "carbPer100g": 40.0,
+    "fatPer100g": 0.2,
+    "source": "中国食物成分表"
+  },
+  {
+    "name": "麻辣烫",
+    "category": "其他",
+    "kcalPer100g": 120,
+    "proteinPer100g": 7.0,
+    "carbPer100g": 8.0,
+    "fatPer100g": 7.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "关东煮",
+    "category": "其他",
+    "kcalPer100g": 90,
+    "proteinPer100g": 6.0,
+    "carbPer100g": 8.0,
+    "fatPer100g": 4.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "火锅",
+    "category": "其他",
+    "kcalPer100g": 180,
+    "proteinPer100g": 10.0,
+    "carbPer100g": 8.0,
+    "fatPer100g": 12.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "麻辣香锅",
+    "category": "其他",
+    "kcalPer100g": 220,
+    "proteinPer100g": 10.0,
+    "carbPer100g": 12.0,
+    "fatPer100g": 15.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "砂锅粥",
+    "category": "其他",
+    "kcalPer100g": 70,
+    "proteinPer100g": 3.0,
+    "carbPer100g": 10.0,
+    "fatPer100g": 1.8,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "煎饺",
+    "aliases": [
+      "锅贴"
+    ],
+    "category": "其他",
+    "kcalPer100g": 260,
+    "proteinPer100g": 8.0,
+    "carbPer100g": 33.0,
+    "fatPer100g": 11.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "凉皮",
+    "category": "其他",
+    "kcalPer100g": 110,
+    "proteinPer100g": 3.0,
+    "carbPer100g": 20.0,
+    "fatPer100g": 2.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "肉夹馍",
+    "category": "其他",
+    "kcalPer100g": 280,
+    "proteinPer100g": 12.0,
+    "carbPer100g": 32.0,
+    "fatPer100g": 11.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "烤冷面",
+    "category": "其他",
+    "kcalPer100g": 250,
+    "proteinPer100g": 8.0,
+    "carbPer100g": 35.0,
+    "fatPer100g": 9.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "章鱼小丸子",
+    "aliases": [
+      "章鱼烧"
+    ],
+    "category": "其他",
+    "kcalPer100g": 200,
+    "proteinPer100g": 6.0,
+    "carbPer100g": 25.0,
+    "fatPer100g": 9.0,
+    "source": "参考常见做法估算"
+  },
+  {
+    "name": "披萨",
+    "aliases": [
+      "比萨"
+    ],
+    "category": "其他",
+    "kcalPer100g": 260,
+    "proteinPer100g": 11.0,
+    "carbPer100g": 32.0,
+    "fatPer100g": 10.0,
+    "source": "参考常见做法估算"
+  }
+]

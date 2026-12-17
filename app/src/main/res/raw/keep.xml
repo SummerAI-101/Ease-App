@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  按名保留的「可选素材」。
+
+  笔记模块用 `Resources.getIdentifier` 按名字找下面这些图（见 NoteArt）：
+    mascot_<角色号>_mood_<心情等级>   心情图标，存在就优先于本地矢量
+
+  （早先还有一条 `note_empty` 空状态插图；新版首页的空状态换成了「淡描边卡 + 写一篇」，
+   不再有插图位，那条一并去掉。）
+
+  ⚠️ **release 构建开了 `isShrinkResources = true`**，而资源压缩器只认「代码里有没有
+  按 R.xxx 引用过」。这几张图恰恰是**只按名字引用**的，压缩器看不见 → 会被整套删掉，
+  表现是「图明明放进 drawable-nodpi 了，装了 release 包却不显示」，而且不报任何错。
+
+  这些文件现在**并不存在**，这条规则不会报错（匹配不到东西是正常情况）；
+  它存在只是为了将来往 res/drawable-nodpi 里丢图时，release 包也能拿到。
+
+  ⚠️ 改这里的通配符要连带确认 NoteArt 里拼出来的名字格式，两边必须对得上。
+-->
+<!-- 保留三套皮肤的独立头像，与皮肤图集一致。当前底栏另外使用各分页专属的图标。 -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/mascot_*_mood_*" />

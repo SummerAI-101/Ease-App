@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Crisp slightly bolder rounded plus -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M12,4.25C12.76,4.25 13.38,4.87 13.38,5.63V10.62H18.37C19.13,10.62 19.75,11.24 19.75,12C19.75,12.76 19.13,13.38 18.37,13.38H13.38V18.37C13.38,19.13 12.76,19.75 12,19.75C11.24,19.75 10.62,19.13 10.62,18.37V13.38H5.63C4.87,13.38 4.25,12.76 4.25,12C4.25,11.24 4.87,10.62 5.63,10.62H10.62V5.63C10.62,4.87 11.24,4.25 12,4.25Z" />
+</vector>

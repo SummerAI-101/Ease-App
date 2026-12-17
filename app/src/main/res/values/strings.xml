@@ -1,0 +1,843 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_opening">正在打开 Ease…</string>
+    <string name="set_custom_lines">我的短句</string>
+    <string name="tool_life_collection">生活记忆</string>
+    <string name="tool_important_days">纪念日与倒数</string>
+    <string name="tool_life_calendar">生活日历</string>
+    <string name="life_widget_name">生活快捷</string>
+    <string name="life_widget_description">日期与饮食 运动 行程 AI 快捷入口</string>
+    <string name="day_widget_description">倒计时与已经走过的时间 支持自选背景与隐私隐藏</string>
+    <string name="life_shortcut_food">饮食记录</string>
+    <string name="life_shortcut_exercise">运动记录</string>
+    <string name="life_shortcut_agenda">今日行程</string>
+    <string name="life_shortcut_ai">现有 AI</string>
+    <string name="app_name">Ease</string>
+
+    <!-- ==================== 会员 / 付费 / 兑换 ==================== -->
+    <!-- ⚠️ 带 %1$s / %1$d 的是格式化占位符，**不要**在代码里拼字符串——
+         语序在英文里不一样（「还剩 7 天」→ "7 days left"），拼串就没法翻 -->
+
+
+
+    <!-- 状态卡 -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- 套餐 -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- 价格：中文只写「元」，英文写「¥… (CNY)」。%1$s 是数字部分 -->
+
+
+
+
+
+
+    <!-- 五节：小标题 + 正文 -->
+
+
+
+
+
+
+
+
+
+
+
+    <!-- 如何购买 -->
+
+
+
+
+
+
+
+
+
+
+    <!-- 兑换 -->
+
+
+
+
+
+
+
+
+    <!-- 付费页（试用已结束） -->
+    <string name="paywall_title">试用已结束</string>
+    <string name="paywall_sub">你的数据都还在 · 解锁后立即恢复使用</string>
+    <string name="paywall_export_title">导出我的数据</string>
+    <string name="paywall_export_body">锁定期间记录不会丢 · 也不会被修改 你可以随时导出一份备份文件自己留着——导出和导入始终免费</string>
+    <string name="paywall_export_action">导出备份</string>
+    <string name="paywall_export_ok">已导出</string>
+    <string name="paywall_export_fail">导出失败 · 请重试</string>
+    <string name="paywall_legal">隐私政策与使用条款</string>
+    <string name="paywall_switch_account">切换账号或退出登录</string>
+    <string name="paywall_logout_title">退出登录</string>
+    <string name="paywall_logout_body">退出后本机数据不会被删除 · 登录另一个账号可以用它的会员状态</string>
+    <string name="paywall_logout_action">退出登录</string>
+    <string name="paywall_logged_out">已退出登录</string>
+
+    <!-- 首页试用提示 -->
+    <string name="trial_remaining">试用剩余 %1$d 天</string>
+    <string name="trial_unlock_now">立即解锁</string>
+
+    <!-- 设置页「会员」那一行的右侧状态 -->
+
+
+
+
+
+
+
+    <!-- 通用反馈（EaseToast）/ 对话框按钮 -->
+    <string name="toast_saved">已保存</string>
+    <string name="toast_recorded">已记录</string>
+    <string name="toast_added">已添加</string>
+    <string name="toast_done">已完成</string>
+    <string name="toast_deleted">已删除</string>
+    <string name="action_undo">撤销</string>
+    <string name="dialog_tip">提示</string>
+    <string name="action_got_it">知道了</string>
+    <string name="action_confirm">确定</string>
+
+    <string name="err_request_failed">请求失败 · 请稍后重试</string>
+    <string name="err_network">网络不太好 · 请检查网络后重试</string>
+    <string name="action_cancel">取消</string>
+
+    <!-- ==================== 设置页 ==================== -->
+    <string name="set_title">设置</string>
+
+    <string name="card_appearance">外观</string>
+    <string name="set_appearance">主题与显示</string>
+    <string name="settings_home_content">首页内容</string>
+    <string name="set_nutrition_sources">营养数据来源</string>
+    <string name="nutrition_third_party">关于第三方数据</string>
+    <string name="nutrition_boohee_source">薄荷科学（薄荷健康）</string>
+    <string name="nutrition_boohee_description">启用后 拍照识别和食物搜索会优先查询薄荷健康的食物库 查询会发送食物名称或条码 查看膳食纤维、钠、钙等营养详情时会发送食物编号 API Key 可在 ai.boohee.com 控制台创建 额度以控制台显示为准 达到每日额度后 食物搜索会自动使用本地食物库</string>
+    <string name="nutrition_usda_description">美国农业部提供的开放食物成分库（CC0） 收录常见食材和品牌食品 条目以英文为主 启用后 前面的数据源未匹配到食物时 App 会向 USDA 查询食物名称 中文菜名可能匹配到相近食物 记录前可核对对应的食材和做法 API Key 可在 api.data.gov 免费申请 默认每个 IP 每小时可查询 1,000 次</string>
+    <string name="nutrition_source_privacy">查询营养数据时仅发送查询所需的食物信息和对应的 API Key Key 加密保存在本机 关闭数据源即可停止自动查询</string>
+    <string name="set_ai_and_scan">AI 与拍照识别</string>
+    <string name="card_common">常用</string>
+    <string name="set_water_goal">每日喝水目标</string>
+    <string name="set_agenda_reminder">今日行程提醒</string>
+    <string name="set_allow_background">允许后台运行</string>
+    <string name="set_allow_background_sub">把 Ease 的省电策略设成「无限制」 · 否则系统会杀掉后台提醒</string>
+    <string name="set_allow_exact_alarm">允许精确提醒</string>
+    <string name="set_allow_exact_alarm_sub">没有这个权限时提醒可能晚几分钟</string>
+    <string name="card_data">数据</string>
+    <string name="set_cloud_sync">云端同步</string>
+
+    <string name="set_data_manage">数据管理</string>
+    <string name="card_ai">AI 与识别</string>
+    <string name="set_ai">AI 设置</string>
+    <string name="card_privacy">隐私与私密记录</string>
+    <string name="card_help">帮助与关于</string>
+    <string name="set_guide">使用指南</string>
+    <string name="set_about">关于 Ease</string>
+    <string name="no_notif_title">没有通知权限</string>
+    <string name="notification_request_title">让提醒准时送到</string>
+    <string name="notification_request_body">开启通知后 Ease 可以在你设置的时间发送行程、学习和进食窗口提醒</string>
+    <string name="notification_request_allow">开启通知</string>
+    <string name="notification_request_settings">前往通知设置</string>
+    <string name="notification_request_later">稍后再说</string>
+    <string name="no_notif_body">系统没允许 Ease 发通知 · 提醒开不了 到「系统设置 → 应用 → Ease → 通知」里打开 · 再回来开这个开关</string>
+
+    <!-- 外观模式 -->
+    <string name="theme_mode_system">跟随系统</string>
+    <string name="theme_mode_light">浅色</string>
+    <string name="theme_mode_dark">深色</string>
+
+    <!-- 关于 Ease -->
+    <string name="about_tagline">专为个人健康管理打造的记录工具</string>
+    <string name="about_point_local">默认只在本机</string>
+    <string name="about_point_no_ads">无广告</string>
+
+    <string name="about_network_note">可选联网功能会访问相应的第三方服务，请参阅隐私政策。</string>
+    <string name="about_disclaimer">热量与运动数据为估算值 仅供参考 不构成医疗建议</string>
+    <string name="about_icon_ai">应用图标由 AI 生成</string>
+    <string name="legal_privacy">隐私政策</string>
+    <string name="action_close">关闭</string>
+    <string name="action_ok">确定</string>
+
+    <!-- 工具名（「我的」页 / 设置页 / 所有工具） -->
+    <string name="tool_body">身体数据</string>
+    <string name="tool_water">饮水记录</string>
+    <string name="tool_sleep">睡眠记录</string>
+    <string name="tool_sticker_calendar">饮食日历</string>
+
+    <!-- ==================== 饮食日历（与「餐食日记」合并后的那一页） ==================== -->
+    <!-- 标题直接复用 tool_sticker_calendar（「饮食日历」），改名只需要改一处 -->
+    <string name="foodcal_export">导出</string>
+    <string name="foodcal_export_image">导出为图片</string>
+    <string name="foodcal_export_pdf">导出为 PDF</string>
+    <string name="foodcal_export_csv">导出为表格</string>
+    <string name="foodcal_export_done">已导出</string>
+    <string name="foodcal_export_failed">导出失败 · 请重试</string>
+    <!-- 导出内容里那份文件的抬头 -->
+    <string name="foodcal_export_title">Ease 饮食记录</string>
+    <!-- 年月，如「2026年10月」/「October 2026」。%1$d 年、%2$s 月份名 -->
+    <string name="foodcal_year_month">%1$d年%2$s</string>
+    <string name="foodcal_empty_day">这一天没有饮食记录</string>
+    <!-- 日期格上「还有几张没显示」 -->
+    <string name="foodcal_more_stickers">+%1$d</string>
+    <string name="foodcal_day_records">%1$d 条记录</string>
+    <string name="a11y_foodcal_day">%1$s %2$d 条饮食记录</string>
+    <string name="a11y_foodcal_export">导出本月的饮食记录</string>
+    <!-- 月份下面那行统计。%1$d 餐数、%2$d 有记录的天数、%3$s 日均热量（已带千分位） -->
+    <string name="foodcal_summary_meals">%1$d 餐 · %2$d 天有记录 · 日均 %3$s kcal</string>
+    <string name="a11y_foodcal_prev_month">上一个月</string>
+    <string name="a11y_foodcal_next_month">下一个月</string>
+
+    <!-- ==================== 分享卡片 ==================== -->
+    <string name="share_card_title">分享卡片</string>
+    <string name="share_card_save">保存到相册</string>
+    <string name="share_card_saved">已保存到相册</string>
+    <string name="share_card_failed">操作失败 · 请重试</string>
+    <string name="share_card_footer">Ease every day</string>
+    <string name="share_card_export_size">导出 PNG · %1$d × %2$d</string>
+    <string name="share_notes_count">本月 %1$d 条笔记</string>
+    <string name="share_notes_more">…还有 %1$d 条</string>
+
+    <!-- ⚠️ 2026-10-11：「截屏后提示生成分享卡片」整条功能已删。
+         set_screenshot_card / set_screenshot_card_sub / screenshot_card_prompt /
+         screenshot_card_generate 四个字符串一并移除。分享卡片的生成与入口不受影响。 -->
+    <string name="tool_stool">排便记录</string>
+    <string name="tool_blood_sugar">血糖记录</string>
+    <string name="tool_blood_pressure">血压心率</string>
+    <string name="tool_medical_exam">体检档案</string>
+    <string name="tool_foodbook">常吃食物</string>
+    <string name="tool_collage">饮食分享</string>
+    <string name="tool_notes">生活笔记</string>
+    <string name="tool_recipes">食谱收藏</string>
+    <string name="tool_plan">减脂计划</string>
+    <string name="tool_expenses">收支账本</string>
+    <string name="expense_month_total">%1$s支出</string>
+    <string name="tool_reports">健康报告</string>
+    <string name="tool_weekly_report">健康报告</string>
+    <string name="tool_chat">小易助手</string>
+    <string name="tool_period">生理期</string>
+
+    <string name="tool_agenda">日程与待办</string>
+    <string name="tool_medicine">用药管理</string>
+    <string name="tool_intimacy">性生活</string>
+    <string name="intimacy_stats_empty">本时段暂无性生活记录</string>
+    <string name="water_stats_empty">本时段暂无饮水记录</string>
+    <string name="tool_profile_edit">编辑档案</string>
+    <string name="tool_badges">我的徽章</string>
+    <string name="tool_settings">设置</string>
+    <string name="nav_home">首页</string>
+    <string name="nav_diet">饮食</string>
+    <string name="diet_table_today">今天的餐桌</string>
+    <string name="diet_table_day">当天的餐桌</string>
+    <string name="diet_logged_counts">%1$d 项食物 · %2$d 餐已记录</string>
+    <string name="diet_calorie_goal">目标 %1$s kcal</string>
+    <string name="diet_calorie_remaining">还可摄入 %1$s kcal</string>
+    <string name="diet_calorie_over">已超出 %1$s kcal</string>
+    <string name="diet_carbs">碳水</string>
+    <string name="diet_protein">蛋白质</string>
+    <string name="diet_fat">脂肪</string>
+    <string name="diet_macro_progress">" / %1$s g    %2$s%%"</string>
+    <string name="diet_nutrition_goals_unavailable">完善身体档案后显示参考目标</string>
+    <string name="nav_exercise">运动</string>
+    <string name="nav_profile">我的</string>
+    <string name="tab_record">记录</string>
+    <string name="tab_stats">统计</string>
+    <string name="tab_plan">方案</string>
+    <string name="shortcut_section_record">记录</string>
+    <string name="shortcut_section_plan_stats">计划统计</string>
+
+    <!-- 外观与主题（二级页） -->
+    <string name="set_appearance_mode">外观模式</string>
+    <string name="set_appearance_mode_sub">深色下所有卡片会自动跟随</string>
+    <string name="set_theme_section">配色主题</string>
+    <string name="set_language">语言</string>
+    <string name="set_language_sub">切换后立即生效 · 用户自己写的内容（笔记、食物名等）不会被翻译</string>
+    <string name="set_dark_note">深色模式下统一使用深色样式</string>
+    <string name="set_glass_blur">液态玻璃实时效果</string>
+    <string name="set_glass_blur_on">卡片背后会真的做高斯模糊 · 玻璃感更足 · 低端机卡顿时可以关掉</string>
+    <string name="set_glass_blur_off">默认只用半透明叠加模拟玻璃感 · 更省电更流畅</string>
+
+    <!-- AI 设置（二级页） -->
+    <string name="set_ai_service">AI 服务</string>
+    <string name="set_ai_service_row">服务商 · API Key · 模型</string>
+    <string name="set_ai_service_sub">小易与 AI 建议使用这里的模型 拍照识别可在拍照页另选支持图片的模型</string>
+    <string name="set_ai_switches">开关</string>
+    <string name="set_ai_advice">AI 建议</string>
+    <string name="set_photo_scan">拍照识别</string>
+    <string name="set_ai_switches_sub">「AI 建议」会把你当日的聚合摄入数据发给 AI 服务商生成反馈；「拍照识别」会把所选照片发给 AI 服务商 关闭后不再发送</string>
+    <string name="set_ai_recog">识别与文案</string>
+    <string name="set_scan_feedback">识别反馈</string>
+    <string name="set_ai_recog_sub">「识别反馈」看哪些食物最常认错</string>
+    <string name="set_period_state">经期状态</string>
+    <string name="set_period_in_ai">AI 反馈参考经期状态</string>
+    <string name="set_period_in_ai_on">开启后 生理期页的 AI 点评会发送当天的经量、痛经、症状与心情（不含日期）</string>
+    <string name="set_period_in_ai_off">关闭后 生理期页使用本地点评文案</string>
+
+    <!-- 数据管理（二级页） -->
+    <string name="set_backup_section">备份与恢复</string>
+    <string name="set_export">导出备份</string>
+    <string name="set_backup_file">Ease备份_%1$s.zip</string>
+    <string name="set_import">导入恢复</string>
+    <string name="set_backup_sub">备份是一个本地文件（含图片） · 保存在你选的位置 · 不会上传到任何服务器 导入会覆盖本机现有数据</string>
+    <string name="set_danger">危险操作</string>
+    <string name="set_reset">重置全部数据</string>
+    <string name="set_reset_sub">清除本机全部记录与个人档案 · 无法恢复</string>
+    <string name="set_import_title">导入备份</string>
+    <string name="set_import_body">导入将清空当前所有数据 · 并替换为备份文件中的内容 确定继续？</string>
+    <string name="set_import_confirm">导入并覆盖</string>
+    <string name="set_reset_body">将清除本机全部记录与个人档案 · 无法恢复 确定继续？</string>
+    <string name="set_reset_confirm">全部清除</string>
+    <string name="toast_exported">备份已导出到所选位置</string>
+    <string name="err_export_failed">导出失败 · 请重试</string>
+    <string name="toast_reset_done">已重置全部数据</string>
+
+    <!-- 背景与首页横幅（二级页） -->
+    <string name="set_global_bg">全局背景</string>
+    <string name="set_global_bg_sub">作用于整个 App 底层 · 承载文字的卡片始终不透明 · 可读性不受影响</string>
+    <string name="set_bg_texture">纸张纹理</string>
+    <string name="set_bg_texture_sub">只在「纸感」配色主题下生效 · 铺得极淡 · 读文字时感觉不到</string>
+    <string name="set_pick_image">从相册选择背景</string>
+    <string name="set_change_image">更换背景</string>
+    <string name="set_bg_preview">背景预览</string>
+    <string name="set_bg_opacity">背景透明度</string>
+    <string name="set_bg_overlay">暗色遮罩</string>
+    <string name="set_bg_scale">显示方式</string>
+    <string name="set_bg_crop">填充裁剪</string>
+    <string name="set_bg_inside">完整显示</string>
+    <string name="set_bg_reset">重置默认背景</string>
+    <string name="toast_bg_reset">已重置为默认背景</string>
+    <string name="toast_bg_set">已设置全局背景</string>
+    <string name="err_bg_save">背景图保存失败 · 请重试</string>
+
+    <!-- ==================== 首页 ==================== -->
+    <string name="home_plan_today">今日食谱：%1$s · 第 %2$d 天</string>
+    <string name="home_badge_unlocked">连续打卡已达 %1$d 天 · 解锁徽章「%2$s」！
+继续坚持 · 明天会更好</string>
+    <string name="home_accept">收下</string>
+    <string name="home_weekly_review">上周回顾</string>
+    <string name="home_ignore">忽略</string>
+    <string name="home_review_catchup">差一点点 · 这周可以补回来</string>
+    <string name="home_review_workout">运动 %1$d 天（目标 %2$d 天）</string>
+    <string name="home_review_food">饮食记录 %1$d 天（目标 %2$d 天）</string>
+    <string name="home_reminder">今日提醒</string>
+    <string name="home_setup_title">完善个人档案</string>
+    <string name="home_setup_sub">录入身高体重后 · 自动计算基础代谢 · 每日建议摄入热量与预估减脂周期</string>
+    <string name="home_setup_action">去填写</string>
+    <string name="home_intake_today">今日摄入</string>
+    <string name="home_intake_day">当日摄入</string>
+    <string name="home_meal_detail">三餐明细</string>
+    <string name="home_no_record">还没有记录 · 去饮食页面加一笔</string>
+    <string name="home_target">目标 %1$s kcal</string>
+    <string name="home_eaten">已摄入</string>
+    <string name="home_bmr">基础代谢</string>
+    <string name="home_surplus">热量盈余</string>
+    <string name="home_deficit">热量缺口</string>
+    <string name="home_over">已超出</string>
+    <string name="home_remaining">还可摄入</string>
+    <string name="home_plan_entry_title">你的专属计划</string>
+    <string name="home_plan_entry_sub">今日摄入 · 运动 · 监督</string>
+    <string name="home_plan_entry_action">查看今日计划</string>
+    <string name="home_assess_diet">饮食 %1$d%%</string>
+    <string name="home_assess_exercise">运动 %1$s kcal</string>
+    <string name="home_assess_no_exercise">运动未记录</string>
+    <string name="home_assess_protein_low">蛋白质偏少</string>
+    <string name="home_assess_protein_ok">蛋白质正常</string>
+    <string name="home_assessment">今日评估</string>
+    <string name="home_assessment_action">查看今日建议</string>
+
+    <!-- 首页：喝水/运动两格 -->
+    <string name="home_water_tile">今日喝水</string>
+    <string name="home_exercise_tile">今日运动</string>
+    <string name="home_workout">专项运动</string>
+    <string name="home_workout_goal_unset">目标未设置</string>
+    <string name="home_start_weight_value">起点 %1$s kg</string>
+    <string name="home_weight_today">今日体重</string>
+    <string name="home_current_weight_value">现在 %1$s kg</string>
+    <string name="home_no_plan">暂无安排</string>
+    <string name="home_add_plan">+ 添加计划</string>
+    <string name="home_more_items">还有 %1$d 项</string>
+    <string name="home_minutes">%1$s 分钟</string>
+
+    <!-- 首页：日期条 -->
+    <string name="a11y_select_date">选择日期</string>
+    <string name="a11y_pick_month">选择年月</string>
+    <string name="a11y_prev_day">前一天</string>
+    <string name="a11y_next_day">后一天</string>
+    <string name="a11y_jump">跳转</string>
+    <string name="date_yesterday">昨天</string>
+    <string name="date_today">今天</string>
+    <string name="date_completion_percent">完成 %1$d%%</string>
+    <string name="date_return_today">返回今天</string>
+    <string name="date_tomorrow">明天</string>
+
+    <!-- 首页：减重进度 -->
+    <string name="weight_progress">减重进度</string>
+    <string name="weight_detail_entry">详情</string>
+    <string name="weight_change_total">累计体重变化</string>
+    <string name="weight_progress_now">当前完成进度</string>
+    <string name="weight_lost">已减</string>
+    <string name="weight_goal_reached">已达成目标</string>
+    <string name="weight_remaining">还差 %1$s kg</string>
+    <string name="weight_lost_none">已减 --</string>
+    <string name="weight_pct">完成 %1$s%%</string>
+    <string name="weight_pct_none">完成 --</string>
+    <string name="weight_initial">初始</string>
+    <string name="weight_current">当前</string>
+    <string name="weight_target">目标</string>
+    <string name="weight_setup_hint">填好档案就能看到进度</string>
+    <string name="weight_msg_keep">目标达成 · 接下来是保持</string>
+    <string name="weight_msg_start">第一步最难 · 开始就好</string>
+    <string name="weight_msg_step1">已经走出第一步 · 继续保持</string>
+    <string name="weight_msg_steady">稳步在降 · 节奏不错</string>
+    <string name="weight_msg_close">离目标不远了</string>
+
+    <!-- 拍照记数据 -->
+    <string name="scan_metric_title">记录身体数据 · %1$s</string>
+    <string name="scan_reading_image">正在读取图片…</string>
+    <string name="scan_recognising">正在识别数字 · 请稍候…</string>
+    <string name="scan_read_failed_title">图片无法读取</string>
+    <string name="scan_read_failed_body">这张图片读不出来 · 请重新拍照或选择一张照片</string>
+    <string name="scan_nothing_title">还没写入</string>
+    <string name="scan_recorded">已记录</string>
+    <string name="scan_or_screenshot">或者用截图识别</string>
+    <string name="scan_photo">拍照识别</string>
+    <string name="scan_pick">从相册选</string>
+    <string name="scan_privacy_note">体重、睡眠、步数、消耗都能识别 图片仅在你点「开始识别」时发送给 AI 服务商；未配置时请先在 设置 → AI 服务 填 Key</string>
+    <string name="scan_form_title">填写今天的身体数据</string>
+    <string name="scan_form_sub">填写想记的即可 · 不用全填</string>
+    <string name="scan_weight">体重（kg）</string>
+    <string name="scan_weight_hint">如 57.2</string>
+    <string name="scan_steps">步数</string>
+    <string name="scan_steps_hint">如 12000</string>
+    <string name="scan_steps_auto">不填「消耗」时 · 将自动按 步数×0.04 ≈ %1$s kcal 记录（可改）</string>
+    <string name="scan_steps_auto_short">不填「消耗」且填了步数时 · 会自动按 ≈0.04 kcal/步 换算（可改）</string>
+    <string name="scan_kcal">今日总消耗（kcal）</string>
+    <string name="scan_kcal_hint">今日总消耗 · 如截图显示的数字</string>
+    <string name="scan_kcal_deduct">系统会自动减去你今天已记录的运动消耗（当前已记录 %1$s kcal） · 避免重复计算</string>
+    <string name="scan_kcal_no_exercise">今日暂无运动记录 · 将直接按此数值写入</string>
+    <string name="scan_sleep_score">睡眠评分</string>
+    <string name="scan_sleep_score_hint">1-100 可留空</string>
+    <string name="scan_sleep_in">入睡 时:分</string>
+    <string name="scan_sleep_out">起床 时:分</string>
+    <string name="scan_sleep_note">睡眠需同时填写入睡/起床才写入</string>
+    <string name="scan_write_today">写入今天的记录</string>
+    <string name="scan_screenshot">截图</string>
+    <string name="scan_start">开始识别</string>
+    <string name="scan_reselect">重选图片</string>
+    <string name="scan_no_data">没在图片里识别到体重/步数/睡眠/消耗等数据 · 请换一张更清楚的截图</string>
+    <string name="scan_service_unavailable">识别服务暂不可用 · 请稍后再试</string>
+    <string name="scan_retry">重试</string>
+    <string name="scan_rechoose">重新拍照/选图</string>
+    <string name="action_back">返回</string>
+    <string name="scan_result_title">识别结果（可取消不需要的项）——写入今天的记录</string>
+    <string name="scan_weight_label">体重</string>
+    <string name="scan_steps_label">%1$s 步</string>
+    <string name="scan_kcal_label">热量消耗</string>
+    <string name="scan_sleep_label">睡眠</string>
+    <string name="scan_where">写到哪里</string>
+    <string name="scan_where_today">今天 %1$s</string>
+    <string name="scan_where_note">体重→身体记录 · 步数→当日步数（不占首页）· 睡眠→睡眠记录(可再改时间) · 消耗→运动记录。
+睡眠需含入睡/起床时间才会写入；评分自动换算为质量。</string>
+    <string name="scan_write_with_count">写入今天的记录（%1$d）</string>
+    <string name="scan_change_image">换一张图</string>
+
+    <!-- 拍照记数据：写入结果条目的文案 -->
+    <string name="scan_item_weight">体重 %1$s kg</string>
+    <string name="scan_item_steps">步数 %1$s</string>
+    <string name="scan_item_sleep">睡眠 %1$s–%2$s</string>
+    <string name="scan_item_exercise">运动消耗(截图)</string>
+    <string name="scan_item_kcal">消耗 %1$s kcal</string>
+    <string name="scan_item_daily">日常活动 %1$s kcal（总消耗 %2$s − 已记录运动 %3$s）</string>
+    <string name="scan_nothing_selected">没有选中要写入的项</string>
+    <string name="scan_fill_one">请至少填写一项</string>
+
+    <!-- ==================== 通知（每日行程提醒） ==================== -->
+    <!-- 正文里那几个「 · 」是分隔符不是句子，所以留在代码里；其余每一段都在这里 -->
+
+    <string name="notif_channel_agenda">行程提醒</string>
+    <string name="notif_channel_agenda_desc">你为某条行程设置的提醒</string>
+    <!-- 提前提醒时挂在正文最前面的前缀，%1$d = 距开始还有几分钟 -->
+    <string name="notif_agenda_start_in">%1$d 分钟后开始</string>
+    <!-- 通知头部的辅助文字（subText），%1$d = 今天还没做的件数 -->
+    <string name="notif_agenda_left">今天还剩 %1$d 件</string>
+    <!-- 同一天的通知被系统折叠成一组时，显示在组标题上的那句 -->
+    <string name="notif_agenda_group">今天还有 %1$d 件事</string>
+    <string name="notif_action_done">完成</string>
+    <string name="notif_action_snooze">10 分钟后再提醒</string>
+
+    <!-- ==================== 食物单位（份数 / 克数） ==================== -->
+    <!-- 单位名。中文这一列同时是**匹配键**：营养库里 servicingLabel 写的就是这几个字，
+         改这里等于改匹配规则，见 FoodUnits.unitOfLabel -->
+    <string name="unit_piece">个</string>
+    <string name="unit_stick">根</string>
+    <string name="unit_slice">片</string>
+    <string name="unit_bowl">碗</string>
+    <string name="unit_box">盒</string>
+    <string name="unit_cup">杯</string>
+    <string name="unit_bottle">瓶</string>
+    <string name="unit_can">罐</string>
+    <string name="unit_bag">袋</string>
+    <string name="unit_serving">份</string>
+    <string name="unit_spoon">勺</string>
+    <string name="unit_chunk">块</string>
+    <string name="unit_pair">对</string>
+    <string name="unit_bucket">桶</string>
+    <string name="unit_basket">笼</string>
+    <string name="unit_wedge">角</string>
+    <string name="unit_half">半只</string>
+    <string name="unit_jar">盅</string>
+    <string name="unit_pack">包</string>
+
+    <!-- 「1根 ≈ 40g」。中英文的空格不一样，所以整句进资源、不在代码里拼 -->
+    <string name="unit_one_serving">1%1$s ≈ %2$sg</string>
+    <!-- 克数模式下那句「≈ 2根」 -->
+    <string name="unit_skewer">串</string>
+    <string name="unit_ml">毫升</string>
+    <string name="unit_servings_approx">≈ %1$s%2$s</string>
+    <!-- 记录列表里的份量，如「1根（约 40g）」 -->
+    <string name="unit_record_label">%1$s%2$s（约 %3$sg）</string>
+    <!-- 快捷档里那个「半根」。中文说「半根」而不是「0.5根」 -->
+    <string name="unit_half_serving">半%1$s</string>
+    <!-- 份数快捷档的标签「2根」。中文不加空格、英文要加，所以整句进资源 -->
+    <string name="unit_count_label">%1$s%2$s</string>
+
+    <string name="unit_mode_servings">份数</string>
+    <string name="unit_mode_grams">克数</string>
+    <string name="unit_edit_title">单位与每份重量</string>
+    <string name="unit_edit_grams">每份重量</string>
+    <string name="unit_edit_note">改完记成这个食物的默认值 · 下次沿用</string>
+
+    <!-- ==================== 添加食物：份量对话框 ==================== -->
+
+    <string name="qty_nutrition_per100g">每100g：%1$s kcal · 蛋白 %2$sg · 碳水 %3$sg · 脂肪 %4$sg</string>
+    <!-- 份数模式下那行换算，如「≈ 250 g」 -->
+    <string name="qty_grams_approx">≈ %1$sg</string>
+    <string name="qty_switch_to_grams">改用克数</string>
+    <string name="qty_switch_to_servings">改用份数</string>
+    <string name="qty_kcal_label">预计摄入</string>
+    <string name="qty_add_spend">＋ 添加花费</string>
+    <string name="qty_category">分类</string>
+    <string name="qty_spend_label">花费（可选 · 元）</string>
+    <string name="qty_reference_note">热量为参考值 · 实际以商家为准</string>
+    <string name="qty_spend_hint">这顿花费 ¥%1$s · 摄入 %2$s kcal</string>
+    <string name="qty_add">添加</string>
+
+    <!-- ==================== 添加食物：列表页 ==================== -->
+
+    <string name="add_food_title">添加饮食</string>
+    <string name="add_search_hint">搜索食物名称</string>
+    <string name="add_clear">清空</string>
+    <string name="add_empty_none">暂无食物</string>
+    <string name="add_empty_query">没有找到「%1$s」</string>
+    <string name="add_from_recipe">从菜谱添加</string>
+    <string name="add_not_found">没有想找的食物？</string>
+    <string name="add_truncated">结果较多 · 只显示了一部分 · 输入食物名称可以搜得更准</string>
+
+    <!-- 行里那行热量的**后半段**（数字由代码单独渲染成大号强调色）：
+         拼起来是「114 kcal / 1个」或「303 kcal / 100g」 -->
+    <string name="add_row_kcal_unit">kcal / 1%1$s</string>
+    <string name="add_row_kcal_100g">kcal / 100g</string>
+
+    <string name="add_action_add">添加</string>
+    <string name="add_action_done">已添加</string>
+
+    <!-- 快速添加：顶部提示（带撤销）。%2$s 是「1碗」或「100g」 -->
+    <string name="add_toast_added">已添加 · %1$s %2$s · %3$s kcal</string>
+    <string name="add_toast_undo">撤销</string>
+
+    <!-- 底部结算栏 -->
+    <string name="add_summary">%1$s · 已添加 %2$d 项 · %3$s kcal</string>
+    <string name="add_summary_done">完成</string>
+
+    <!-- 数量面板 / 已添加面板 -->
+    <string name="qty_more">＋ 更多（花费、分类）</string>
+    <string name="qty_add_to_meal">添加到%1$s</string>
+    <string name="qty_decrease">减少</string>
+    <string name="qty_increase">增加</string>
+
+    <string name="added_title">%1$s · 已添加 %2$d 项</string>
+    <string name="added_total">合计 %1$s kcal</string>
+    <string name="added_deleted">已删除 · %1$s</string>
+    <string name="added_remove">删除</string>
+    <string name="added_expand">查看已添加</string>
+
+    <!-- 餐次名。⚠️ `MealType.label()` 里还硬编着一份中文，全 App 都在用它 ——
+         这里是给本页用的资源版，别把两边混着用 -->
+    <string name="meal_breakfast">早餐</string>
+    <string name="meal_lunch">午餐</string>
+    <string name="meal_dinner">晚餐</string>
+    <string name="meal_snack">加餐</string>
+    <!-- 选时间面板 -->
+    <string name="agenda_time_confirm">确定</string>
+    <string name="agenda_period_dawn">凌晨</string>
+    <string name="agenda_period_morning">上午</string>
+    <string name="agenda_period_noon">中午</string>
+    <string name="agenda_period_afternoon">下午</string>
+    <string name="agenda_period_evening">晚上</string>
+
+    <!-- ==================== 笔记 ==================== -->
+    <!-- 页面大标题直接用 tool_notes（「笔记」），改名只需要改一处 -->
+    <!-- 首页 -->
+    <string name="note_search">搜索笔记</string>
+    <string name="note_search_hint">搜索笔记文字</string>
+    <string name="note_search_empty">没有找到相关的笔记</string>
+    <string name="note_action_delete">删除</string>
+    <string name="note_delete_title">删除这条笔记？</string>
+    <string name="note_delete_body">删除后可以用下方的「撤销」找回来</string>
+    <string name="a11y_note_add">写新笔记</string>
+    <string name="a11y_note_day">%1$s %2$d 条笔记</string>
+    <string name="a11y_note_day_empty">%1$s 还没有笔记</string>
+
+    <!-- 首页：当天没有笔记时的空状态卡 -->
+    <string name="note_today_empty">今天还没有笔记</string>
+    <string name="note_day_empty">这一天没有笔记</string>
+    <string name="note_write_one">写一篇</string>
+    <string name="note_write_one_past">补写一篇</string>
+    <string name="a11y_note_book">我的本子</string>
+
+    <!-- 首页：本月进度卡 -->
+    <string name="note_progress_title">本月已写 %1$d / %2$d 篇</string>
+    <string name="note_progress_hint">再写 %1$d 篇 · 下月初得到本子</string>
+    <string name="note_progress_done">本月已达标 · 下月初得到本子</string>
+
+    <!-- 写笔记页 -->
+    <string name="note_done">完成</string>
+    <!-- 版式页码，如「3 / 8」。取代了原来的分页小点（8 个点太碎） -->
+    <string name="note_page_of">%1$d / %2$d</string>
+    <string name="note_placeholder">写点什么…</string>
+    <string name="note_mood_today">今天心情</string>
+    <string name="note_pill_mood_line">心情文案</string>
+    <string name="note_pill_kcal">当日摄入 %1$s kcal</string>
+    <string name="note_share_failed">导出失败 · 请重试</string>
+    <string name="note_discard_title">放弃这条笔记？</string>
+    <string name="note_discard_body">写的内容还没保存 · 返回就没了</string>
+    <string name="note_discard_confirm">放弃</string>
+    <string name="note_discard_keep">继续写</string>
+    <string name="a11y_note_share">把这张卡片导出成图片并分享</string>
+    <string name="a11y_note_back">返回</string>
+    <string name="toast_note_pick_mood_first">先选一个心情</string>
+    <string name="toast_note_no_food_today">今天还没有饮食记录</string>
+
+    <!-- ==================== 我的本子 ==================== -->
+    <string name="notebook_title">我的本子</string>
+    <string name="notebook_sub">每月写满 %1$d 篇 · 下月初就能得到上月的本子</string>
+    <!-- 月份短名，如「10月」/「Oct」。%1$s 由代码按语言算好 -->
+    <string name="notebook_earned">%1$s本子 · 已获得</string>
+    <string name="notebook_issued">共 %1$d 篇 · 收录于 %2$s</string>
+    <string name="notebook_locked">%1$s本子 · 未达成</string>
+    <string name="notebook_locked_hint">当月写了 %1$d 篇 · 未达成</string>
+    <string name="notebook_current">本月进行中 · 已写 %1$d 篇</string>
+    <string name="notebook_open">翻开看看</string>
+    <string name="notebook_export_pdf">导出 PDF</string>
+    <string name="notebook_toast_earned">%1$s的本子到手了</string>
+    <string name="notebook_page_of">%1$d / %2$d</string>
+    <string name="notebook_cover_count">共 %1$d 篇</string>
+    <string name="notebook_page_notes">Notes</string>
+    <string name="notebook_exported">已导出</string>
+    <string name="notebook_export_failed">导出失败 · 请重试</string>
+    <string name="a11y_notebook_back">返回</string>
+    <!-- 年月，如「2026年10月」/「Oct 2026」。%1$d 年、%2$s 月份短名 -->
+    <string name="notebook_year_month">%1$d年%2$s</string>
+    <string name="notebook_pdf_name">Ease笔记-%1$s.pdf</string>
+    <string name="a11y_notebook_export">把这一本导出成 PDF</string>
+
+    <!-- 5 个心情等级的名字 -->
+    <string name="note_mood_1">低落</string>
+    <string name="note_mood_2">难过</string>
+    <string name="note_mood_3">平静</string>
+    <string name="note_mood_4">开心</string>
+    <string name="note_mood_5">特别开心</string>
+
+
+    <!-- 5 个心情各预设的短文案，开关打开时随机挑一句补在正文下面。
+         ⚠️ 全部是本机字符串，**不联网、不走 AI**；每个心情至少 5 句。 -->
+    <string-array name="note_mood_1_lines">
+        <item>今天有点沉，先记下来就好。</item>
+        <item>低潮也是天气的一部分。</item>
+        <item>不用急着好起来。</item>
+        <item>写下来，就当把它放下一点。</item>
+        <item>这样的一天，也算数。</item>
+    </string-array>
+    <string-array name="note_mood_2_lines">
+        <item>难过是真的，但不会一直是真的。</item>
+        <item>允许自己在这儿多待一会儿。</item>
+        <item>说出来一点，就轻一点。</item>
+        <item>今天辛苦了。</item>
+        <item>明天不一定更好，但你会更会照顾自己。</item>
+    </string-array>
+    <string-array name="note_mood_3_lines">
+        <item>平常的一天，也值得被记住。</item>
+        <item>没什么大事，挺好的。</item>
+        <item>安安静静地过完了这一天。</item>
+        <item>平静不是空白。</item>
+        <item>稳稳的，就是好状态。</item>
+    </string-array>
+    <string-array name="note_mood_4_lines">
+        <item>今天的开心，存进这里。</item>
+        <item>好事值得多写一句。</item>
+        <item>记住这个感觉。</item>
+        <item>小小的高兴也算数。</item>
+        <item>愿你常有这样的日子。</item>
+    </string-array>
+    <string-array name="note_mood_5_lines">
+        <item>今天值得放烟花。</item>
+        <item>这种日子，写下来才不算浪费。</item>
+        <item>开心到想告诉全世界。</item>
+        <item>记住此刻，以后可以拿出来看。</item>
+        <item>太好了，真的太好了。</item>
+    </string-array>
+    <!-- 知行（学习模块）。功能名固定为「知行」，不要写成「Ease 知行」 -->
+    <string name="tool_study">学习与专注</string>
+    <string name="study_slogan">日日积累 · 步步精进</string>
+    <string name="notif_channel_study">学习提醒</string>
+    <string name="notif_channel_study_desc">到点提醒你去学习 · 以及计划结束前的提醒</string>
+
+    <!-- ==================== 知行 · 首页 ==================== -->
+    <!-- ⚠️ 带 %1$s / %1$d 的一律不要改成语序固定后自己拼串：英文语序和中文不一样 -->
+    <string name="study_stats">统计</string>
+    <string name="study_reminder">提醒</string>
+    <string name="study_streak_pill">连续 %1$d 天</string>
+    <string name="study_started_at">%1$s 开始</string>
+    <string name="study_this_session">本次学习</string>
+    <string name="study_goal_reached">今日目标已达成</string>
+    <string name="study_paused">已暂停</string>
+    <string name="study_end_session">结束学习</string>
+    <string name="study_start_session">开始学习</string>
+    <string name="study_free_study">自由学习</string>
+    <!-- 计划被删掉、记录还在时，行里显示的那份「当时学的是哪门」已经没名字了 -->
+    <string name="study_deleted_plan">已删除的计划</string>
+    <string name="study_pick_plan">选择计划</string>
+    <string name="study_today_tasks">今日学习任务</string>
+    <string name="study_learned_of">已学 %1$s / %2$s</string>
+    <string name="study_in_progress">学习中</string>
+    <string name="study_recent_records">最近学习记录</string>
+    <string name="study_see_all">全部</string>
+    <string name="study_menu_new_plan">新建计划</string>
+    <string name="study_menu_log_record">补记学习</string>
+    <string name="study_menu_timer_no_plan">不选计划直接计时</string>
+    <string name="study_recent_empty">还没有学习记录 · 记一笔或开始一次计时</string>
+    <string name="study_local_only">学习数据保存在本机，可导出完整备份。</string>
+    <string name="study_no_plan_yet">还没有学习计划 · 创建一个目标开始吧</string>
+    <string name="study_new_plan_button">新建学习计划</string>
+    <string name="study_target_not_set">未设目标</string>
+    <string name="study_today_and_goal">今日 %1$s / 目标 %2$s</string>
+
+    <!-- 时长单位。⚠️ 这是知行页面的**本地化**口径；
+         `StudyStats.formatMinutes` 是给通知/非 UI 逻辑用的中文口径，两者不要互相替 -->
+    <string name="study_zero_minutes">0 分钟</string>
+    <string name="study_minutes">%1$d 分钟</string>
+    <string name="study_hours">%1$d 小时</string>
+    <string name="study_hours_minutes">%1$d 小时 %2$d 分</string>
+
+    <!-- ==================== 知行 · 学习记录页 ==================== -->
+    <string name="study_records_title">学习记录</string>
+    <string name="study_manage_categories">管理分类</string>
+    <string name="study_log_record">记录学习</string>
+    <string name="study_all_categories">全部分类</string>
+    <string name="study_all_plans">全部计划</string>
+    <string name="study_records_empty">还没有学习记录 · 去记一笔吧</string>
+    <string name="study_records_no_match">这个筛选条件下没有记录</string>
+    <string name="study_record_deleted">已删除这条记录</string>
+    <string name="study_record_saved">本次学习已记录</string>
+    <string name="study_record_save_failed">保存失败 · 请重试</string>
+    <string name="study_uncategorized">未分类</string>
+
+    <!-- ==================== 知行 · 统计页 ==================== -->
+    <string name="study_stats_title">学习统计</string>
+    <string name="study_tab_stats">统计</string>
+    <string name="study_tab_calendar">日历</string>
+    <string name="study_week_total">本周总时长</string>
+    <string name="study_streak_days">连续学习天数</string>
+    <string name="study_days_unit">%1$d 天</string>
+    <string name="study_today_done">今日完成项</string>
+    <string name="study_last7_days">近 7 天</string>
+    <string name="study_chart_empty">这 7 天还没有学习记录</string>
+
+    <!-- ==================== 知行 · 日历 ==================== -->
+    <string name="study_calendar_title">学习日历</string>
+    <string name="study_prev_month">上个月</string>
+    <string name="study_next_month">下个月</string>
+    <string name="study_calendar_empty">这天没有学习记录</string>
+    <string name="study_calendar_summary">共 %1$s · %2$d 条记录 · %3$s</string>
+    <string name="study_calendar_today_suffix">（今天）</string>
+    <!-- 并列项之间的分隔号。中文是顿号、英文是逗号，**不要**在代码里写死 -->
+    <string name="study_list_sep">、</string>
+    <string name="add_library_reuse_hint">本地库 %1$d 种 · 已存贴纸可复用</string>
+
+
+    <string name="weight_trend_week">7 天</string>
+    <string name="weight_trend_month">30 天</string>
+    <string name="weight_trend_all">全部</string>
+    <string name="care_chat_intro">小易会按每天的情况自然问候你 饮食、运动、喝水与睡前关心也一并包含在内</string>
+    <string name="care_off_intro">开启后 小易会根据每天的节奏与记录主动问候和关心你</string>
+    <string name="care_allow_notifications">允许通知</string>
+    <string name="care_daily_frequency">每天的关心次数</string>
+    <string name="care_greeting_detail">日常和节日问候</string>
+    <string name="care_occasion_title">生日、节日与节气</string>
+    <string name="care_occasion_detail">当天会收到专属问候</string>
+    <string name="care_birthday_date">生日 · %1$d 月 %2$d 日</string>
+    <string name="care_reminder_group">生活提醒</string>
+    <string name="care_reminder_detail">饮食、运动和喝水提醒单独发送</string>
+    <string name="care_meal_detail">按用餐时间发一条搭配参考</string>
+    <string name="care_exercise_detail">到计划时间提醒 已运动或步行较多时跳过</string>
+    <string name="care_water_reminder">喝水提醒</string>
+    <string name="care_water_detail">下午的饮水记录少于目标的一半时提醒</string>
+    <string name="care_notification_detail">开启系统通知后 也能在后台收到消息</string>
+    <plurals name="care_daily_count">
+        <item quantity="one">%d 次</item>
+        <item quantity="other">%d 次</item>
+    </plurals>
+    <string name="scan_recognizing_food">正在识别食物…</string>
+
+
+
+
+
+
+
+
+    <string name="member_points_streak">连续签到 %1$d 天</string>
+
+
+
+    <string name="profile_checkin_action">签到</string>
+    <string name="profile_checkin_done">已签到</string>
+
+
+
+
+
+
+
+
+</resources>

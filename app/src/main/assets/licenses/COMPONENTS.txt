@@ -1,0 +1,38 @@
+Ease bundled components and notices
+
+Inventory reviewed: 2026-12-12. The bundled foreground model is U2NetP.
+
+Runtime-components.txt 列出发布构建解析到的依赖和版本。Runtime-notices.txt 收录依赖包提供的版权与许可声明。字体、模型和运行时的单独条款见同页文件。
+
+Apache License 2.0 (full text in U2Net-APACHE-2.0.txt)
+- AndroidX / Jetpack (Compose, Material 3, CameraX, Health Connect, Room, WorkManager, DataStore, Navigation), Android Open Source Project
+- Kotlin and kotlinx.coroutines, JetBrains and contributors
+- Guava 33.3.1-android, Google and contributors
+- ZXing Core 3.4.1, ZXing authors, https://github.com/zxing/zxing
+- OkHttp and okhttp-tls 4.12.0, Okio 3.6.0, Square and contributors, https://github.com/square/okhttp
+
+U2NetP: Xuebin Qin and U-2-Net contributors; Apache-2.0.
+See U2NetP-NOTICE.txt and U2Net-APACHE-2.0.txt.
+The camera pipeline adds application-side recovery for pale food and bounded
+containers. The model weights are unchanged.
+
+ONNX Runtime 1.18.0: Microsoft Corporation; MIT.
+See ONNX-Runtime-MIT.txt.
+Upstream: https://github.com/microsoft/onnxruntime/tree/v1.18.0
+Upstream third-party notices: https://github.com/microsoft/onnxruntime/blob/v1.18.0/ThirdPartyNotices.txt
+The upstream inventory includes optional providers not all present in this Android build.
+
+Haze 0.7.3: Chris Banes and contributors; Apache-2.0.
+Upstream: https://github.com/chrisbanes/haze
+Used for on-device real-time backdrop blur on frosted liquid-glass surfaces.
+
+Bundled font:
+- LXGW Neo XiHei v1.309 (霞鹜新晰黑): LXGW / IPA; IPA Font License Agreement v1.0.
+  Upstream: https://github.com/lxgw/LxgwNeoXiHei
+  See lxgw-neoxihei-IPA-v1.0.txt.
+
+Google Play services, ML Kit subject segmentation and Chinese text recognition are distributed under Google SDK terms.
+https://developers.google.com/ml-kit/terms
+
+The application includes third-party components under their respective licenses.
+App packaging protection does not change or restrict rights granted by those licenses.

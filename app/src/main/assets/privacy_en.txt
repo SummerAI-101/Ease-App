@@ -1,0 +1,3 @@
+Records are stored locally. Protect exported backups. Optional AI features send relevant records, prompts and selected images to your configured provider. Exchange rates may use third-party services.
+
+Font: LXGW Neo XiHei (LXGW / IPA). See assets/licenses for the IPA Font License Agreement.

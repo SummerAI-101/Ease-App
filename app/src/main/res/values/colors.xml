@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      启动图标底色不在这里。图标三层全部由 `verify/iconwork/make_icons.py` 生成：
+      背景层是 drawable-nodpi/ic_launcher_bg.png（纯色 #CFEFFB），
+      原来的 `ic_launcher_background` 颜色（#2FA365 浅绿）连同用的它的那两份矢量
+      早已没有引用，一并删了。
+    -->
+    <!--
+      冷启动窗口底 / 启动画面底。
+
+      ⚠️ 原来是**没写** windowBackground，于是落回平台默认：浅色纯白、深色 Material 深灰
+      —— 两者和 App 的渐变底都不搭，冷启动会闪一下。
+
+      取值：三个浅色主题的渐变顶色分别在 #FFF6EC（暖白）/ #F7F8FC（纯白）/ #E9EEFF（玻璃），
+      下面这个是它们中间偏冷一点的一档，谁都不会显得突兀。想要「零跳变」的话要按主题分别给
+      六套窗口底（三个主题 × 明暗），那是另一个量级的改动，没做。
+
+      ⚠️ `boot_bg_dark` 刻意**也放在 values/**，不是 values-night：
+      「用户选了深色、而系统是浅色」时，values-night 那份不参与解析，
+      只有 values/ 里的才拿得到。
+    -->
+    <color name="boot_bg">#F5F5F9</color>
+    <color name="boot_bg_dark">#1B2030</color>
+</resources>

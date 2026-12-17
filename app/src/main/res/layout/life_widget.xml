@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/life_widget_root" android:layout_width="match_parent" android:layout_height="match_parent">
+ <ImageView android:id="@+id/life_widget_artwork" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:importantForAccessibility="no" android:src="@drawable/life_widget_preview"/>
+ <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+  <TextView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.48"/>
+  <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="0.52" android:orientation="horizontal">
+   <FrameLayout android:id="@+id/life_widget_food" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:contentDescription="饮食记录"/>
+   <FrameLayout android:id="@+id/life_widget_exercise" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:contentDescription="运动记录"/>
+   <FrameLayout android:id="@+id/life_widget_agenda" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:contentDescription="今日行程"/>
+   <FrameLayout android:id="@+id/life_widget_ai" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:contentDescription="AI助手"/>
+  </LinearLayout>
+ </LinearLayout>
+</FrameLayout>
+

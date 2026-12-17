@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 运动 · 由 verify/badge_lab.py 生成，别手改 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <path android:pathData="M29.50,9.80 C31.27,9.80 32.70,11.23 32.70,13.00 C32.70,14.77 31.27,16.20 29.50,16.20 C27.73,16.20 26.30,14.77 26.30,13.00 C26.30,11.23 27.73,9.80 29.50,9.80 Z" android:fillColor="#FFFFFF" />
+    <path android:pathData="M17.50,21.00 L27.00,20.00 L30.00,26.50" android:strokeWidth="2.70" android:strokeColor="#FFFFFF" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000" />
+    <path android:pathData="M27.00,20.00 L20.00,28.50" android:strokeWidth="2.70" android:strokeColor="#FFFFFF" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000" />
+    <path android:pathData="M20.00,28.50 L25.00,34.50" android:strokeWidth="2.70" android:strokeColor="#FFFFFF" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000" />
+    <path android:pathData="M17.50,21.00 L12.50,25.50" android:strokeWidth="2.40" android:strokeColor="#FFFFFF" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000" />
+</vector>

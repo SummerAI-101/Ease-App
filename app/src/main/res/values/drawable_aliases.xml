@@ -1,0 +1,6 @@
+<resources>
+    <item type="drawable" name="ease_notification">@drawable/ease_status_mascot</item>
+    <item type="drawable" name="ease_ribbon_adaptive">@drawable/ease_mascot_adaptive</item>
+    <item type="drawable" name="ease_riceball_adaptive">@drawable/ease_mascot_adaptive</item>
+    <item type="drawable" name="ease_penguin_adaptive">@drawable/ease_mascot_adaptive</item>
+</resources>

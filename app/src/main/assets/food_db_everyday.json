@@ -1,0 +1,287 @@
+[
+  {
+    "name": "炸鸡柳",
+    "aliases": [
+      "鸡柳",
+      "香酥鸡柳",
+      "无骨鸡柳"
+    ],
+    "category": "肉蛋奶",
+    "source": "参考常见做法估算",
+    "servingGrams": 120,
+    "servingLabel": "份",
+    "kcalPer100g": 327.8,
+    "proteinPer100g": 18.4,
+    "carbPer100g": 16.4,
+    "fatPer100g": 20.6
+  },
+  {
+    "name": "炸山药片",
+    "aliases": [
+      "香酥山药片",
+      "脆山药片"
+    ],
+    "category": "零食",
+    "source": "参考常见做法估算",
+    "servingGrams": 90,
+    "servingLabel": "份",
+    "kcalPer100g": 223.9,
+    "proteinPer100g": 3.4,
+    "carbPer100g": 22.0,
+    "fatPer100g": 13.7
+  },
+  {
+    "name": "鸡柳山药薯条三拼",
+    "aliases": [
+      "鸡柳山药片薯条三拼",
+      "鸡动年糕鸡柳山药片薯条三拼",
+      "鸡动年糕鸡柳山药薯条三拼"
+    ],
+    "category": "其他",
+    "source": "参考常见做法估算",
+    "servingGrams": 280,
+    "servingLabel": "杯",
+    "kcalPer100g": 292.5,
+    "proteinPer100g": 8.8,
+    "carbPer100g": 26.8,
+    "fatPer100g": 16.6
+  },
+  {
+    "name": "鸡柳薯条双拼",
+    "aliases": [
+      "鸡柳薯条拼盘"
+    ],
+    "category": "其他",
+    "source": "参考常见做法估算",
+    "servingGrams": 200,
+    "servingLabel": "份",
+    "kcalPer100g": 319.9,
+    "proteinPer100g": 10.9,
+    "carbPer100g": 28.7,
+    "fatPer100g": 17.8
+  },
+  {
+    "name": "鸡柳年糕双拼",
+    "aliases": [
+      "鸡柳年糕拼盘"
+    ],
+    "category": "其他",
+    "source": "参考常见做法估算",
+    "servingGrams": 200,
+    "servingLabel": "份",
+    "kcalPer100g": 276.9,
+    "proteinPer100g": 10.8,
+    "carbPer100g": 25.6,
+    "fatPer100g": 14.6
+  },
+  {
+    "name": "海苔金枪鱼饭团",
+    "aliases": [
+      "金枪鱼饭团"
+    ],
+    "category": "主食",
+    "source": "参考常见做法估算",
+    "servingGrams": 137,
+    "servingLabel": "个",
+    "kcalPer100g": 124.9,
+    "proteinPer100g": 8.5,
+    "carbPer100g": 19.3,
+    "fatPer100g": 1.6
+  },
+  {
+    "name": "鸡蛋饭团",
+    "aliases": [
+      "煎蛋饭团"
+    ],
+    "category": "主食",
+    "source": "参考常见做法估算",
+    "servingGrams": 147,
+    "servingLabel": "个",
+    "kcalPer100g": 142.8,
+    "proteinPer100g": 6.3,
+    "carbPer100g": 18.6,
+    "fatPer100g": 4.9
+  },
+  {
+    "name": "鸡胸肉饭团",
+    "aliases": [
+      "鸡肉饭团"
+    ],
+    "category": "主食",
+    "source": "参考常见做法估算",
+    "servingGrams": 147,
+    "servingLabel": "个",
+    "kcalPer100g": 118.6,
+    "proteinPer100g": 7.9,
+    "carbPer100g": 18.4,
+    "fatPer100g": 1.7
+  },
+  {
+    "name": "玉米鸡蛋三明治",
+    "aliases": [
+      "鸡蛋玉米三明治"
+    ],
+    "category": "主食",
+    "source": "参考常见做法估算",
+    "servingGrams": 140,
+    "servingLabel": "个",
+    "kcalPer100g": 178.3,
+    "proteinPer100g": 9.6,
+    "carbPer100g": 24.2,
+    "fatPer100g": 4.8
+  },
+  {
+    "name": "牛油果鸡蛋三明治",
+    "aliases": [
+      "牛油果煎蛋三明治"
+    ],
+    "category": "主食",
+    "source": "参考常见做法估算",
+    "servingGrams": 145,
+    "servingLabel": "个",
+    "kcalPer100g": 208.2,
+    "proteinPer100g": 8.7,
+    "carbPer100g": 20.8,
+    "fatPer100g": 10.3
+  },
+  {
+    "name": "鸡胸肉西兰花饭",
+    "aliases": [
+      "西兰花鸡胸肉饭"
+    ],
+    "category": "主食",
+    "source": "参考常见做法估算",
+    "servingGrams": 350,
+    "servingLabel": "份",
+    "kcalPer100g": 89.7,
+    "proteinPer100g": 6.9,
+    "carbPer100g": 12.5,
+    "fatPer100g": 1.6
+  },
+  {
+    "name": "香菇鸡肉盖饭",
+    "aliases": [
+      "香菇鸡肉饭"
+    ],
+    "category": "主食",
+    "source": "参考常见做法估算",
+    "servingGrams": 330,
+    "servingLabel": "份",
+    "kcalPer100g": 136.0,
+    "proteinPer100g": 7.3,
+    "carbPer100g": 16.9,
+    "fatPer100g": 4.3
+  },
+  {
+    "name": "青椒土豆丝盖饭",
+    "aliases": [
+      "青椒土豆丝饭"
+    ],
+    "category": "主食",
+    "source": "参考常见做法估算",
+    "servingGrams": 330,
+    "servingLabel": "份",
+    "kcalPer100g": 111.0,
+    "proteinPer100g": 2.5,
+    "carbPer100g": 21.4,
+    "fatPer100g": 2.0
+  },
+  {
+    "name": "黄瓜鸡蛋盖饭",
+    "aliases": [
+      "黄瓜炒蛋饭"
+    ],
+    "category": "主食",
+    "source": "参考常见做法估算",
+    "servingGrams": 330,
+    "servingLabel": "份",
+    "kcalPer100g": 99.6,
+    "proteinPer100g": 3.2,
+    "carbPer100g": 15.5,
+    "fatPer100g": 2.9
+  },
+  {
+    "name": "红烧豆腐盖饭",
+    "aliases": [
+      "红烧豆腐饭"
+    ],
+    "category": "主食",
+    "source": "参考常见做法估算",
+    "servingGrams": 330,
+    "servingLabel": "份",
+    "kcalPer100g": 126.9,
+    "proteinPer100g": 5.1,
+    "carbPer100g": 17.3,
+    "fatPer100g": 4.3
+  },
+  {
+    "name": "卤牛肉杂粮饭",
+    "aliases": [
+      "卤牛肉饭"
+    ],
+    "category": "主食",
+    "source": "参考常见做法估算",
+    "servingGrams": 310,
+    "servingLabel": "份",
+    "kcalPer100g": 76.7,
+    "proteinPer100g": 6.5,
+    "carbPer100g": 9.3,
+    "fatPer100g": 1.7
+  },
+  {
+    "name": "山药牛奶燕麦粥",
+    "aliases": [
+      "山药燕麦粥"
+    ],
+    "category": "主食",
+    "source": "参考常见做法估算",
+    "servingGrams": 350,
+    "servingLabel": "碗",
+    "kcalPer100g": 83.1,
+    "proteinPer100g": 3.6,
+    "carbPer100g": 10.9,
+    "fatPer100g": 2.8
+  },
+  {
+    "name": "香蕉酸奶燕麦碗",
+    "aliases": [
+      "香蕉燕麦酸奶碗"
+    ],
+    "category": "主食",
+    "source": "参考常见做法估算",
+    "servingGrams": 260,
+    "servingLabel": "碗",
+    "kcalPer100g": 113.7,
+    "proteinPer100g": 3.6,
+    "carbPer100g": 19.2,
+    "fatPer100g": 2.4
+  },
+  {
+    "name": "玉米金枪鱼沙拉",
+    "aliases": [
+      "金枪鱼玉米沙拉"
+    ],
+    "category": "其他",
+    "source": "参考常见做法估算",
+    "servingGrams": 220,
+    "servingLabel": "份",
+    "kcalPer100g": 86.1,
+    "proteinPer100g": 8.3,
+    "carbPer100g": 9.3,
+    "fatPer100g": 1.9
+  },
+  {
+    "name": "鸡胸肉黄瓜沙拉",
+    "aliases": [
+      "黄瓜鸡胸肉沙拉"
+    ],
+    "category": "其他",
+    "source": "参考常见做法估算",
+    "servingGrams": 270,
+    "servingLabel": "份",
+    "kcalPer100g": 68.6,
+    "proteinPer100g": 8.8,
+    "carbPer100g": 5.5,
+    "fatPer100g": 1.2
+  }
+]

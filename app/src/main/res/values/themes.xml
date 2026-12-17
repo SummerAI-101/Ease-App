@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.HealthDiary" parent="Theme.HealthDiary.Light" />
+
+    <style name="Theme.HealthDiary.Main" parent="Theme.HealthDiary">
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:windowSplashScreenAnimatedIcon" tools:targetApi="31">@android:color/transparent</item>
+    </style>
+
+    <!-- Explicit light theme also applies when the system is dark. -->
+    <style name="Theme.HealthDiary.Light" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@color/boot_bg</item>
+    </style>
+
+    <!--
+      **明确的深色**：用户在外观模式里选了「深色」、而系统此刻是浅色时用这个。
+
+      ⚠️ 它**只定义在 values/**，不放 values-night —— 放了的话系统浅色时这份不生效，
+      而我们要的恰恰就是那种情况。所以底色引用的是不随夜间模式变的 `boot_bg_dark`。
+    -->
+    <style name="Theme.HealthDiary.Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/boot_bg_dark</item>
+    </style>
+</resources>
